@@ -16,7 +16,7 @@
       "end_at": "2026-12-09T00:00:00.000Z",
       "timezone": "Europe/London",
       "url": "https://luma.com/x37w6552",
-      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/uploads/r3/0839ac99-8d03-4d33-8238-a0fee196172d.png"
+      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/api-uploads/15/038e6760-e4a1-4425-9787-017c880ab209.png"
     },
     {
       "name": "LGBTQ+ Grind",
@@ -75,5 +75,5 @@
       "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/uploads/z8/1c186a5b-e384-443b-a6ea-1c61887568ad.jpg"
     }
   ],
-  "generated_at": "2026-12-03T05:07:42Z"
+  "generated_at": "2026-12-04T06:00:02Z"
 }
