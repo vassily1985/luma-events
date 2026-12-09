@@ -1,15 +1,7 @@
 {
   "calendar_id": "cal-ABeCUrnGg1dt37l",
-  "count": 8,
+  "count": 7,
   "events": [
-    {
-      "name": "The Legendary Startup Christmas Party!",
-      "start_at": "2026-12-08T18:00:00.000Z",
-      "end_at": "2026-12-09T00:00:00.000Z",
-      "timezone": "Europe/London",
-      "url": "https://luma.com/x37w6552",
-      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/api-uploads/15/038e6760-e4a1-4425-9787-017c880ab209.png"
-    },
     {
       "name": "LGBTQ+ Grind",
       "start_at": "2026-12-11T09:00:00.000Z",
@@ -67,5 +59,5 @@
       "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/uploads/z8/1c186a5b-e384-443b-a6ea-1c61887568ad.jpg"
     }
   ],
-  "generated_at": "2026-12-05T14:26:07Z"
+  "generated_at": "2026-12-09T19:01:25Z"
 }
