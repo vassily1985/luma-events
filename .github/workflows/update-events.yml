@@ -48,6 +48,8 @@ jobs:
       - name: Run pipeline (scrape + rule tags + Kimi enrichment)
         env:
           ENABLED_REGIONS: uk
+          # Set repo variable LUMA_CALENDARS_URL to switch to the admin board list (falls back to the Google Sheet).
+          LUMA_CALENDARS_URL: ${{ vars.LUMA_CALENDARS_URL }}
           MIN_EVENTS: "100"
           MOONSHOT_API_KEY: ${{ secrets.MOONSHOT_API_KEY }}
           MOONSHOT_MODEL: ${{ vars.MOONSHOT_MODEL || 'kimi-k2.6' }}

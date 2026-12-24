@@ -11,6 +11,7 @@ gracefully (returns []) so a broken sheet never breaks the cron.
 
 import csv
 import io
+import os
 from urllib.request import Request, urlopen
 
 # Published CSV URL for the "Luma event calendars" tab in Events Displayed.
@@ -20,31 +21,30 @@ CALENDARS_CSV_URL = (
     "pub?gid=788362596&single=true&output=csv"
 )
 
+# Preferred source: the Rare Founders admin board feed (set LUMA_CALENDARS_URL,
+# e.g. https://rarefounders-site.vercel.app/api/luma-calendars.csv). If it is unset,
+# fails, or returns no active rows, the Google Sheet above is used instead.
 UA = "luma-london-scraper/1.0 (calendar-list-loader)"
 
 
-def fetch_trusted_calendars() -> list[dict]:
+def _download(url: str) -> str:
+    req = Request(url, headers={"User-Agent": UA})
+    with urlopen(req, timeout=20) as resp:
+        return resp.read().decode("utf-8")
+
+
+def _parse(text: str) -> list[dict]:
     """Return [{url, name}, ...] for every row where Active=TRUE.
 
-    Robust to:
-      - Header capitalisation differences (e.g. "Active" vs "Active (TRUE/FALSE)")
-      - Trailing whitespace
-      - Empty rows
+    Robust to header capitalisation ("Active" vs "Active (TRUE/FALSE)"),
+    trailing whitespace and empty rows.
     """
-    try:
-        req = Request(CALENDARS_CSV_URL, headers={"User-Agent": UA})
-        with urlopen(req, timeout=20) as resp:
-            text = resp.read().decode("utf-8")
-    except Exception as e:
-        print(f"WARN: couldn't fetch trusted calendars sheet: {e}")
-        return []
-
     reader = csv.DictReader(io.StringIO(text))
-    # Normalise header names so a "Active (TRUE/FALSE)" rename doesn't break us.
+
     def get_col(row, *names):
         for k in row.keys():
-            if k.strip().lower() in {n.lower() for n in names}:
-                return row[k].strip()
+            if k and k.strip().lower() in {n.lower() for n in names}:
+                return (row[k] or "").strip()
         return ""
 
     out: list[dict] = []
@@ -57,6 +57,26 @@ def fetch_trusted_calendars() -> list[dict]:
         if url:
             out.append({"url": url, "name": name or url})
     return out
+
+
+def fetch_trusted_calendars() -> list[dict]:
+    primary = os.environ.get("LUMA_CALENDARS_URL", "").strip()
+    if primary:
+        try:
+            cals = _parse(_download(primary))
+            if cals:
+                print(f"Loaded {len(cals)} calendars from LUMA_CALENDARS_URL.")
+                return cals
+            print("WARN: LUMA_CALENDARS_URL returned no active rows; using the Google Sheet.")
+        except Exception as e:
+            print(f"WARN: LUMA_CALENDARS_URL failed ({e}); using the Google Sheet.")
+    try:
+        cals = _parse(_download(CALENDARS_CSV_URL))
+    except Exception as e:
+        print(f"WARN: couldn't fetch trusted calendars sheet: {e}")
+        return []
+    print(f"Loaded {len(cals)} calendars from the Google Sheet.")
+    return cals
 
 
 if __name__ == "__main__":
