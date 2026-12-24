@@ -28333,15 +28333,16 @@
         "operators"
       ],
       "industries": [
-        "devtools"
+        "ai"
       ],
-      "summary": "User group meetup for Amazon Quick practitioners in the UK.",
+      "summary": "AWS Quick user group meetup for agentic AI and generative BI innovators to connect, share ideas and hear customer stories and product updates.",
       "_classified": true,
-      "_classified_at": "2026-10-14T16:15:34.857132+00:00",
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
       "_classified_via": "llm",
       "promoted": false,
-      "_llm_title": "UK Amazon Quick User Group",
-      "_llm_hash": "5ab654a014fa7a25"
+      "_llm_title": "UK AWS Quick User Group",
+      "_llm_hash": "efadc8d6155784e9",
+      "_llm_desc": true
     },
     "evt-Ezi1JRTd3g1H7yN": {
       "event_id": "evt-Ezi1JRTd3g1H7yN",
@@ -28412,19 +28413,19 @@
       "scraped_via_slug": "ai",
       "audiences": [
         "founders",
-        "investors",
-        "GPs"
+        "investors"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "Executive summit recognising leading AI companies and leaders across Europe.",
+      "summary": "Exclusive executive summit connecting FTSE 100 leaders with top AI labs and founders to shape applied AI's future, featuring speakers from major global enterprises.",
       "_classified": true,
-      "_classified_at": "2026-10-14T16:15:34.857132+00:00",
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
       "_classified_via": "llm",
       "promoted": false,
       "_llm_title": "AI Hot 100 Summit London 2027 - Europe Edition (Executive)",
-      "_llm_hash": "5fb063a8302af30e"
+      "_llm_hash": "562cf854cb9ca122",
+      "_llm_desc": true
     },
     "evt-Vkna8CHpBDk29mL": {
       "event_id": "evt-Vkna8CHpBDk29mL",
@@ -28456,16 +28457,16 @@
         "operators"
       ],
       "industries": [
-        "ai",
-        "devtools"
+        "ai"
       ],
-      "summary": "Technical conference on AI infrastructure and deployment alongside ContainerDays.",
+      "summary": "Co-located conference bringing together AI Context and ContainerDays, focusing on production-grade agentic AI systems and cloud-native infrastructure for enterprise deployment.",
       "_classified": true,
-      "_classified_at": "2026-10-14T16:15:34.857132+00:00",
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
       "_classified_via": "llm",
       "promoted": false,
-      "_llm_title": "AI Context (co-located with ContainerDays) London",
-      "_llm_hash": "8724f327e5b87bf7"
+      "_llm_title": "AI Context London",
+      "_llm_hash": "a30977d569e844d1",
+      "_llm_desc": true
     },
     "evt-DIZRfzI1etnnd9D": {
       "event_id": "evt-DIZRfzI1etnnd9D",
@@ -28500,13 +28501,14 @@
       "industries": [
         "ai"
       ],
-      "summary": "Accessible meetup making AI understandable for non-technical and mainstream audiences.",
+      "summary": "Accessible two-day AI conference without jargon or hype, offering practical stories and workshops for developers, leaders and non-technical professionals alike.",
       "_classified": true,
-      "_classified_at": "2026-10-14T16:15:34.857132+00:00",
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
       "_classified_via": "llm",
       "promoted": false,
       "_llm_title": "AI for the rest of us",
-      "_llm_hash": "10e1541308604162"
+      "_llm_hash": "1f6a8cded6936711",
+      "_llm_desc": true
     },
     "evt-VzOtTxntwXOAlCZ": {
       "event_id": "evt-VzOtTxntwXOAlCZ",
@@ -28535,18 +28537,20 @@
       "scraped_via_slug": "ai",
       "audiences": [
         "founders",
+        "operators",
         "investors"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "Panel discussion on AI's impact on the legal sector with leading legal tech firms.",
+      "summary": "A panel discussion on how AI is transforming the legal profession, featuring leaders from Kepler Wolf and Harvey AI examining the future of law firms and legal services.",
       "_classified": true,
-      "_classified_at": "2026-10-14T16:15:34.857132+00:00",
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
       "_classified_via": "llm",
       "promoted": false,
       "_llm_title": "The New Normal (TNN): The Future of...LAW (Kepler Wolf, Harvey.AI, and surprise guest)",
-      "_llm_hash": "6a35259835406418"
+      "_llm_hash": "429a698e77d1e4c0",
+      "_llm_desc": true
     },
     "evt-tBOtFLmjMgNamCl": {
       "event_id": "evt-tBOtFLmjMgNamCl",
@@ -33594,13 +33598,14 @@
         "founders"
       ],
       "industries": [],
-      "summary": "Practical advice on people management and employment law during company growth.",
+      "summary": "Legal masterclass for founders on employment law, covering hiring, firing and scaling team rights with Q&A from Russell Cooke startup experts.",
       "_classified": true,
-      "_classified_at": "2026-10-14T16:15:34.857132+00:00",
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
       "_classified_via": "llm",
       "promoted": false,
       "_llm_title": "Hiring, Firing & Employment Law: Navigating Employment Rights as You Scale",
-      "_llm_hash": "cb33991719ca8968"
+      "_llm_hash": "223c70a44d6ecd13",
+      "_llm_desc": true
     },
     "evt-syUhgDp3Tak60ne": {
       "event_id": "evt-syUhgDp3Tak60ne",
@@ -33631,13 +33636,14 @@
         "founders"
       ],
       "industries": [],
-      "summary": "Guidance on dividing equity among co-founders, advisers and early hires.",
+      "summary": "Practical workshop for founders on structuring equity for co-founders, advisors and early hires, with legal guidance from Russell Cooke.",
       "_classified": true,
-      "_classified_at": "2026-10-14T16:15:34.857132+00:00",
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
       "_classified_via": "llm",
       "promoted": false,
       "_llm_title": "Sweat Equity: Structuring Equity for Co-Founders, Advisors & Early Team Members",
-      "_llm_hash": "99b9abccd853ef4c"
+      "_llm_hash": "36838ca6cf46647f",
+      "_llm_desc": true
     },
     "evt-6TNMH9HpTBwcRwW": {
       "event_id": "evt-6TNMH9HpTBwcRwW",
@@ -42318,14 +42324,18 @@
       "scraped_for_city": "manchester",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "students",
+        "operators"
       ],
       "industries": [],
-      "summary": "Manchester Digital Festival 2027: Talent Fair Hosted by Manchester Digital.",
+      "summary": "Career fair connecting students, graduates and career changers with Manchester tech employers. Explore pathways and opportunities in digital.",
       "_classified": true,
-      "_classified_at": "2026-10-21T10:05:01.485260+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Manchester Digital Festival 2027: Talent Fair",
+      "_llm_hash": "d34490673e723c60",
+      "_llm_desc": true
     },
     "evt-twmY0Eiq8otemYe": {
       "event_id": "evt-twmY0Eiq8otemYe",
@@ -43179,14 +43189,18 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "founders",
+        "operators"
       ],
       "industries": [],
-      "summary": "THE SUMMIT London Hosted by The Meals Collective.",
+      "summary": "Annual gathering for founders and innovators across food, retail and agtech to shape the future of meals.",
       "_classified": true,
-      "_classified_at": "2026-10-22T10:07:11.196893+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "THE SUMMIT",
+      "_llm_hash": "8c6b705ab9963a1b",
+      "_llm_desc": true
     },
     "evt-8xCfkHVrfilH9Gz": {
       "event_id": "evt-8xCfkHVrfilH9Gz",
@@ -49812,16 +49826,19 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "operators"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "The Exchange @ KPMG feat Christina Blacklaws Hosted by Daniel Heymann.",
+      "summary": "LegalTech PodCLUB at KPMG with Christina Blacklaws discussing AI's impact on equality and the future of law for legal professionals.",
       "_classified": true,
-      "_classified_at": "2026-10-27T10:29:51.736886+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "The Exchange @ KPMG feat Christina Blacklaws. Powered by Legalfly",
+      "_llm_hash": "cb47ab8ecebca084",
+      "_llm_desc": true
     },
     "evt-IVbcQcxnXvYyYRH": {
       "event_id": "evt-IVbcQcxnXvYyYRH",
@@ -50885,16 +50902,21 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "GPs"
       ],
       "industries": [
         "climate"
       ],
-      "summary": "HIIdrogen NEXT - Capstone Showcase 2027 Hosted by Sustainable Ventures.",
+      "summary": "Showcase connecting UK hydrogen startups and SMEs with public-sector stakeholders, VCs and corporate offtakers.",
       "_classified": true,
-      "_classified_at": "2026-10-28T11:18:29.829180+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "HIIdrogen NEXT - Capstone Showcase 2027",
+      "_llm_hash": "0feb19bd6fae916f",
+      "_llm_desc": true
     },
     "evt-bJJ3R8aD9Q4RqbM": {
       "event_id": "evt-bJJ3R8aD9Q4RqbM",
@@ -51834,14 +51856,19 @@
       "scraped_for_city": "manchester",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "operators"
       ],
       "industries": [],
-      "summary": "Manchester Digital Festival 2027: Festival Launch Breakfast - 25 years of Manchester Digital Hosted by Manchester Digital.",
+      "summary": "Breakfast launch celebrating 25 years of Manchester Digital, reflecting on the region's tech evolution and future with senior community leaders.",
       "_classified": true,
-      "_classified_at": "2026-10-28T11:18:29.829180+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Manchester Digital Festival 2027: Festival Launch Breakfast - 25 years of Manchester Digital",
+      "_llm_hash": "fa7b2b1a9d952d6b",
+      "_llm_desc": true
     },
     "evt-PLG1OfMFU1ttmNu": {
       "event_id": "evt-PLG1OfMFU1ttmNu",
@@ -53908,11 +53935,14 @@
         "founders"
       ],
       "industries": [],
-      "summary": "Manchester Digital Festival 2027: From Manchester to the World Hosted by Manchester Digital.",
+      "summary": "Founders and tech leaders share scaling stories from Manchester, followed by networking. Hear from Apadmi and Matillion among others.",
       "_classified": true,
-      "_classified_at": "2026-10-29T11:29:22.137355+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Manchester Digital Festival 2027: From Manchester to the World",
+      "_llm_hash": "31f16de71b81aca7",
+      "_llm_desc": true
     },
     "evt-QOPuiKqDmc9qGLu": {
       "event_id": "evt-QOPuiKqDmc9qGLu",
@@ -65779,14 +65809,15 @@
       "audiences": [
         "founders"
       ],
-      "industries": [
-        "ai"
-      ],
-      "summary": "In-House Legal Leaders: A Private Dinner at The Wilderness Hosted by Grant Clark.",
+      "industries": [],
+      "summary": "Closed-door dinner for senior in-house legal leaders to discuss AI's impact on commercial workflows and evolving team roles.",
       "_classified": true,
-      "_classified_at": "2026-11-05T13:08:38.291595+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "In-House Legal Leaders: A Private Dinner at The Wilderness",
+      "_llm_hash": "299ec9b4e7445ded",
+      "_llm_desc": true
     },
     "evt-FmN0jR295SfNxJd": {
       "event_id": "evt-FmN0jR295SfNxJd",
@@ -66614,16 +66645,19 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "operators"
       ],
       "industries": [
         "security"
       ],
-      "summary": "GeoCyclone: Subsea Security - Risks Beneath The Surface Hosted by Dr Craig Jarvis.",
+      "summary": "A monthly London meet-up exploring the intersection of geopolitics and cyber security, this month focusing on subsea cable threats.",
       "_classified": true,
-      "_classified_at": "2026-11-06T12:54:39.836057+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "GeoCyclone: Subsea Security - Risks Beneath The Surface",
+      "_llm_hash": "ab6faa28c5dd4b79",
+      "_llm_desc": true
     },
     "evt-8MKH5TRSAzdLiCI": {
       "event_id": "evt-8MKH5TRSAzdLiCI",
@@ -76506,16 +76540,20 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "operators"
       ],
       "industries": [
-        "ai"
+        "ai",
+        "devtools"
       ],
-      "summary": "AI x Design: Make It Showcase II Hosted by Made by Many.",
+      "summary": "Informal evening of design and AI experiments where makers present agentic tooling work and discuss the shifting design engineering discipline.",
       "_classified": true,
-      "_classified_at": "2026-11-12T13:44:05.127436+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "AI x Design: Make It Showcase II",
+      "_llm_hash": "da6baa4f5ac9c62f",
+      "_llm_desc": true
     },
     "evt-MCbFMelAgJ8FRV0": {
       "event_id": "evt-MCbFMelAgJ8FRV0",
@@ -77813,16 +77851,21 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "operators"
       ],
       "industries": [
-        "ai"
+        "ai",
+        "devtools"
       ],
-      "summary": "AI Builders London - AI Software Factory Edition - Feb 18 Hosted by AI Builders.",
+      "summary": "Community meetup exploring AI software factories, where agents handle code, CI/CD and production operations, with demos and networking for technical builders.",
       "_classified": true,
-      "_classified_at": "2026-11-13T13:02:50.394163+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "AI Builders London - AI Software Factory Edition - Feb 18",
+      "_llm_hash": "6d2897f64251cf8d",
+      "_llm_desc": true
     },
     "evt-gDNf2w8cF72hl5H": {
       "event_id": "evt-gDNf2w8cF72hl5H",
@@ -80247,14 +80290,22 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "angels"
       ],
-      "industries": [],
-      "summary": "Startup Pitch & Networking in London Hosted by Startup Valley.",
+      "industries": [
+        "ai",
+        "healthtech"
+      ],
+      "summary": "Pitch night and structured networking event connecting early-stage founders with investors for candid feedback and funding opportunities.",
       "_classified": true,
-      "_classified_at": "2026-11-15T12:42:21.344799+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Startup Pitch & Networking in London",
+      "_llm_hash": "b025f98940e355e9",
+      "_llm_desc": true
     },
     "evt-CBrsXNR1qnzFFHs": {
       "event_id": "evt-CBrsXNR1qnzFFHs",
@@ -85003,14 +85054,19 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "female founders",
+        "founders",
+        "operators"
       ],
       "industries": [],
-      "summary": "Women+ Tech Leaders Summit 2027 Hosted by London Tech Leaders.",
+      "summary": "A one-day summit bringing together women and non-binary tech leaders for panels, keynotes, and workshops.",
       "_classified": true,
-      "_classified_at": "2026-11-18T13:54:06.695660+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Women+ Tech Leaders Summit 2027",
+      "_llm_hash": "b50d75358c4190b8",
+      "_llm_desc": true
     },
     "evt-ErmTXmso5GczsG7": {
       "event_id": "evt-ErmTXmso5GczsG7",
@@ -90041,14 +90097,19 @@
       "scraped_for_city": "calendar:Britain's Got Startups",
       "scraped_via_slug": "calendar",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "operators"
       ],
       "industries": [],
-      "summary": "Britain's Got Startups: Plymouth Startup & Scale-up Networking Breakfast Hosted by Britain's Got Startups.",
+      "summary": "Relaxed morning networking for South West founders, investors and operators over coffee. No panels, just open conversation and connection.",
       "_classified": true,
-      "_classified_at": "2026-11-21T13:26:10.102456+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Britain's Got Startups: Plymouth Startup & Scale-up Networking Breakfast",
+      "_llm_hash": "d08ee7d66df10d34",
+      "_llm_desc": true
     },
     "evt-2WbrqON1c9tsQME": {
       "event_id": "evt-2WbrqON1c9tsQME",
@@ -90076,14 +90137,19 @@
       "scraped_for_city": "calendar:Britain's Got Startups",
       "scraped_via_slug": "calendar",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "operators"
       ],
       "industries": [],
-      "summary": "Britain's Got Startups: Swansea Startup & Scale-up Networking Breakfast Hosted by Britain's Got Startups.",
+      "summary": "Morning networking for South Wales founders, investors and operators over coffee. No panels, just open conversation and connection.",
       "_classified": true,
-      "_classified_at": "2026-11-21T13:26:10.102456+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Britain's Got Startups: Swansea Startup & Scale-up Networking Breakfast",
+      "_llm_hash": "298662163644e0d5",
+      "_llm_desc": true
     },
     "evt-y3CtiLuJOS7hfgk": {
       "event_id": "evt-y3CtiLuJOS7hfgk",
@@ -90111,14 +90177,19 @@
       "scraped_for_city": "calendar:Britain's Got Startups",
       "scraped_via_slug": "calendar",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "operators"
       ],
       "industries": [],
-      "summary": "Britain's Got Startups: Wrexham Startup & Scale-up Networking Drinks Hosted by Britain's Got Startups.",
+      "summary": "Evening drinks networking for North Wales founders, investors and operators. No panels, just open conversation and connection.",
       "_classified": true,
-      "_classified_at": "2026-11-21T13:26:10.102456+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Britain's Got Startups: Wrexham Startup & Scale-up Networking Drinks",
+      "_llm_hash": "b02fd9607b534e16",
+      "_llm_desc": true
     },
     "evt-vWKR6viqfmLUPOi": {
       "event_id": "evt-vWKR6viqfmLUPOi",
@@ -90146,14 +90217,19 @@
       "scraped_for_city": "calendar:Britain's Got Startups",
       "scraped_via_slug": "calendar",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "operators"
       ],
       "industries": [],
-      "summary": "Britain's Got Startups: Aberdeen Startup & Scale-up Networking Breakfast Hosted by Britain's Got Startups.",
+      "summary": "Morning networking for Scottish founders, investors and operators over coffee in Aberdeen. No panels, just open conversation.",
       "_classified": true,
-      "_classified_at": "2026-11-21T13:26:10.102456+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Britain's Got Startups: Aberdeen Startup & Scale-up Networking Breakfast",
+      "_llm_hash": "9d65b590e2a9b0be",
+      "_llm_desc": true
     },
     "evt-k7ZMac4DBQCuAhN": {
       "event_id": "evt-k7ZMac4DBQCuAhN",
@@ -90181,14 +90257,19 @@
       "scraped_for_city": "calendar:Britain's Got Startups",
       "scraped_via_slug": "calendar",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "operators"
       ],
       "industries": [],
-      "summary": "Britain's Got Startups: Dundee Startup & Scale-up Networking Drinks Hosted by Britain's Got Startups.",
+      "summary": "Evening drinks networking for Scottish founders, investors and operators in Dundee. No panels, just open conversation.",
       "_classified": true,
-      "_classified_at": "2026-11-21T13:26:10.102456+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Britain's Got Startups: Dundee Startup & Scale-up Networking Drinks",
+      "_llm_hash": "e9a05e77a140d6db",
+      "_llm_desc": true
     },
     "evt-csFLCBxrtdGktD9": {
       "event_id": "evt-csFLCBxrtdGktD9",
@@ -90216,14 +90297,19 @@
       "scraped_for_city": "calendar:Britain's Got Startups",
       "scraped_via_slug": "calendar",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "operators"
       ],
       "industries": [],
-      "summary": "Britain's Got Startups: Edinburgh Startup & Scale-up Networking Breakfast Hosted by Britain's Got Startups.",
+      "summary": "Morning networking for Scottish founders, investors and operators over coffee in Edinburgh. No panels, just open conversation.",
       "_classified": true,
-      "_classified_at": "2026-11-21T13:26:10.102456+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Britain's Got Startups: Edinburgh Startup & Scale-up Networking Breakfast",
+      "_llm_hash": "46b3159bc464e3af",
+      "_llm_desc": true
     },
     "evt-YAGzfjn0VPOXuCg": {
       "event_id": "evt-YAGzfjn0VPOXuCg",
@@ -90251,14 +90337,19 @@
       "scraped_for_city": "calendar:Britain's Got Startups",
       "scraped_via_slug": "calendar",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "operators"
       ],
       "industries": [],
-      "summary": "Britain's Got Startups: Bath Startup & Scale-up Networking Drinks Hosted by Britain's Got Startups.",
+      "summary": "Evening drinks networking for South West founders, investors and operators in Bath. No panels, just open conversation.",
       "_classified": true,
-      "_classified_at": "2026-11-21T13:26:10.102456+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Britain's Got Startups: Bath Startup & Scale-up Networking Drinks",
+      "_llm_hash": "1955f6230e00eaae",
+      "_llm_desc": true
     },
     "evt-TFqVxSgWqCh46wD": {
       "event_id": "evt-TFqVxSgWqCh46wD",
@@ -90286,14 +90377,19 @@
       "scraped_for_city": "calendar:Britain's Got Startups",
       "scraped_via_slug": "calendar",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "operators"
       ],
       "industries": [],
-      "summary": "Britain's Got Startups: Brighton Startup & Scale-up Networking Breakfast Hosted by Britain's Got Startups.",
+      "summary": "Morning networking for South East founders, investors and operators over coffee in Brighton. No panels, just open conversation.",
       "_classified": true,
-      "_classified_at": "2026-11-21T13:26:10.102456+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Britain's Got Startups: Brighton Startup & Scale-up Networking Breakfast",
+      "_llm_hash": "501976a6882e0233",
+      "_llm_desc": true
     },
     "evt-8JoHj5McoVxopVj": {
       "event_id": "evt-8JoHj5McoVxopVj",
@@ -90321,14 +90417,19 @@
       "scraped_for_city": "calendar:Britain's Got Startups",
       "scraped_via_slug": "calendar",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "operators"
       ],
       "industries": [],
-      "summary": "Britain's Got Startups: Cambridge Startup & Scale-up Networking Drinks Hosted by Britain's Got Startups.",
+      "summary": "Evening drinks networking for East of England founders, investors and operators in Cambridge. No panels, just open conversation.",
       "_classified": true,
-      "_classified_at": "2026-11-21T13:26:10.102456+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Britain's Got Startups: Cambridge Startup & Scale-up Networking Drinks",
+      "_llm_hash": "80591dc8b259801a",
+      "_llm_desc": true
     },
     "evt-0HH2P491mxnwT8k": {
       "event_id": "evt-0HH2P491mxnwT8k",
@@ -90356,14 +90457,19 @@
       "scraped_for_city": "calendar:Britain's Got Startups",
       "scraped_via_slug": "calendar",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "operators"
       ],
       "industries": [],
-      "summary": "Britain's Got Startups: Norwich Startup & Scale-up Networking Breakfast Hosted by Britain's Got Startups.",
+      "summary": "Morning networking for East of England founders, investors and operators over coffee in Norwich. No panels, just open conversation.",
       "_classified": true,
-      "_classified_at": "2026-11-21T13:26:10.102456+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Britain's Got Startups: Norwich Startup & Scale-up Networking Breakfast",
+      "_llm_hash": "3c9db71bb25058b6",
+      "_llm_desc": true
     },
     "evt-hFKFLCLCz2FFVIU": {
       "event_id": "evt-hFKFLCLCz2FFVIU",
@@ -90391,14 +90497,18 @@
       "scraped_for_city": "calendar:Britain's Got Startups",
       "scraped_via_slug": "calendar",
       "audiences": [
-        "founders"
+        "founders",
+        "investors"
       ],
       "industries": [],
-      "summary": "Britain's Got Startups: Northern Showcase Hosted by Britain's Got Startups.",
+      "summary": "Manchester pitching event connecting Northern and Midlands founders with active investors. Features pitch sessions, speed dating and networking for early-stage businesses raising capital.",
       "_classified": true,
-      "_classified_at": "2026-11-21T13:26:10.102456+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Britain's Got Startups: Northern Showcase",
+      "_llm_hash": "d2d9f4f82f18e61f",
+      "_llm_desc": true
     },
     "evt-TCMIkT5zIBKFJb3": {
       "event_id": "evt-TCMIkT5zIBKFJb3",
@@ -91020,16 +91130,21 @@
       "scraped_for_city": "manchester",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "operators"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "AI Work & Skills Forum Executive Roundtable: North west Hosted by Isa Mutlib.",
+      "summary": "Executive roundtable in Manchester exploring how AI is reshaping work, skills and economic growth across the North West.",
       "_classified": true,
-      "_classified_at": "2026-11-22T13:17:40.797854+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "AI Work & Skills Forum Executive Roundtable: North west",
+      "_llm_hash": "b9a47879ad15c3f8",
+      "_llm_desc": true
     },
     "evt-JUcqkT7kGgvIS7Y": {
       "event_id": "evt-JUcqkT7kGgvIS7Y",
@@ -92070,16 +92185,21 @@
       "scraped_for_city": "cambridge",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "operators"
       ],
       "industries": [
         "deeptech"
       ],
-      "summary": "Deep Tech Coffee Hosted by Gemma Siddall.",
+      "summary": "Casual coffee morning for the deep tech community to connect and discuss science and technology entrepreneurship.",
       "_classified": true,
-      "_classified_at": "2026-11-23T15:55:10.384242+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Deep Tech Coffee",
+      "_llm_hash": "722238583cb3bad3",
+      "_llm_desc": true
     },
     "evt-4CeFu5HAifezKIE": {
       "event_id": "evt-4CeFu5HAifezKIE",
@@ -94173,14 +94293,17 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "operators"
       ],
       "industries": [],
-      "summary": "Cool Under Pressure: A data centre Tech Day with Altnets, HellermannTyton, Cannon and Gripple. Hosted by Altnets.",
+      "summary": "Invite-only afternoon for data centre professionals exploring connectivity, cooling and containment solutions from industry specialists.",
       "_classified": true,
-      "_classified_at": "2026-11-25T15:32:11.872930+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Cool Under Pressure: A data centre Tech Day with Altnets, HellermannTyton, Cannon and Gripple.",
+      "_llm_hash": "ff98e3dbaf254945",
+      "_llm_desc": true
     },
     "evt-9cCSd9iCpIv6z94": {
       "event_id": "evt-9cCSd9iCpIv6z94",
@@ -94539,16 +94662,19 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "operators"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "Out of Range: AI workshop for Reward Hosted by Giac.",
+      "summary": "Hands-on AI workshop for reward professionals to build tools for their own jobs using Lovable.",
       "_classified": true,
-      "_classified_at": "2026-11-25T15:32:11.872930+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Out of Range: AI workshop for Reward",
+      "_llm_hash": "cb48baac261d2597",
+      "_llm_desc": true
     },
     "evt-3uwfntu7TCWYBqc": {
       "event_id": "evt-3uwfntu7TCWYBqc",
@@ -94618,16 +94744,22 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "crypto",
       "audiences": [
-        "founders"
+        "investors",
+        "GPs",
+        "LPs"
       ],
       "industries": [
-        "crypto"
+        "crypto",
+        "fintech"
       ],
-      "summary": "London Blockchain: Institutional Investment Summit Hosted by London Blockchain Conference.",
+      "summary": "A full-day summit examining the commercial case for institutional adoption of tokenised assets, programmable settlement and digital asset infrastructure.",
       "_classified": true,
-      "_classified_at": "2026-11-25T15:32:11.872930+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "London Blockchain: Institutional Investment Summit",
+      "_llm_hash": "7732972a7107717f",
+      "_llm_desc": true
     },
     "evt-5jneFJzpiBtibO2": {
       "event_id": "evt-5jneFJzpiBtibO2",
@@ -95502,14 +95634,18 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "founders",
+        "investors"
       ],
       "industries": [],
-      "summary": "The Secret After Party \u2014 Reverse Network Meet Hosted by staaake.",
+      "summary": "An intimate late-night gathering for London founders and investors, with no panels or forced networking\u2014just genuine conversations.",
       "_classified": true,
-      "_classified_at": "2026-11-26T15:06:19.059218+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "The Secret After Party \u2014 Reverse Network Meet",
+      "_llm_hash": "64d4e6fb25b36b87",
+      "_llm_desc": true
     },
     "evt-jnCUltBRSMtQRmO": {
       "event_id": "evt-jnCUltBRSMtQRmO",
@@ -95537,14 +95673,17 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "students"
       ],
       "industries": [],
-      "summary": "LegalTech Talent Fair | London \u2014 DealTechno \u00d7 BARBRI Hosted by DealTechno.",
+      "summary": "A careers fair for final-year law students and graduates to explore opportunities at the intersection of law, technology, and business.",
       "_classified": true,
-      "_classified_at": "2026-11-26T15:06:19.059218+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "LegalTech Talent Fair | London \u2014 DealTechno \u00d7 BARBRI",
+      "_llm_hash": "5f5e3cea8354e3fa",
+      "_llm_desc": true
     },
     "evt-68eAafhhcB3hhMc": {
       "event_id": "evt-68eAafhhcB3hhMc",
@@ -95575,11 +95714,14 @@
         "founders"
       ],
       "industries": [],
-      "summary": "Founder Nation: Breakie @ The Savoy Hosted by Andrew Browning.",
+      "summary": "An invite-only breakfast at The Savoy for founders of rapidly scaling startups to share challenges and problem-solve together.",
       "_classified": true,
-      "_classified_at": "2026-11-26T15:06:19.059218+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Founder Nation: Breakie @ The Savoy",
+      "_llm_hash": "8fb3187a2c0dccf2",
+      "_llm_desc": true
     },
     "evt-FkEsG15TfTeasAm": {
       "event_id": "evt-FkEsG15TfTeasAm",
@@ -95607,14 +95749,21 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "angels",
+        "GPs",
+        "operators"
       ],
       "industries": [],
-      "summary": "Startup Pitch & Networking in London Hosted by Startup Valley.",
+      "summary": "Founders pitch live to angels and VCs, with structured networking for entrepreneurs and investors in London.",
       "_classified": true,
-      "_classified_at": "2026-11-26T15:06:19.059218+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Startup Pitch & Networking in London",
+      "_llm_hash": "9930d573e68ebea8",
+      "_llm_desc": true
     },
     "evt-9TnACYeI5IRxCPr": {
       "event_id": "evt-9TnACYeI5IRxCPr",
@@ -95930,17 +96079,21 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "operators"
       ],
       "industries": [
         "ai",
         "devtools"
       ],
-      "summary": "[London] The Future of AI-Native Software Engineering: Community Meetup Hosted by Rachel Johnson.",
+      "summary": "Evening meetup exploring AI-native software engineering innovations, bringing together developers, architects and engineering leaders from across the community.",
       "_classified": true,
-      "_classified_at": "2026-11-26T15:06:19.059218+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "[London] The Future of AI-Native Software Engineering: Community Meetup",
+      "_llm_hash": "eea8ac7e3b58d961",
+      "_llm_desc": true
     },
     "evt-mbddjnBIC45FRYJ": {
       "event_id": "evt-mbddjnBIC45FRYJ",
@@ -96958,14 +97111,20 @@
       "scraped_for_city": "manchester",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "angels",
+        "operators"
       ],
       "industries": [],
-      "summary": "Silicon Mingle Manchester: January Mingle Hosted by Silicon Mingle Manchester.",
+      "summary": "Relaxed monthly networking mixer in Manchester for founders, investors and tech professionals. No pitches or panels, just conversation and connection.",
       "_classified": true,
-      "_classified_at": "2026-11-27T14:58:31.620783+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Silicon Mingle Manchester: January Mingle",
+      "_llm_hash": "726b3d340b650726",
+      "_llm_desc": true
     },
     "evt-DabgDiIY1HfOnaL": {
       "event_id": "evt-DabgDiIY1HfOnaL",
@@ -99070,14 +99229,19 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "operators"
       ],
       "industries": [],
-      "summary": "Runway by Sifted VI Hosted by Georgina Miles.",
+      "summary": "A Valentine's-themed 5k group run along the Thames for people across London's tech ecosystem, followed by drinks.",
       "_classified": true,
-      "_classified_at": "2026-11-30T16:50:25.237415+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Runway by Sifted VI",
+      "_llm_hash": "f031a030ecf428ba",
+      "_llm_desc": true
     },
     "evt-qsLafqTvqdJz2m8": {
       "event_id": "evt-qsLafqTvqdJz2m8",
@@ -100397,14 +100561,20 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "angels",
+        "students"
       ],
       "industries": [],
-      "summary": "Future Founders Hackathon Hosted by Sam Baldwin.",
+      "summary": "Hackathon bringing together builders, leaders and investors in the startup ecosystem.",
       "_classified": true,
-      "_classified_at": "2026-12-01T23:45:35.995369+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Future Founders Hackathon",
+      "_llm_hash": "e1aeef7c953ca701",
+      "_llm_desc": true
     },
     "evt-W5JIoiN4O1V0GWg": {
       "event_id": "evt-W5JIoiN4O1V0GWg",
@@ -101050,17 +101220,20 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "operators"
       ],
       "industries": [
         "ai",
         "healthtech"
       ],
-      "summary": "Age of AI Europe Hosted by Pharma Brands.",
+      "summary": "Pharma-focused conference exploring how marketing and medical leaders can create distinctive value and stay relevant as AI makes expertise abundant.",
       "_classified": true,
-      "_classified_at": "2026-12-01T23:45:35.995369+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Age of AI Europe",
+      "_llm_hash": "62c0fdc04c131ce1",
+      "_llm_desc": true
     },
     "evt-XNmxnhG3KLefoXV": {
       "event_id": "evt-XNmxnhG3KLefoXV",
@@ -101088,17 +101261,22 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "operators"
       ],
       "industries": [
         "ai",
-        "deeptech"
+        "climate"
       ],
-      "summary": "Risk in an Uncertain World: AI, Modelling and Decision-Making Hosted by WilbeLABS.",
+      "summary": "UCL Engineering series exploring how AI and advanced computing are transforming climate-risk modelling, insurance and investment decision-making.",
       "_classified": true,
-      "_classified_at": "2026-12-01T23:45:35.995369+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Risk in an Uncertain World: AI, Modelling and Decision-Making",
+      "_llm_hash": "89d3f9928777d4f5",
+      "_llm_desc": true
     },
     "evt-EuyjZGUBVqagOZS": {
       "event_id": "evt-EuyjZGUBVqagOZS",
@@ -102178,16 +102356,21 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "operators"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "Cities Outlook 2027 - London Evening launch reception Hosted by Centre for Cities.",
+      "summary": "Evening launch of Centre for Cities' annual report examining UK urban economic performance and AI's impact on city economies.",
       "_classified": true,
-      "_classified_at": "2026-12-03T04:53:34.002537+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Cities Outlook 2027 - London Evening launch reception",
+      "_llm_hash": "1f0a36b1f52095dd",
+      "_llm_desc": true
     },
     "evt-3RiuNHdahCO3J7s": {
       "event_id": "evt-3RiuNHdahCO3J7s",
@@ -102215,16 +102398,21 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "operators",
+        "investors",
+        "angels",
+        "GPs"
       ],
-      "industries": [
-        "ai"
-      ],
-      "summary": "TechEx Global 2027 Hosted by Charlie Herne.",
+      "industries": [],
+      "summary": "Large-scale technology expo at Olympia London with eight co-located events, 250+ speakers and 9,000+ enterprise attendees across multiple sectors.",
       "_classified": true,
-      "_classified_at": "2026-12-03T04:53:34.002537+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "TechEx Global 2027",
+      "_llm_hash": "52fba70f3bdcf959",
+      "_llm_desc": true
     },
     "evt-VeUn8nv0N1SxyFv": {
       "event_id": "evt-VeUn8nv0N1SxyFv",
@@ -102334,14 +102522,18 @@
       "scraped_for_city": "edinburgh",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "founders",
+        "investors"
       ],
       "industries": [],
-      "summary": "Founders Meetup Edinburgh - January 2027 Hosted by Selby Cary.",
+      "summary": "Founder-focused meetup in Edinburgh with tactical fireside chats, speed networking and community shoutouts for startup builders.",
       "_classified": true,
-      "_classified_at": "2026-12-03T04:53:34.002537+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Founders Meetup Edinburgh - January 2027",
+      "_llm_hash": "52c965e552cd6867",
+      "_llm_desc": true
     },
     "evt-zOOJIFmncsQUsi6": {
       "event_id": "evt-zOOJIFmncsQUsi6",
@@ -103323,16 +103515,22 @@
       "scraped_for_city": "calendar:AI Collective",
       "scraped_via_slug": "calendar",
       "audiences": [
-        "founders"
+        "founders",
+        "operators",
+        "investors",
+        "students"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "AI Barcelona Community Virtual Gathering 2027 (w/ The AI Collective) Hosted by AI Collective.",
+      "summary": "Virtual gathering of AI Barcelona Community with The AI Collective, featuring two speakers and community discussion on real-world AI applications.",
       "_classified": true,
-      "_classified_at": "2026-12-04T05:53:10.725094+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "AI Barcelona Community Virtual Gathering 2027 (w/ The AI Collective)",
+      "_llm_hash": "0a794a85d23d0d5f",
+      "_llm_desc": true
     },
     "evt-3OQEzDtKjdowEq7": {
       "event_id": "evt-3OQEzDtKjdowEq7",
@@ -104322,16 +104520,20 @@
       "scraped_for_city": "oxford",
       "scraped_via_slug": "tech",
       "audiences": [
+        "students",
         "founders"
       ],
       "industries": [
         "healthtech"
       ],
-      "summary": "IGNITE Idea Generation Workshop Hosted by Oxford Biotech Society.",
+      "summary": "A workshop by Oxford Biotech Society focused on generating ideas in the biotech and life sciences space at the BioEscalator Hub.",
       "_classified": true,
-      "_classified_at": "2026-12-06T14:20:56.452507+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "IGNITE Idea Generation Workshop",
+      "_llm_hash": "c51e060f406ba690",
+      "_llm_desc": true
     },
     "evt-5pHPa9axACJnWYg": {
       "event_id": "evt-5pHPa9axACJnWYg",
@@ -104843,14 +105045,20 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "operators"
       ],
-      "industries": [],
-      "summary": "Modal x Dex: Climb with Olympian Molly Thompson-Smith Hosted by Johannah D.",
+      "industries": [
+        "ai",
+        "devtools"
+      ],
+      "summary": "Invite-only climbing evening with Team GB's Molly Thompson-Smith, aimed at engineers from Modal and Dex communities.",
       "_classified": true,
-      "_classified_at": "2026-12-07T16:55:03.122061+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Modal x Dex: Climb with Olympian Molly Thompson-Smith",
+      "_llm_hash": "6d61addd19aaae37",
+      "_llm_desc": true
     },
     "evt-hun2kMm2Euz1UVb": {
       "event_id": "evt-hun2kMm2Euz1UVb",
@@ -105001,16 +105209,20 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "operators"
       ],
       "industries": [
-        "ai"
+        "ai",
+        "creator"
       ],
-      "summary": "The Creators Pitch in partnership with CapCut | 180 SohoHouse | AI Film creators Hosted by Create Connect.",
+      "summary": "Pitch event for AI film creators to win CapCut backing and entry to its exclusive creator programme.",
       "_classified": true,
-      "_classified_at": "2026-12-07T16:55:03.122061+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "The Creators Pitch in partnership with CapCut | 180 SohoHouse | AI Film creators",
+      "_llm_hash": "61976a1da9054521",
+      "_llm_desc": true
     },
     "evt-8WDRoHQBIbwDmPX": {
       "event_id": "evt-8WDRoHQBIbwDmPX",
@@ -105038,16 +105250,20 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "operators"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "kagent 1.0 on Agent Substrate with agentgateway: Why a Pod Isn\u2019t the Right Unit for an Agent Hosted by Agentic AI Foundation.",
+      "summary": "Hands-on workshop on running AI agents efficiently on Kubernetes using kagent 1.0 and Agent Substrate, with demos and exercises.",
       "_classified": true,
-      "_classified_at": "2026-12-07T16:55:03.122061+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Hands-on Workshop: Running AI Agents Beyond Kubernetes Pods with kagent 1.0",
+      "_llm_hash": "0f6957cb3d38cb38",
+      "_llm_desc": true
     },
     "evt-AX3CVRxMFQmHTBg": {
       "event_id": "evt-AX3CVRxMFQmHTBg",
@@ -105075,16 +105291,21 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "operators",
+        "investors"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "Elyos Dinner Club: Lifting the lid on AI Agents for field services - January 2027 Hosted by Adrian Johnston.",
+      "summary": "Dinner hosted by Elyos AI founders for field services leaders to discuss AI agents, LLMs and efficiency in help desks and contact centres.",
       "_classified": true,
-      "_classified_at": "2026-12-07T16:55:03.122061+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Elyos Dinner Club: Lifting the lid on AI Agents for field services - January 2027",
+      "_llm_hash": "bef8bb53fca8ae5d",
+      "_llm_desc": true
     },
     "evt-97Lmf48H8oTrMDC": {
       "event_id": "evt-97Lmf48H8oTrMDC",
@@ -105151,16 +105372,20 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "crypto",
       "audiences": [
-        "founders"
+        "founders",
+        "operators"
       ],
       "industries": [
         "crypto"
       ],
-      "summary": "BitDevs - Socratic Seminar #56 Hosted by Antidote BTC.",
+      "summary": "A technical Socratic seminar discussing the latest Bitcoin research and protocol developments, aimed at those with a basic understanding of how Bitcoin works.",
       "_classified": true,
-      "_classified_at": "2026-12-07T16:55:03.122061+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "BitDevs - Socratic Seminar #56",
+      "_llm_hash": "35b9d31d3529c203",
+      "_llm_desc": true
     },
     "evt-gvas4HI7WBHqf2y": {
       "event_id": "evt-gvas4HI7WBHqf2y",
@@ -105188,16 +105413,20 @@
       "scraped_for_city": "oxford",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "operators"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "The Oxford Agentic Bootcamp Hosted by Drummond Gilbert.",
+      "summary": "Hands-on bootcamp in Oxford on building agentic AI workflows without coding. Design multi-agent systems and implementation strategies for real workplace use.",
       "_classified": true,
-      "_classified_at": "2026-12-07T16:55:03.122061+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "The Oxford Agentic Bootcamp",
+      "_llm_hash": "22ca0a126376555f",
+      "_llm_desc": true
     },
     "evt-aHXEBgXB0A0d7Or": {
       "event_id": "evt-aHXEBgXB0A0d7Or",
@@ -105466,14 +105695,18 @@
       "scraped_for_city": "calendar:SeedLegals",
       "scraped_via_slug": "calendar",
       "audiences": [
-        "founders"
+        "founders",
+        "investors"
       ],
       "industries": [],
-      "summary": "The Pitch Regional Final - Edinburgh Hosted by SeedLegals.",
+      "summary": "Regional pitching competition where Scottish startups pitch for 90 seconds to win a place at the Grand Final, with investor judges and networking.",
       "_classified": true,
-      "_classified_at": "2026-12-07T16:55:03.122061+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "The Pitch Regional Final - Edinburgh",
+      "_llm_hash": "db181f4969715be7",
+      "_llm_desc": true
     },
     "evt-ZFyusdYRcOaK5xF": {
       "event_id": "evt-ZFyusdYRcOaK5xF",
@@ -105501,14 +105734,18 @@
       "scraped_for_city": "calendar:SeedLegals",
       "scraped_via_slug": "calendar",
       "audiences": [
-        "founders"
+        "founders",
+        "investors"
       ],
       "industries": [],
-      "summary": "The Pitch Regional Final - Manchester Hosted by SeedLegals.",
+      "summary": "Regional pitching competition where Northern startups pitch for 90 seconds to win a place at the Grand Final, with investor judges and networking.",
       "_classified": true,
-      "_classified_at": "2026-12-07T16:55:03.122061+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "The Pitch Regional Final - Manchester",
+      "_llm_hash": "67994f6c80dea037",
+      "_llm_desc": true
     },
     "evt-8yOkyE4RH19M51P": {
       "event_id": "evt-8yOkyE4RH19M51P",
@@ -105536,14 +105773,18 @@
       "scraped_for_city": "calendar:SeedLegals",
       "scraped_via_slug": "calendar",
       "audiences": [
-        "founders"
+        "founders",
+        "investors"
       ],
       "industries": [],
-      "summary": "The Pitch Regional Final - Birmingham Hosted by SeedLegals.",
+      "summary": "Midlands startups pitch in 90 seconds for a place at the Grand Final of SeedLegals' UK pitching competition, with investor feedback and networking.",
       "_classified": true,
-      "_classified_at": "2026-12-07T16:55:03.122061+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "The Pitch Regional Final - Birmingham",
+      "_llm_hash": "9f17acc03e9a7daf",
+      "_llm_desc": true
     },
     "evt-L6mEQiCCPlB9xlz": {
       "event_id": "evt-L6mEQiCCPlB9xlz",
@@ -105571,14 +105812,18 @@
       "scraped_for_city": "bristol",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "founders",
+        "investors"
       ],
       "industries": [],
-      "summary": "The Pitch Regional Final - Bristol Hosted by SeedLegals.",
+      "summary": "Regional pitching competition where South West startups pitch for 90 seconds to win a place at the Grand Final, with investor judges and networking.",
       "_classified": true,
-      "_classified_at": "2026-12-07T16:55:03.122061+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "The Pitch Regional Final - Bristol",
+      "_llm_hash": "e76be3d6457adadd",
+      "_llm_desc": true
     },
     "evt-QQBk1DZmijrVy1L": {
       "event_id": "evt-QQBk1DZmijrVy1L",
@@ -105606,14 +105851,18 @@
       "scraped_for_city": "calendar:SeedLegals",
       "scraped_via_slug": "calendar",
       "audiences": [
-        "founders"
+        "founders",
+        "investors"
       ],
       "industries": [],
-      "summary": "The Pitch Regional Final - Oxford Hosted by SeedLegals.",
+      "summary": "Oxford startups compete in SeedLegals' pitching competition with 90-second pitches, investor panels and founder networking for a Grand Final spot.",
       "_classified": true,
-      "_classified_at": "2026-12-07T16:55:03.122061+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "The Pitch Regional Final - Oxford",
+      "_llm_hash": "ae461abbbbe7d081",
+      "_llm_desc": true
     },
     "evt-rf81C4CxwTV62Yh": {
       "event_id": "evt-rf81C4CxwTV62Yh",
@@ -105641,14 +105890,18 @@
       "scraped_for_city": "cambridge",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "founders",
+        "investors"
       ],
       "industries": [],
-      "summary": "The Pitch Regional Final - Cambridge Hosted by SeedLegals.",
+      "summary": "Regional pitching competition in Cambridge where startups compete for a place at the national grand final.",
       "_classified": true,
-      "_classified_at": "2026-12-07T16:55:03.122061+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "The Pitch Regional Final - Cambridge",
+      "_llm_hash": "f67a1656a15bc590",
+      "_llm_desc": true
     },
     "evt-iC4Fq7GxtGuW16A": {
       "event_id": "evt-iC4Fq7GxtGuW16A",
@@ -105757,15 +106010,20 @@
       "scraped_for_city": "calendar:Female Founders Rise",
       "scraped_via_slug": "calendar",
       "audiences": [
+        "female founders",
         "founders",
-        "female founders"
+        "angels",
+        "investors"
       ],
       "industries": [],
-      "summary": "What Is My Company Worth? with Associate Professor John Mullins, London Business School Hosted by Female Founders Rise.",
+      "summary": "LBS professor John Mullins on startup valuation science and art, for founders raising investment and angels deploying capital.",
       "_classified": true,
-      "_classified_at": "2026-12-07T16:55:03.122061+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "What Is My Company Worth? with Associate Professor John Mullins, London Business School",
+      "_llm_hash": "26a099cf2550aa2f",
+      "_llm_desc": true
     },
     "evt-UFCbp7AcCQ4MGHn": {
       "event_id": "evt-UFCbp7AcCQ4MGHn",
@@ -106029,14 +106287,18 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "founders",
+        "operators"
       ],
       "industries": [],
-      "summary": "Dev Grind Hosted by Vasily Alekseenko.",
+      "summary": "A focused co-working day for developers and technical founders to ship code without talks, pitches, or hackathon distractions.",
       "_classified": true,
-      "_classified_at": "2026-12-08T16:36:55.912833+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Dev Grind",
+      "_llm_hash": "307fea8d9c90995c",
+      "_llm_desc": true
     },
     "evt-0A3z7Qsc3Ci2SME": {
       "event_id": "evt-0A3z7Qsc3Ci2SME",
@@ -106310,16 +106572,21 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "operators"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "Cities Outlook 2027 - London Evening launch reception Hosted by Centre for Cities.",
+      "summary": "Evening launch of Centre for Cities' annual report examining UK urban economic performance and AI's impact on city economies.",
       "_classified": true,
-      "_classified_at": "2026-12-08T16:36:55.912833+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Cities Outlook 2027 - London Evening launch reception",
+      "_llm_hash": "1f0a36b1f52095dd",
+      "_llm_desc": true
     },
     "evt-Nvgk7UorCnQMvat": {
       "event_id": "evt-Nvgk7UorCnQMvat",
@@ -106430,14 +106697,17 @@
       "scraped_for_city": "manchester",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "operators"
       ],
       "industries": [],
-      "summary": "RSE Leaders & Aspiring Leaders @ Manchester Hosted by Michael Donnay.",
+      "summary": "Workshop for research software engineering leaders on EDIA, inclusive leadership and addressing structural inequalities in the profession.",
       "_classified": true,
-      "_classified_at": "2026-12-08T16:36:55.912833+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "RSE Leaders & Aspiring Leaders @ Manchester",
+      "_llm_hash": "c01202d1367f6a84",
+      "_llm_desc": true
     },
     "evt-o5oo3YEpOmYthGz": {
       "event_id": "evt-o5oo3YEpOmYthGz",
@@ -107440,16 +107710,20 @@
       "scraped_for_city": "manchester",
       "scraped_via_slug": "ai",
       "audiences": [
+        "students",
         "founders"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "Build with AI: From Idea to Reality \ud83d\ude80 Hosted by MEC.",
+      "summary": "MEC programme helping Manchester students and recent grads use AI tools to build prototypes and launch ideas. Three workshops, mixer and prizes.",
       "_classified": true,
-      "_classified_at": "2026-12-09T18:53:04.461640+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Build with AI: From Idea to Reality \ud83d\ude80",
+      "_llm_hash": "deba09a863a4a03a",
+      "_llm_desc": true
     },
     "evt-aYr4XLt1Kzi8miY": {
       "event_id": "evt-aYr4XLt1Kzi8miY",
@@ -107556,16 +107830,20 @@
       "scraped_for_city": "leeds",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "operators"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "Bots Anonymous #1, Leeds Hosted by Reza.",
+      "summary": "Leeds meetup for builders of AI agents, assistants and automations to share honest stories of what worked, what broke and what it cost.",
       "_classified": true,
-      "_classified_at": "2026-12-09T18:53:04.461640+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Bots Anonymous #1, Leeds",
+      "_llm_hash": "feb3a1b3ace7fe1c",
+      "_llm_desc": true
     },
     "evt-ai9yU98xAjpmDjc": {
       "event_id": "evt-ai9yU98xAjpmDjc",
@@ -107631,14 +107909,18 @@
       "scraped_for_city": "calendar:SeedLegals",
       "scraped_via_slug": "calendar",
       "audiences": [
-        "founders"
+        "founders",
+        "investors"
       ],
       "industries": [],
-      "summary": "The Pitch Regional Final - London Hosted by SeedLegals.",
+      "summary": "London's most promising startups pitch in 90 seconds at the final regional heat of SeedLegals' UK-wide competition, with investors and networking.",
       "_classified": true,
-      "_classified_at": "2026-12-09T18:53:04.461640+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "The Pitch Regional Final - London",
+      "_llm_hash": "69c8867db0913bd7",
+      "_llm_desc": true
     },
     "evt-r72xTKSQ4XjMJln": {
       "event_id": "evt-r72xTKSQ4XjMJln",
@@ -108032,11 +108314,14 @@
       "industries": [
         "ai"
       ],
-      "summary": "Founder Nation: Co-working & Advisory Board Day - London - Come Build Together Hosted by Miriam Deas.",
+      "summary": "Co-working day for approved Founder Nation members with advisory board sessions on fundraising, employment law and AI automation.",
       "_classified": true,
-      "_classified_at": "2026-12-10T20:47:24.204043+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Founder Nation: Co-working & Advisory Board Day - London - Come Build Together",
+      "_llm_hash": "e8997df47c89a04b",
+      "_llm_desc": true
     },
     "evt-qwDGackrNyP3sgv": {
       "event_id": "evt-qwDGackrNyP3sgv",
@@ -108590,17 +108875,20 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "operators"
       ],
       "industries": [
-        "ai",
-        "devtools"
+        "ai"
       ],
-      "summary": "The Agent Engineering (AgentEng) Conference London: Builder's Edition Hosted by Shashi Jagtap.",
+      "summary": "Technical one-day conference focused on building, evaluating and running AI agents in production, aimed at engineers and technical leaders behind agentic systems.",
       "_classified": true,
-      "_classified_at": "2026-12-11T21:54:40.586826+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "The Agent Engineering (AgentEng) Conference London: Builder's Edition",
+      "_llm_hash": "012e390f10980287",
+      "_llm_desc": true
     },
     "evt-dT4HRQ2HRaaBZ6y": {
       "event_id": "evt-dT4HRQ2HRaaBZ6y",
@@ -108628,16 +108916,19 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "crypto",
       "audiences": [
-        "founders"
+        "investors"
       ],
       "industries": [
         "crypto"
       ],
-      "summary": "Smart Strategies Digital Assets Forum - Onchain Yield Without the Stress: Sushi, Cocktails & Views Hosted by Smart Strategies.",
+      "summary": "An exclusive evening event with drinks, sushi and views at the Heron Tower for those interested in onchain yield and digital asset strategies.",
       "_classified": true,
-      "_classified_at": "2026-12-11T21:54:40.586826+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Smart Strategies Digital Assets Forum - Onchain Yield Without the Stress: Sushi, Cocktails & Views",
+      "_llm_hash": "cc6d800b10ccbfbd",
+      "_llm_desc": true
     },
     "evt-aDHLshHCQKgzsRe": {
       "event_id": "evt-aDHLshHCQKgzsRe",
@@ -108900,17 +109191,22 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "operators"
       ],
       "industries": [
         "ai",
         "fintech"
       ],
-      "summary": "Agentic AI, FinTech & Digital Innovation Networking London Hosted by Networx London.",
+      "summary": "Evening networking for professionals across agentic AI, fintech, automation and digital innovation.",
       "_classified": true,
-      "_classified_at": "2026-12-12T20:40:49.749245+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Agentic AI, FinTech & Digital Innovation Networking London",
+      "_llm_hash": "4703ba0cfa710745",
+      "_llm_desc": true
     },
     "evt-2ZcEW8XYnRoRA8G": {
       "event_id": "evt-2ZcEW8XYnRoRA8G",
@@ -109055,11 +109351,14 @@
         "founders"
       ],
       "industries": [],
-      "summary": "The Startup Stroll Hosted by Stefanie Mulder.",
+      "summary": "A bi-monthly morning walk through Hyde Park for founders and builders to talk openly about the realities of building startups.",
       "_classified": true,
-      "_classified_at": "2026-12-13T19:52:42.777045+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "The Startup Stroll",
+      "_llm_hash": "147e58f3c45fbcdf",
+      "_llm_desc": true
     },
     "evt-ovo2H25J033Bq0v": {
       "event_id": "evt-ovo2H25J033Bq0v",
@@ -109132,11 +109431,14 @@
       "industries": [
         "security"
       ],
-      "summary": "Cyber for scale: where security fits as your business grows Hosted by Team OL.",
+      "summary": "Practical lunchtime session on cybersecurity for scaling businesses, covering certifications, legislation and when to act.",
       "_classified": true,
-      "_classified_at": "2026-12-13T19:52:42.777045+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Cyber for scale: where security fits as your business grows",
+      "_llm_hash": "6190dc789ba07cc7",
+      "_llm_desc": true
     },
     "evt-kCQned77NWiXW1x": {
       "event_id": "evt-kCQned77NWiXW1x",
@@ -109324,14 +109626,19 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "founders",
+        "operators",
+        "students"
       ],
       "industries": [],
-      "summary": "Campaign Lab Winter Hack Night! Hosted by Noam.",
+      "summary": "Bi-weekly hack night for progressive technologists and campaigners to build election tools and innovate left-wing political campaigning.",
       "_classified": true,
-      "_classified_at": "2026-12-14T22:25:15.565611+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Campaign Lab Winter Hack Night!",
+      "_llm_hash": "ec6d3affc652d816",
+      "_llm_desc": true
     },
     "evt-O4MfhOiUBoBo58w": {
       "event_id": "evt-O4MfhOiUBoBo58w",
@@ -109359,16 +109666,18 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "founders",
+        "operators"
       ],
-      "industries": [
-        "gaming"
-      ],
-      "summary": "Lychee's Startup Games Night Hosted by Lychee.",
+      "industries": [],
+      "summary": "Relaxed bi-weekly games night for startup founders and operators to socialise over board games in a no-pitching environment.",
       "_classified": true,
-      "_classified_at": "2026-12-14T22:25:15.565611+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Lychee's Startup Games Night",
+      "_llm_hash": "1ae7d3c3955e5510",
+      "_llm_desc": true
     },
     "evt-WOMpCvCRPMnb3fu": {
       "event_id": "evt-WOMpCvCRPMnb3fu",
@@ -109680,16 +109989,18 @@
       "scraped_via_slug": "ai",
       "audiences": [
         "founders",
-        "investors"
+        "investors",
+        "operators"
       ],
-      "industries": [
-        "ai"
-      ],
-      "summary": "London AI, Tech & SME Networking | Founders, Investors & Professionals Hosted by Networx London.",
+      "industries": [],
+      "summary": "Relaxed networking evening for SME owners, founders, entrepreneurs and professionals across industries.",
       "_classified": true,
-      "_classified_at": "2026-12-14T22:25:15.565611+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "London AI, Tech & SME Networking | Founders, Investors & Professionals",
+      "_llm_hash": "4acd72622176d746",
+      "_llm_desc": true
     },
     "evt-cjPe9W6h9cBbLBi": {
       "event_id": "evt-cjPe9W6h9cBbLBi",
@@ -109717,16 +110028,21 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "operators",
+        "investors"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "Fired on Friday, Back by Tuesday: A Private Screening of Artificial Hosted by Anna Andersson.",
+      "summary": "Private screening of 'Artificial' about the OpenAI board crisis, followed by founder discussion on governance and founder-investor dynamics.",
       "_classified": true,
-      "_classified_at": "2026-12-14T22:25:15.565611+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Fired on Friday, Back by Tuesday: A Private Screening of Artificial",
+      "_llm_hash": "3f98087b5a39e025",
+      "_llm_desc": true
     },
     "evt-wz5PmFMJwLwy45H": {
       "event_id": "evt-wz5PmFMJwLwy45H",
@@ -109754,16 +110070,21 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "female founders",
+        "founders",
+        "students"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "Galentine's Day: Good Company, Great Ideas Hosted by Dominic Norton.",
+      "summary": "Galentine's evening for 50 women to build friendship-inspired ideas using AI tools, with creative challenges and no technical experience needed.",
       "_classified": true,
-      "_classified_at": "2026-12-14T22:25:15.565611+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Galentine's Day: Good Company, Great Ideas",
+      "_llm_hash": "4ee2de4edf24b06c",
+      "_llm_desc": true
     },
     "evt-4NQoYMsGKrdxVS9": {
       "event_id": "evt-4NQoYMsGKrdxVS9",
@@ -109794,14 +110115,15 @@
         "founders",
         "operators"
       ],
-      "industries": [
-        "ai"
-      ],
-      "summary": "Clay Curious? Rethinking AI-Powered Go-to-Market for GTM Leaders Hosted by Natalie Furness.",
+      "industries": [],
+      "summary": "Workshop for GTM leaders exploring how AI and Clay can transform go-to-market strategies through automated data enrichment and hyper-personalised outreach at scale.",
       "_classified": true,
-      "_classified_at": "2026-12-14T22:25:15.565611+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Clay Curious? Rethinking AI-Powered Go-to-Market for GTM Leaders",
+      "_llm_hash": "3de1746ef5728360",
+      "_llm_desc": true
     },
     "evt-36otkXPKWrfdsK2": {
       "event_id": "evt-36otkXPKWrfdsK2",
@@ -109948,16 +110270,21 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "crypto",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "operators"
       ],
       "industries": [
         "crypto"
       ],
-      "summary": "Crypto For Good Conference 2027 Hosted by Steve Martin.",
+      "summary": "A full-day conference exploring how blockchain technology can serve charities, aid organisations and philanthropy, with workshops and keynotes from sector leaders.",
       "_classified": true,
-      "_classified_at": "2026-12-14T22:25:15.565611+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Crypto For Good Conference 2027",
+      "_llm_hash": "a5ecd7b83f66d231",
+      "_llm_desc": true
     },
     "evt-6JpI90trhAcM5Kc": {
       "event_id": "evt-6JpI90trhAcM5Kc",
@@ -110066,16 +110393,21 @@
       "scraped_for_city": "cambridge",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "operators",
+        "students"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "AI Meetup Cambridge #20 - February Hosted by Onuralp Taner.",
+      "summary": "Monthly Cambridge meetup featuring two practical AI talks, drinks and conversation for the curious\u2014no startup or CS degree needed.",
       "_classified": true,
-      "_classified_at": "2026-12-14T22:25:15.565611+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "AI Meetup Cambridge #20 - February",
+      "_llm_hash": "c8b73e1745de44d6",
+      "_llm_desc": true
     },
     "evt-e2O5y2hM4x4bqwa": {
       "event_id": "evt-e2O5y2hM4x4bqwa",
@@ -110106,11 +110438,14 @@
         "founders"
       ],
       "industries": [],
-      "summary": "Amplify | 29\u201330 January 2027 (Friday & Saturday) Hosted by House of Word and Spirit.",
+      "summary": "Two-day Christian event focused on hearing God's voice, digital evangelism training and sharing faith through social media.",
       "_classified": true,
-      "_classified_at": "2026-12-14T22:25:15.565611+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Amplify | 29\u201330 January 2027 (Friday & Saturday)",
+      "_llm_hash": "13e10d408f505414",
+      "_llm_desc": true
     },
     "evt-e43rweBIrbMlJgs": {
       "event_id": "evt-e43rweBIrbMlJgs",
@@ -110260,16 +110595,20 @@
       "scraped_for_city": "calendar:AI Collective",
       "scraped_via_slug": "calendar",
       "audiences": [
-        "founders"
+        "founders",
+        "operators"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "Sparks: Trust, But Verify (w/ The AI Collective) Hosted by AI Collective.",
+      "summary": "Hands-on workshop on catching AI hallucinations, with practical verification protocols and prompts to check AI-generated content before use.",
       "_classified": true,
-      "_classified_at": "2026-12-14T22:25:15.565611+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Sparks: Trust, But Verify (w/ The AI Collective)",
+      "_llm_hash": "956dbdae92109e1b",
+      "_llm_desc": true
     },
     "evt-nuF5D6GYJcnUgO4": {
       "event_id": "evt-nuF5D6GYJcnUgO4",
@@ -110297,17 +110636,22 @@
       "scraped_for_city": "calendar:Female Founders Rise",
       "scraped_via_slug": "calendar",
       "audiences": [
-        "founders",
         "female founders",
-        "parents",
-        "moms"
+        "founders",
+        "moms",
+        "parents"
       ],
-      "industries": [],
-      "summary": "From Finance to Founder: How I created a new drinks category and raised over \u00a3200K in my first year as a mum Hosted by Female Founders Rise.",
+      "industries": [
+        "commerce"
+      ],
+      "summary": "Former finance professional turned founder Ruth Ntorinkansah on launching a drinks brand, raising \u00a3200K+ and building a business as a new mother.",
       "_classified": true,
-      "_classified_at": "2026-12-14T22:25:15.565611+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "From Finance to Founder: How I created a new drinks category and raised over \u00a3200K in my first year as a mum",
+      "_llm_hash": "9ae965db222833b5",
+      "_llm_desc": true
     },
     "evt-6j6E4mlLKkA8CfB": {
       "event_id": "evt-6j6E4mlLKkA8CfB",
@@ -110569,16 +110913,20 @@
       "scraped_for_city": "cambridge",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "operators"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "CCI In Conversation: AI Safety in Conservation Hosted by Cambridge Conservation Initiative.",
+      "summary": "Panel discussion on AI safety risks and implications for nature conservation, bringing together experts from multiple disciplines.",
       "_classified": true,
-      "_classified_at": "2026-12-16T01:05:01.653338+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "CCI In Conversation: AI Safety in Conservation",
+      "_llm_hash": "8cb4e36412f643a8",
+      "_llm_desc": true
     },
     "evt-1QRUJZoiIPOVZrw": {
       "event_id": "evt-1QRUJZoiIPOVZrw",
@@ -110606,16 +110954,19 @@
       "scraped_for_city": "belfast",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "operators"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "Belfast Design Meetup Hosted by Belfast Design.",
+      "summary": "After-work meetup for designers exploring how to make design systems ready for AI agents, with talks and networking in Belfast.",
       "_classified": true,
-      "_classified_at": "2026-12-16T01:05:01.653338+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Belfast Design Meetup",
+      "_llm_hash": "490dfd14d035e2b1",
+      "_llm_desc": true
     },
     "evt-gUTiBEZod1Bs9EL": {
       "event_id": "evt-gUTiBEZod1Bs9EL",
@@ -110726,15 +111077,18 @@
       "scraped_for_city": "calendar:Female Founders Rise",
       "scraped_via_slug": "calendar",
       "audiences": [
-        "founders",
-        "female founders"
+        "female founders",
+        "founders"
       ],
       "industries": [],
-      "summary": "Female Founder Breakfast [FFR] Hosted by Female Founders Rise.",
+      "summary": "Breakfast networking for female founders to share ambitions, build connections and gain momentum for the year ahead in Fitzrovia.",
       "_classified": true,
-      "_classified_at": "2026-12-16T01:05:01.653338+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Female Founder Breakfast [FFR]",
+      "_llm_hash": "f8e7c723f7973740",
+      "_llm_desc": true
     },
     "evt-qYeDivF1S2ztxbB": {
       "event_id": "evt-qYeDivF1S2ztxbB",
@@ -110969,16 +111323,19 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "operators"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "Agentic CMO Breakfast Hosted by Victoria Rusnac.",
+      "summary": "Breakfast for marketing leaders building with AI, featuring roundtables on agentic marketing across regulated industries, enterprise and D2C.",
       "_classified": true,
-      "_classified_at": "2026-12-16T15:56:18.224265+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Agentic CMO Breakfast",
+      "_llm_hash": "f540ce3f8c61249f",
+      "_llm_desc": true
     },
     "evt-xhSDZo1BjxBKwuo": {
       "event_id": "evt-xhSDZo1BjxBKwuo",
@@ -111006,14 +111363,17 @@
       "scraped_for_city": "edinburgh",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "operators"
       ],
       "industries": [],
-      "summary": "CTO Craft Mixers: Edinburgh Hosted by CTO Craft.",
+      "summary": "Relaxed evening for CTOs and technology leaders in Edinburgh to share stories, network and learn from peers.",
       "_classified": true,
-      "_classified_at": "2026-12-16T15:56:18.224265+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "CTO Craft Mixers: Edinburgh",
+      "_llm_hash": "bbed8b79e59a43f3",
+      "_llm_desc": true
     },
     "evt-tGt0wrMNtUNB1dB": {
       "event_id": "evt-tGt0wrMNtUNB1dB",
@@ -111041,16 +111401,22 @@
       "scraped_for_city": "bristol",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "founders",
+        "students",
+        "operators"
       ],
       "industries": [
-        "deeptech"
+        "deeptech",
+        "ai"
       ],
-      "summary": "Coalesce | February Deep Tech Mixer @ 1023 Hosted by Science Creates.",
+      "summary": "Deep tech mixer connecting founders, researchers and students with the South West's biotech, quantum, materials and AI startup community.",
       "_classified": true,
-      "_classified_at": "2026-12-16T15:56:18.224265+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Coalesce | February Deep Tech Mixer @ 1023",
+      "_llm_hash": "af8e3d28b08d7dbe",
+      "_llm_desc": true
     },
     "evt-cV6f6PCO4rMkBN4": {
       "event_id": "evt-cV6f6PCO4rMkBN4",
@@ -111436,16 +111802,19 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "operators"
       ],
       "industries": [
         "security"
       ],
-      "summary": "Cyber Security & Cloud Expo Global 2027 Hosted by Daria Krol.",
+      "summary": "Major expo gathering cybersecurity and cloud professionals to explore emerging threats, enterprise resilience and latest security solutions.",
       "_classified": true,
-      "_classified_at": "2026-12-20T10:45:50.029634+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Cyber Security & Cloud Expo Global 2027",
+      "_llm_hash": "de9e1e25f0311131",
+      "_llm_desc": true
     },
     "evt-qkZFXkCpeDN8MBQ": {
       "event_id": "evt-qkZFXkCpeDN8MBQ",
@@ -111473,14 +111842,20 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "founders",
+        "operators"
       ],
-      "industries": [],
-      "summary": "Pixie Pulse London: Health and Wellness Meetup Hosted by David Somers.",
+      "industries": [
+        "healthtech"
+      ],
+      "summary": "Evening meetup for health and wellness builders to share experiences, discuss challenges and expand their professional network.",
       "_classified": true,
-      "_classified_at": "2026-12-20T10:45:50.029634+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Pixie Pulse London: Health and Wellness Meetup",
+      "_llm_hash": "c16a1574797aed8e",
+      "_llm_desc": true
     },
     "evt-3tFzFxZAFr8NALA": {
       "event_id": "evt-3tFzFxZAFr8NALA",
@@ -111707,7 +112082,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 60,
+      "guest_count": 62,
       "host_name": "Barcelona Digital Nomads",
       "area": "",
       "address": "The Folly, London, United Kingdom",
@@ -112060,14 +112435,15 @@
       "audiences": [
         "founders"
       ],
-      "industries": [
-        "ai"
-      ],
-      "summary": "Get Budget Ready for 2027 | Free Workshop with Infina Hosted by Arthur Colquhoun.",
+      "industries": [],
+      "summary": "Hands-on breakfast workshop helping founders build their 2027 budget using AI, with finance expert feedback.",
       "_classified": true,
-      "_classified_at": "2026-12-20T10:45:50.029634+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Get Budget Ready for 2027 | Free Workshop with Infina",
+      "_llm_hash": "85d6db3fc9cb9376",
+      "_llm_desc": true
     },
     "evt-lfyiZAOGkEdlVxA": {
       "event_id": "evt-lfyiZAOGkEdlVxA",
@@ -112095,16 +112471,20 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "operators"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "Legal at Hypergrowth: Doing More, Faster, with AI Hosted by Mo Saed.",
+      "summary": "Dinner for General Counsel and legal leaders from high-growth tech companies to discuss scaling legal support safely using AI.",
       "_classified": true,
-      "_classified_at": "2026-12-20T10:45:50.029634+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Legal at Hypergrowth: Doing More, Faster, with AI",
+      "_llm_hash": "b9c82287170e03de",
+      "_llm_desc": true
     },
     "evt-09MHiCj6nuYkVNd": {
       "event_id": "evt-09MHiCj6nuYkVNd",
@@ -112139,11 +112519,14 @@
         "ai",
         "devtools"
       ],
-      "summary": "Agents & APIs Hackathon London - Postman x Claude Hosted by Patricia Dugan.",
+      "summary": "A one-day hackathon by Postman and Anthropic for building production-ready AI agents using Claude Code and Postman's AI developer stack, with \u00a311,700 in prizes.",
       "_classified": true,
-      "_classified_at": "2026-12-20T10:45:50.029634+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Agents & APIs Hackathon London - Postman x Claude",
+      "_llm_hash": "2ef6b5116d7a69e5",
+      "_llm_desc": true
     },
     "evt-FQwnhbH5TIq34Tq": {
       "event_id": "evt-FQwnhbH5TIq34Tq",
@@ -112171,16 +112554,20 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "operators"
       ],
       "industries": [
-        "ai"
+        "ai",
+        "devtools"
       ],
-      "summary": "Weave:London - The Agentic Stack Hosted by Lorna Miller.",
+      "summary": "Loomery's bi-annual summit for senior product, engineering and design leaders exploring how to build and ship agentic AI systems effectively and safely.",
       "_classified": true,
-      "_classified_at": "2026-12-20T10:45:50.029634+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Weave:London - The Agentic Stack",
+      "_llm_hash": "9345a09c8773ee99",
+      "_llm_desc": true
     },
     "evt-zyf0fqS9BVrA0K6": {
       "event_id": "evt-zyf0fqS9BVrA0K6",
@@ -112248,16 +112635,19 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "crypto",
       "audiences": [
-        "founders"
+        "investors"
       ],
       "industries": [
         "crypto"
       ],
-      "summary": "Institutional Mixer at DAF Hosted by Nexus Mutual.",
+      "summary": "A networking mixer for institutional DeFi leaders with cocktails and canap\u00e9s at Pan Pacific London, hosted by Nexus Mutual.",
       "_classified": true,
-      "_classified_at": "2026-12-20T10:45:50.029634+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Institutional Mixer at DAF",
+      "_llm_hash": "ac94ecfce1ddcaaf",
+      "_llm_desc": true
     },
     "evt-hwqJ3ugdcsgg0uM": {
       "event_id": "evt-hwqJ3ugdcsgg0uM",
@@ -112327,16 +112717,20 @@
       "scraped_for_city": "manchester",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "founders",
+        "operators"
       ],
       "industries": [
         "commerce"
       ],
-      "summary": "Manchester Digital Festival 2027: The Ecommerce Summit Hosted by Manchester Digital.",
+      "summary": "Afternoon summit exploring ecommerce innovation, emerging tech and consumer trends. Features keynotes, panels, tech showcases and networking.",
       "_classified": true,
-      "_classified_at": "2026-12-20T10:45:50.029634+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Manchester Digital Festival 2027: The Ecommerce Summit",
+      "_llm_hash": "9b669d0660aead48",
+      "_llm_desc": true
     },
     "evt-w7FRXWzvHnLGgeC": {
       "event_id": "evt-w7FRXWzvHnLGgeC",
@@ -112364,14 +112758,18 @@
       "scraped_for_city": "edinburgh",
       "scraped_via_slug": "tech",
       "audiences": [
+        "operators",
         "founders"
       ],
       "industries": [],
-      "summary": "Travel Tech Meet Up - Tourism and Travel Tech in 2027 Hosted by Maddy Burgoyne.",
+      "summary": "Travel tech meetup comparing 2027 industry predictions, with a futures workshop for tourism, hospitality and tech professionals.",
       "_classified": true,
-      "_classified_at": "2026-12-20T10:45:50.029634+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Travel Tech Meet Up - Tourism and Travel Tech in 2027",
+      "_llm_hash": "a53f0720bcd883f9",
+      "_llm_desc": true
     },
     "evt-ltHn1t5jrtKzUjn": {
       "event_id": "evt-ltHn1t5jrtKzUjn",
@@ -112399,16 +112797,20 @@
       "scraped_for_city": "edinburgh",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "operators"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "AI for Growth Edinburgh: Build Your Demand Plan for 2027 Hosted by Bart Kowalczyk.",
+      "summary": "Practical mastermind on building a demand-generation plan using AI, data and relationships to drive sales growth in 2027.",
       "_classified": true,
-      "_classified_at": "2026-12-20T10:45:50.029634+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "AI for Growth Edinburgh: Build Your Demand Plan for 2027",
+      "_llm_hash": "e6c3e132575ee311",
+      "_llm_desc": true
     },
     "evt-WwjP7ApM0BLOnUc": {
       "event_id": "evt-WwjP7ApM0BLOnUc",
@@ -112519,11 +112921,14 @@
       "industries": [
         "healthtech"
       ],
-      "summary": "WAHM Healthtech Ecosystem Roundtable Q1 2027 Hosted by Paul Forster.",
+      "summary": "Founder-led roundtable for health and medtech founders to tackle funding, NHS procurement, regulation and commercialisation challenges.",
       "_classified": true,
-      "_classified_at": "2026-12-20T10:45:50.029634+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "WAHM Healthtech Ecosystem Roundtable Q1 2027",
+      "_llm_hash": "7d99d156704cccf8",
+      "_llm_desc": true
     },
     "evt-zgzvzwE78E3Phx6": {
       "event_id": "evt-zgzvzwE78E3Phx6",
@@ -112551,16 +112956,20 @@
       "scraped_for_city": "bristol",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "founders",
+        "investors"
       ],
       "industries": [
         "healthtech"
       ],
-      "summary": "Healthtech Ecosystem Social Hosted by Paul Forster.",
+      "summary": "Networking social bringing together healthtech founders, clinicians, investors and ecosystem partners in the West of England.",
       "_classified": true,
-      "_classified_at": "2026-12-20T10:45:50.029634+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Healthtech Ecosystem Social",
+      "_llm_hash": "45f035fadd301afa",
+      "_llm_desc": true
     },
     "evt-K2GagR05acDbx1f": {
       "event_id": "evt-K2GagR05acDbx1f",
@@ -112948,16 +113357,17 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "operators"
       ],
-      "industries": [
-        "ai"
-      ],
-      "summary": "Keeping it Humaan: AI in People Ops Breakfast Hosted by Humaans.",
+      "industries": [],
+      "summary": "Breakfast exploring where AI belongs in People Ops and HR, with a keynote on delegation and human review followed by peer discussion.",
       "_classified": true,
-      "_classified_at": "2026-12-21T12:54:06.496933+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Keeping it Humaan: AI in People Ops Breakfast",
+      "_llm_hash": "ca272ceae128b84e",
+      "_llm_desc": true
     },
     "evt-lRF7OPZVIvnszzY": {
       "event_id": "evt-lRF7OPZVIvnszzY",
@@ -112985,16 +113395,22 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "female founders",
+        "founders",
+        "operators",
+        "students"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "Curious Women in AI Hosted by Zarina Casey.",
+      "summary": "Monthly relaxed evening in Clapham Junction for women to explore AI together, share experiences and ask questions with no technical background required.",
       "_classified": true,
-      "_classified_at": "2026-12-21T12:54:06.496933+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Curious Women in AI",
+      "_llm_hash": "1f09ef5ea722869c",
+      "_llm_desc": true
     },
     "evt-JtNFDzoqFiMNEX0": {
       "event_id": "evt-JtNFDzoqFiMNEX0",
@@ -113022,16 +113438,21 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "operators",
+        "investors"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "AI & Big Data Expo Global 2027 Hosted by L.",
+      "summary": "Global expo moving AI from pilot to operational reality, covering generative AI, autonomous systems, governance and enterprise infrastructure.",
       "_classified": true,
-      "_classified_at": "2026-12-21T12:54:06.496933+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "AI & Big Data Expo Global 2027",
+      "_llm_hash": "2a7db4075fdc853e",
+      "_llm_desc": true
     },
     "evt-p1lDs52BE3TEMf4": {
       "event_id": "evt-p1lDs52BE3TEMf4",
@@ -113059,16 +113480,20 @@
       "scraped_for_city": "manchester",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "operators"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "Driving Business Growth with AI: What\u2019s Working, What\u2019s Not, What\u2019s Next? | Live Q&A Hosted by Sian-Louise Lynam.",
+      "summary": "Live panel Q&A on practical AI-driven business growth. Senior leaders discuss what's working, implementation challenges and transformative potential.",
       "_classified": true,
-      "_classified_at": "2026-12-21T12:54:06.496933+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Driving Business Growth with AI: What\u2019s Working, What\u2019s Not, What\u2019s Next? | Live Q&A",
+      "_llm_hash": "439fe79c9a82c440",
+      "_llm_desc": true
     },
     "evt-GP85WVUDUj5D17h": {
       "event_id": "evt-GP85WVUDUj5D17h",
@@ -113294,14 +113719,17 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "operators"
       ],
       "industries": [],
-      "summary": "London CTOs Unconference Hosted by Chelsea Keighley.",
+      "summary": "Unconference for CTOs and senior tech leaders to discuss real challenges in scaling engineering teams, with agenda set by attendees.",
       "_classified": true,
-      "_classified_at": "2026-12-22T12:37:27.768509+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "London CTOs Unconference",
+      "_llm_hash": "25ce2b9a7f821117",
+      "_llm_desc": true
     },
     "evt-jclWGgUCRhrFKEn": {
       "event_id": "evt-jclWGgUCRhrFKEn",
@@ -113364,14 +113792,19 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "operators"
       ],
-      "industries": [],
-      "summary": "SREday London 2027 Q1 Hosted by Mark Pawlikowski.",
+      "industries": [
+        "devtools"
+      ],
+      "summary": "Tech talks and networking for SREs, DevOps, platform engineers and cloud professionals in London.",
       "_classified": true,
-      "_classified_at": "2026-12-22T12:37:27.768509+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "SREday London 2027 Q1",
+      "_llm_hash": "2d3dbeab2e91db85",
+      "_llm_desc": true
     },
     "evt-N1GZgPh6WJFZ22L": {
       "event_id": "evt-N1GZgPh6WJFZ22L",
@@ -113524,16 +113957,19 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "operators"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "A breakfast for technology leaders on AI in 2027 Hosted by Sean King.",
+      "summary": "Peer breakfast for senior technology leaders to candidly discuss AI budgeting, adoption and proving value in their organisations.",
       "_classified": true,
-      "_classified_at": "2026-12-22T12:37:27.768509+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "A breakfast for technology leaders on AI in 2027",
+      "_llm_hash": "00a847bdc78adc2e",
+      "_llm_desc": true
     },
     "evt-vDusL9xHaCXBI44": {
       "event_id": "evt-vDusL9xHaCXBI44",
@@ -113598,16 +114034,20 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "operators"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "AI Jam: Show Us What You\u2019ve Built Hosted by Ana Williams.",
+      "summary": "Demo night where six builders showcase their AI projects, followed by small-group discussions to dig into tools, techniques and practical applications.",
       "_classified": true,
-      "_classified_at": "2026-12-22T12:37:27.768509+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "AI Jam: Show Us What You\u2019ve Built",
+      "_llm_hash": "68ed6d5478cb308a",
+      "_llm_desc": true
     },
     "evt-UcPSjY70k0IvYdo": {
       "event_id": "evt-UcPSjY70k0IvYdo",
@@ -113672,14 +114112,19 @@
       "scraped_for_city": "oxford",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "founders",
+        "investors",
+        "angels"
       ],
       "industries": [],
-      "summary": "OxTechWeek 2027 - Pre-Launch Event Hosted by Ox Tech Week.",
+      "summary": "Preview of OxTechWeek 2027, a major Oxfordshire tech festival. Meet founders, investors and organisers shaping the programme and find involvement opportunities.",
       "_classified": true,
-      "_classified_at": "2026-12-22T12:37:27.768509+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "OxTechWeek 2027 - Pre-Launch Event",
+      "_llm_hash": "986d778ce50f8d2f",
+      "_llm_desc": true
     },
     "evt-ifUtmB5x2G3vB6U": {
       "event_id": "evt-ifUtmB5x2G3vB6U",
@@ -113787,15 +114232,19 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "tech",
       "audiences": [
+        "LGBTQ+",
         "founders",
-        "LGBTQ+"
+        "operators"
       ],
       "industries": [],
-      "summary": "LGBTQ+ Grind Hosted by Vasily Alekseenko.",
+      "summary": "Focused coworking day for LGBTQ+ founders and operators to work alongside peers in a supportive, distraction-free environment.",
       "_classified": true,
-      "_classified_at": "2026-12-23T12:14:24.533560+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "LGBTQ+ Grind",
+      "_llm_hash": "a489885757581a28",
+      "_llm_desc": true
     },
     "evt-WpyGi9jK3vlGt9o": {
       "event_id": "evt-WpyGi9jK3vlGt9o",
@@ -113865,16 +114314,20 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "operators"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "Daytona AI Builders - London, January 2027 Hosted by Daytona.",
+      "summary": "An evening exploring AI engineering with talks on agent frameworks and production patterns, hosted by Daytona with Encode Club.",
       "_classified": true,
-      "_classified_at": "2026-12-23T12:14:24.533560+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Daytona AI Builders - London, January 2027",
+      "_llm_hash": "19c9bf55222a405c",
+      "_llm_desc": true
     },
     "evt-O8okLqjNavexZbc": {
       "event_id": "evt-O8okLqjNavexZbc",
@@ -114133,14 +114586,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "approval_required",
-      "guest_count": 3,
+      "guest_count": 4,
       "host_name": "Sajmon Gjyzeli",
       "area": "Tyburnia",
       "address": "Sawyers Arms, Tyburnia, London, United Kingdom",
       "lat": 51.5155279,
       "lng": -0.17456939999999999,
       "is_free": true,
-      "spots_remaining": 32,
+      "spots_remaining": 31,
       "host_avatar": "https://cdn.lu.ma/avatars-default/avatar_19.png",
       "host_username": null,
       "calendar_name": "Personal",
@@ -114231,16 +114684,21 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "investors"
       ],
       "industries": [
-        "ai"
+        "ai",
+        "security"
       ],
-      "summary": "Session 5: Sovereign AI & Platform Governance: Are You Controlling AI or Just Deploying It! Hosted by Danette Copestake.",
+      "summary": "Invitation-only executive briefing on governing and controlling AI across data, models and decisions.",
       "_classified": true,
-      "_classified_at": "2026-12-24T12:22:37.620215+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Session 5: Sovereign AI & Platform Governance: Are You Controlling AI or Just Deploying It!",
+      "_llm_hash": "2afebda76a257e16",
+      "_llm_desc": true
     },
     "evt-n80fE24GHrjxMG6": {
       "event_id": "evt-n80fE24GHrjxMG6",
@@ -114268,17 +114726,21 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
+        "female founders",
         "founders",
-        "female founders"
+        "investors"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "Female Founders Forum Parliamentary Report Launch Hosted by The Entrepreneurs Network.",
+      "summary": "House of Lords reception launching a report on gender disparities in AI investment and female entrepreneurship in the sector.",
       "_classified": true,
-      "_classified_at": "2026-12-24T12:22:37.620215+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Female Founders Forum Parliamentary Report Launch",
+      "_llm_hash": "21e6f011c7f1b45e",
+      "_llm_desc": true
     },
     "evt-0mD0uRmsk5l2vPz": {
       "event_id": "evt-0mD0uRmsk5l2vPz",
@@ -114306,16 +114768,17 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "operators"
       ],
-      "industries": [
-        "ai"
-      ],
-      "summary": "Not So Secret Agents Hosted by Trinity Research.",
+      "industries": [],
+      "summary": "A roundtable for executives in telco, banking, insurance and retail on how to handle customer-facing AI agents in digital channels and operations.",
       "_classified": true,
-      "_classified_at": "2026-12-24T12:22:37.620215+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Not So Secret Agents",
+      "_llm_hash": "5bc74705e53ece6a",
+      "_llm_desc": true
     },
     "evt-mSM9juyFvrxYKZu": {
       "event_id": "evt-mSM9juyFvrxYKZu",
@@ -114382,14 +114845,20 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "operators",
+        "students"
       ],
-      "industries": [],
-      "summary": "HackWimbledon February #1 Hosted by Bazza.",
+      "industries": [
+        "robotics"
+      ],
+      "summary": "A pop-up hackspace in Wimbledon for makers and coders to bring projects, collaborate, and chat about electronics, robotics, and more.",
       "_classified": true,
-      "_classified_at": "2026-12-24T22:52:18.385938+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "HackWimbledon February #1",
+      "_llm_hash": "913bf77843c3b98e",
+      "_llm_desc": true
     },
     "evt-nt2BrdKRQXEjvgH": {
       "event_id": "evt-nt2BrdKRQXEjvgH",
@@ -114417,14 +114886,20 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "tech",
       "audiences": [
-        "founders"
+        "operators",
+        "students"
       ],
-      "industries": [],
-      "summary": "HackWimbledon February #2 Hosted by Bazza.",
+      "industries": [
+        "robotics"
+      ],
+      "summary": "A pop-up hackspace in Wimbledon for makers and coders to bring projects, collaborate, and chat about electronics, robotics, and more.",
       "_classified": true,
-      "_classified_at": "2026-12-24T22:52:18.385938+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "HackWimbledon February #2",
+      "_llm_hash": "91655e9ad89b826a",
+      "_llm_desc": true
     },
     "evt-kMZKQcdbeGqbCHF": {
       "event_id": "evt-kMZKQcdbeGqbCHF",
@@ -114452,16 +114927,20 @@
       "scraped_for_city": "london",
       "scraped_via_slug": "ai",
       "audiences": [
-        "founders"
+        "founders",
+        "operators"
       ],
       "industries": [
         "ai"
       ],
-      "summary": "Orchestra and Rightmove Present: UNSUPERVISED_ Hosted by Hugo Lu.",
+      "summary": "Evening at Rightmove on unsupervised agentic automations in production, with war stories and demos for data and engineering teams.",
       "_classified": true,
-      "_classified_at": "2026-12-24T22:52:18.385938+00:00",
-      "_classified_via": "rules",
-      "promoted": false
+      "_classified_at": "2026-12-24T23:42:04.977803+00:00",
+      "_classified_via": "llm",
+      "promoted": false,
+      "_llm_title": "Orchestra and Rightmove Present: UNSUPERVISED_",
+      "_llm_hash": "ee5c3c2dc92bbdea",
+      "_llm_desc": true
     },
     "evt-LCSPFSY5gChNFtH": {
       "event_id": "evt-LCSPFSY5gChNFtH",
@@ -114507,6 +114986,6 @@
       "_llm_desc": true
     }
   },
-  "last_run_at": "2026-12-24T22:52:18.385938+00:00",
+  "last_run_at": "2026-12-24T23:42:04.977803+00:00",
   "seeded_from": "2026-10-05T07:16:45.772297+00:00"
 }
