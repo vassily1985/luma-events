@@ -34,7 +34,7 @@ REGIONS = {
 }
 
 DEFAULT_ENABLED_REGIONS = ["uk"]
-LOOKAHEAD_DAYS = 90
+LOOKAHEAD_DAYS = 30
 CATEGORIES = ["tech", "ai", "crypto"]
 
 # Refuse to publish below this count for the UK region (tunable via env).
