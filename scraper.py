@@ -235,6 +235,7 @@ def normalize(entry: dict) -> dict:
                             else f"https://lu.ma/{event.get('url', '')}"),
         "cover_link":      event.get("cover_url", ""),
         "start_at":        entry.get("start_at") or event.get("start_at"),  # ISO 8601
+        "timezone":        event.get("timezone", ""),
         "end_at":          event.get("end_at"),
         "timezone":        event.get("timezone", "Europe/London"),
         "city":            city,

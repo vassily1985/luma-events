@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:25:02.972343+00:00",
+  "generated_at": "2026-12-31T20:41:07.071340+00:00",
   "region": "uk",
   "cities": [
     "london",
@@ -14,7 +14,7 @@
     "belfast",
     "leeds"
   ],
-  "count": 356,
+  "count": 369,
   "events": [
     {
       "event_id": "evt-y7Kj1XEZUAtvXI3",
@@ -543,6 +543,39 @@
       "event_type": "Networking"
     },
     {
+      "event_id": "evt-bmrxm02D5bOisqV",
+      "title": "BuildHer Village Weekly Catch-up",
+      "event_link": "https://lu.ma/n8w74lab",
+      "cover_link": "https://images.lumacdn.com/uploads/6c/b9b9a79f-4d31-40df-9696-eb23dc35d834.jpg",
+      "start_at": "2027-01-06T19:00:00.000Z",
+      "timezone": "Europe/London",
+      "end_at": "2027-01-06T19:30:00.000Z",
+      "city": "",
+      "country": "",
+      "mode": "online",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "BuildHer Labs",
+      "area": "",
+      "address": "",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/uploads/iz/7f0aa138-a7f6-4427-8d03-30bc102dff95.png",
+      "host_username": "",
+      "calendar_name": "BuildHer Labs",
+      "scraped_for_city": "calendar:BuildHer Labs",
+      "scraped_via_slug": "calendar",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "BuildHer Village Weekly Catch-up Hosted by BuildHer Labs.",
+      "promoted": false,
+      "event_type": "Meetup"
+    },
+    {
       "event_id": "evt-g4eHUqauFcQK5yL",
       "title": "The New Normal (TNN): The Future of...TIKTOK w/ Herculano Rodrigues",
       "event_link": "https://lu.ma/07086sbo",
@@ -678,6 +711,39 @@
       "summary": "Pitch practice session for The Pitch 2027 finalists with SeedLegals founder Anthony Rose, offering live feedback and investor-ready delivery tips.",
       "promoted": false,
       "event_type": "Pitching & demos"
+    },
+    {
+      "event_id": "evt-6QVCOfeKL5tPN76",
+      "title": "Visualist live demo",
+      "event_link": "https://lu.ma/lqaqnk2o",
+      "cover_link": "https://images.lumacdn.com/uploads/0l/3c5527cb-6d19-4e5f-9f7c-53bb0ebb23a3.png",
+      "start_at": "2027-01-07T17:00:00.000Z",
+      "timezone": "Europe/London",
+      "end_at": "2027-01-07T17:30:00.000Z",
+      "city": "",
+      "country": "",
+      "mode": "online",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "Visualist",
+      "area": "",
+      "address": "",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://cdn.lu.ma/avatars-default/community_avatar_21.png",
+      "host_username": "",
+      "calendar_name": "Visualist",
+      "scraped_for_city": "calendar:Visualist",
+      "scraped_via_slug": "calendar",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Visualist live demo Hosted by Visualist.",
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-o5oo3YEpOmYthGz",
@@ -1030,7 +1096,8 @@
       "industries": [],
       "summary": "A laid-back coworking day for builders, makers and tinkerers to work on personal projects alongside others, with optional informal demos.",
       "promoted": false,
-      "event_type": "Hackathon"
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-GP85WVUDUj5D17h",
@@ -1134,6 +1201,39 @@
       ],
       "industries": [],
       "summary": "\ud83d\udc27 Linux users' group Edinburgh meetup Hosted by Douglas Ian Scott.",
+      "promoted": false,
+      "event_type": "Meetup"
+    },
+    {
+      "event_id": "evt-eCMqrHCFI6vClrw",
+      "title": "\ud83d\udc9a She Leads Tech Review: Queue Data Structure with Ellie Tahmasebi",
+      "event_link": "https://lu.ma/3yj45br8",
+      "cover_link": "https://images.lumacdn.com/uploads/uf/8c0ded74-2dc8-4950-9c3a-be8ac0476706.png",
+      "start_at": "2027-01-10T11:00:00.000Z",
+      "timezone": "Europe/London",
+      "end_at": "2027-01-10T13:00:00.000Z",
+      "city": "",
+      "country": "",
+      "mode": "online",
+      "status": "open",
+      "guest_count": 8,
+      "host_name": "She Leads Tech",
+      "area": "",
+      "address": "",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/uploads/ll/b7c33baf-0cae-46d0-8cdc-5ad63e319e06.png",
+      "host_username": "",
+      "calendar_name": "She Leads Tech",
+      "scraped_for_city": "calendar:She Leads Tech",
+      "scraped_via_slug": "calendar",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "\ud83d\udc9a She Leads Tech Review: Queue Data Structure with Ellie Tahmasebi Hosted by She Leads Tech.",
       "promoted": false,
       "event_type": "Meetup"
     },
@@ -1313,7 +1413,8 @@
       "industries": [],
       "summary": "Bi-weekly hack night for progressive campaigners and technologists to build election tools and work on political tech side projects.",
       "promoted": false,
-      "event_type": "Hackathon"
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-WpyGi9jK3vlGt9o",
@@ -1350,7 +1451,8 @@
       ],
       "summary": "Hands-on evening session where participants build a personal 2027 goal as an app using Lovable, with legal guidance on UK visas and business setup.",
       "promoted": false,
-      "event_type": "Hackathon"
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-ue1CoGrfFn0F7n9",
@@ -1418,6 +1520,39 @@
       ],
       "industries": [],
       "summary": "Leadership workshop exclusively for The Pitch 2027 finalists. Covers team management, delegation, recruitment and what investors seek in founding teams.",
+      "promoted": false,
+      "event_type": "Meetup"
+    },
+    {
+      "event_id": "evt-5xXLaAmhaJXUxY8",
+      "title": "Visualist live demo",
+      "event_link": "https://lu.ma/hpev6vhq",
+      "cover_link": "https://images.lumacdn.com/uploads/0l/3c5527cb-6d19-4e5f-9f7c-53bb0ebb23a3.png",
+      "start_at": "2027-01-12T17:00:00.000Z",
+      "timezone": "Europe/London",
+      "end_at": "2027-01-12T17:30:00.000Z",
+      "city": "",
+      "country": "",
+      "mode": "online",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "Visualist",
+      "area": "",
+      "address": "",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://cdn.lu.ma/avatars-default/community_avatar_21.png",
+      "host_username": "",
+      "calendar_name": "Visualist",
+      "scraped_for_city": "calendar:Visualist",
+      "scraped_via_slug": "calendar",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Visualist live demo Hosted by Visualist.",
       "promoted": false,
       "event_type": "Meetup"
     },
@@ -1524,7 +1659,8 @@
         "devtools"
       ],
       "summary": "Vibe Coding Together | New Year Resolutions Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-uKlVLRH1LXmSkfY",
@@ -1775,7 +1911,8 @@
       ],
       "industries": [],
       "summary": "\ud83d\udcda Coworking Day at the British Library Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-Seb4CLnmWXHS43j",
@@ -2270,7 +2407,8 @@
         "gaming"
       ],
       "summary": "Video Game Developers Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "calev-8mAaqcey8yQZu3B",
@@ -2305,7 +2443,8 @@
         "gaming"
       ],
       "summary": "Have a Video Game Idea? Let's Build It Together. Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-EQg3ApxBf4g5FJM",
@@ -2516,7 +2655,8 @@
       ],
       "industries": [],
       "summary": "Lunch and Learn Hosted by Deborah Chandler Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-fC20CvnOmWeLp0g",
@@ -2871,7 +3011,8 @@
       "industries": [],
       "summary": "A one-evening student hackathon where participants use Lovable to build an MVP from scratch in four hours, with live pitches to judges at the end.",
       "promoted": false,
-      "event_type": "Hackathon"
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-nDN0MdEmtrXUlCT",
@@ -2911,6 +3052,39 @@
       "event_type": "Talk & panel"
     },
     {
+      "event_id": "evt-8U8U0VxE1EtIP5a",
+      "title": "Grant-ready over matcha: a breakfast workshop",
+      "event_link": "https://lu.ma/9axu096e",
+      "cover_link": "https://images.lumacdn.com/uploads/7q/27a776d7-5fea-4358-a418-acbeb31912b8.png",
+      "start_at": "2027-01-15T08:30:00.000Z",
+      "timezone": "Europe/London",
+      "end_at": "2027-01-15T12:00:00.000Z",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "BuildHer Labs",
+      "area": "",
+      "address": "Matcha Mochi Cafe by Mincha, London, United Kingdom",
+      "lat": 51.528037399999995,
+      "lng": -0.0900764,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/uploads/iz/7f0aa138-a7f6-4427-8d03-30bc102dff95.png",
+      "host_username": "",
+      "calendar_name": "BuildHer Labs",
+      "scraped_for_city": "calendar:BuildHer Labs",
+      "scraped_via_slug": "calendar",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Grant-ready over matcha: a breakfast workshop Hosted by BuildHer Labs.",
+      "promoted": false,
+      "event_type": "Breakfast & dinner"
+    },
+    {
       "event_id": "evt-8JZ4PPPdHum7eaT",
       "title": "Dev Grind",
       "event_link": "https://lu.ma/rare-3tm6",
@@ -2942,7 +3116,8 @@
       "industries": [],
       "summary": "A focused co-working day for developers and technical founders to ship code without distractions.",
       "promoted": false,
-      "event_type": "Hackathon"
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-wbb2H8zU0mmTEr1",
@@ -3025,14 +3200,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "approval_required",
-      "guest_count": 56,
+      "guest_count": 58,
       "host_name": "ShallWe Tech",
       "area": "",
       "address": "London, United Kingdom",
       "lat": 51.521843399016745,
       "lng": -0.08093915110248417,
       "is_free": true,
-      "spots_remaining": 84,
+      "spots_remaining": 82,
       "host_avatar": "https://images.lumacdn.com/avatars/ee/67bf6928-50a1-4854-b85f-8205d9611ee0.jpg",
       "host_username": "shallwe",
       "calendar_name": "ShallWe Tech Community",
@@ -3152,7 +3327,8 @@
       "industries": [],
       "summary": "A one-day data hackathon using London's housing and planning data to create policy briefs and dashboards for the housing crisis.",
       "promoted": false,
-      "event_type": "Hackathon"
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-ZBoOrHTJnLFgCxm",
@@ -3185,7 +3361,8 @@
       "industries": [],
       "summary": "A creative hackathon for engineers to build tools solving problems in a stylist's working day, with prizes for the best pitch and demos open to guests.",
       "promoted": false,
-      "event_type": "Hackathon"
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-OLq5cSeGLT11WYf",
@@ -3271,22 +3448,22 @@
       "start_at": "2027-01-16T12:00:00.000Z",
       "end_at": "2027-01-16T20:00:00.000Z",
       "timezone": "Europe/London",
-      "city": "",
+      "city": "London",
       "country": "",
       "mode": "online",
       "status": "open",
       "guest_count": 35,
-      "host_name": "London Hackathons",
+      "host_name": "BioCraftEd",
       "area": "",
       "address": "",
       "lat": null,
       "lng": null,
       "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_avatar": "https://cdn.lu.ma/avatars-default/community_avatar_0.png",
       "host_username": "",
-      "calendar_name": "London Hackathons",
-      "scraped_for_city": "calendar:London Hackathons",
+      "calendar_name": "BioCraftEd",
+      "scraped_for_city": "calendar:BioCraftEd",
       "scraped_via_slug": "calendar",
       "event_type": "Hackathon",
       "audiences": [
@@ -3297,7 +3474,8 @@
         "gaming"
       ],
       "summary": "Vibecoding Penthouse Game Jam #3 Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-BDCzSq4CjEJA99u",
@@ -3365,7 +3543,8 @@
       ],
       "industries": [],
       "summary": "London Side Project Co-working Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-s2c4Id8FOZ1Q4bN",
@@ -4806,7 +4985,8 @@
       ],
       "industries": [],
       "summary": "\ud83d\udcda Coworking Day at the British Library Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-4ueaH42iPLTLvgi",
@@ -4947,7 +5127,8 @@
       ],
       "industries": [],
       "summary": "ARC Computing Club \u2014 20 Jan (UCL students only) Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-cV6f6PCO4rMkBN4",
@@ -6148,7 +6329,8 @@
       ],
       "summary": "Hands-on evening workshop building data and AI workflows with Kestra's open-source orchestration platform, pizza and show-and-tell included.",
       "promoted": false,
-      "event_type": "Hackathon"
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-lRm2474q1Cc6IAE",
@@ -6195,7 +6377,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 18,
+      "guest_count": 19,
       "host_name": "Networx London",
       "area": "",
       "address": "Sycamore Covent Garden, London, United Kingdom",
@@ -6289,7 +6471,8 @@
       ],
       "summary": "Panel discussion exploring where AI genuinely boosts productivity versus adding complexity, featuring practitioners from e-commerce, software and interior design.",
       "promoted": false,
-      "event_type": "Hackathon"
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-QVKreNWEiGBVjOd",
@@ -6372,17 +6555,17 @@
       "mode": "in_person",
       "status": "open",
       "guest_count": 0,
-      "host_name": "London Hackathons",
+      "host_name": "Builders & Brews",
       "area": "",
       "address": "Encode Hub, London, United Kingdom",
       "lat": 51.5275865,
       "lng": -0.08377020000000002,
       "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_avatar": "https://images.lumacdn.com/uploads/xn/f649a2bc-cc73-456b-9ca0-c6e2d74e3f08.jpg",
       "host_username": "",
-      "calendar_name": "London Hackathons",
-      "scraped_for_city": "calendar:London Hackathons",
+      "calendar_name": "Builders & Brews",
+      "scraped_for_city": "calendar:Builders & Brews",
       "scraped_via_slug": "calendar",
       "event_type": "Hackathon",
       "audiences": [
@@ -6390,7 +6573,8 @@
       ],
       "industries": [],
       "summary": "Builders & Brews: Hack Edition London Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-nsV18D5Tt8TeSpT",
@@ -6514,17 +6698,17 @@
       "mode": "in_person",
       "status": "open",
       "guest_count": 0,
-      "host_name": "London Hackathons",
+      "host_name": "Darshan Chheda",
       "area": "",
       "address": "London, London, United Kingdom",
       "lat": 51.5072178,
       "lng": -0.12758619999999998,
       "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_avatar": "https://cdn.lu.ma/avatars-default/community_avatar_19.png",
       "host_username": "",
-      "calendar_name": "London Hackathons",
-      "scraped_for_city": "calendar:London Hackathons",
+      "calendar_name": "Darshan Chheda",
+      "scraped_for_city": "calendar:Darshan Chheda",
       "scraped_via_slug": "calendar",
       "event_type": "Hackathon",
       "audiences": [
@@ -6532,7 +6716,8 @@
       ],
       "industries": [],
       "summary": "London Aerospace Hackathon Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-QBhEf2ed6soZ4Mb",
@@ -6602,7 +6787,8 @@
       ],
       "summary": "48-hour hackathon where reinforcement learning engineers build autonomous Street Fighter agents, competing live while being scouted by tech employers.",
       "promoted": false,
-      "event_type": "Hackathon"
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-1AaCQ3EzA1lG4Jw",
@@ -6639,7 +6825,8 @@
       ],
       "summary": "One-day hackathon for marketers, founders and operators to build and test AI-powered go-to-market campaigns using ready-made agent kits.",
       "promoted": false,
-      "event_type": "Hackathon"
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-duDdgjpBrUSxin0",
@@ -6687,17 +6874,17 @@
       "mode": "in_person",
       "status": "open",
       "guest_count": 0,
-      "host_name": "London Hackathons",
+      "host_name": "Gigi Dunn",
       "area": "",
       "address": "London, United Kingdom",
       "lat": 51.53263519725007,
       "lng": -0.10698107752111241,
       "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_avatar": "https://cdn.lu.ma/avatars-default/community_avatar_7.png",
       "host_username": "",
-      "calendar_name": "London Hackathons",
-      "scraped_for_city": "calendar:London Hackathons",
+      "calendar_name": "Gigi Dunn",
+      "scraped_for_city": "calendar:Gigi Dunn",
       "scraped_via_slug": "calendar",
       "event_type": "Hackathon",
       "audiences": [
@@ -6705,7 +6892,8 @@
       ],
       "industries": [],
       "summary": "ART HACK - the after party Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-mSM9juyFvrxYKZu",
@@ -6809,7 +6997,8 @@
       "industries": [],
       "summary": "Bi-weekly hack night for progressive technologists and campaigners to build election tools and innovate left-wing political campaigning.",
       "promoted": false,
-      "event_type": "Hackathon"
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-1eL1ddiQeS03jNM",
@@ -6824,17 +7013,17 @@
       "mode": "in_person",
       "status": "open",
       "guest_count": 0,
-      "host_name": "London Hackathons",
+      "host_name": "Led by Community",
       "area": "",
       "address": "The Anthologist, London, United Kingdom",
       "lat": 51.5149377,
       "lng": -0.0913457,
       "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_avatar": "https://images.lumacdn.com/calendars/6n/5aae1dd5-3b3d-4e14-b8d3-a545fe1186fb",
       "host_username": "",
-      "calendar_name": "London Hackathons",
-      "scraped_for_city": "calendar:London Hackathons",
+      "calendar_name": "Led by Community",
+      "scraped_for_city": "calendar:Led by Community",
       "scraped_via_slug": "calendar",
       "event_type": "Hackathon",
       "audiences": [
@@ -6842,7 +7031,8 @@
       ],
       "industries": [],
       "summary": "Coffee, Customers & Community | London Coworking Club Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-ltHn1t5jrtKzUjn",
@@ -7130,6 +7320,41 @@
       "event_type": "Pitching & demos"
     },
     {
+      "event_id": "evt-5wnHP6MwpDHky7l",
+      "title": "2027 AI Training Blueprint: A Working Breakfast for L&D, AI and HR Leaders",
+      "event_link": "https://lu.ma/ad9k6e6h",
+      "cover_link": "https://images.lumacdn.com/uploads/v1/a278dd90-9c14-4af7-b656-7c677e2c9074.png",
+      "start_at": "2027-01-27T08:30:00.000Z",
+      "timezone": "Europe/London",
+      "end_at": "2027-01-27T11:30:00.000Z",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "The AI Floor",
+      "area": "",
+      "address": "Founders & Coders, London, United Kingdom",
+      "lat": 51.527703699999996,
+      "lng": -0.09388139999999999,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/uploads/zx/c7652496-e2a1-4477-8dbd-72d525d8ae8f.png",
+      "host_username": "",
+      "calendar_name": "The AI Floor",
+      "scraped_for_city": "calendar:The AI Floor",
+      "scraped_via_slug": "calendar",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "ai"
+      ],
+      "summary": "2027 AI Training Blueprint: A Working Breakfast for L&D, AI and HR Leaders Hosted by The AI Floor.",
+      "promoted": false,
+      "event_type": "Breakfast & dinner"
+    },
+    {
       "event_id": "evt-nFkzpvaDQUHV8ep",
       "title": "Get Budget Ready for 2027 | Free Workshop with Infina",
       "event_link": "https://lu.ma/clhtegtb",
@@ -7333,7 +7558,8 @@
       ],
       "industries": [],
       "summary": "OS Data Clinic: Turning Location Data into Products & Services Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-Z17kXGCnljpi7Eu",
@@ -7599,17 +7825,17 @@
       "mode": "in_person",
       "status": "open",
       "guest_count": 0,
-      "host_name": "London Hackathons",
+      "host_name": "Pivotech.io",
       "area": "",
       "address": "London, United Kingdom",
       "lat": 51.52544066509452,
       "lng": -0.08383656687652774,
       "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_avatar": "https://images.lumacdn.com/uploads/1o/d1ef2c29-12c8-401b-97bc-69129c40c2ef.png",
       "host_username": "",
-      "calendar_name": "London Hackathons",
-      "scraped_for_city": "calendar:London Hackathons",
+      "calendar_name": "Pivotech.io",
+      "scraped_for_city": "calendar:Pivotech.io",
       "scraped_via_slug": "calendar",
       "event_type": "Hackathon",
       "audiences": [
@@ -7617,7 +7843,8 @@
       ],
       "industries": [],
       "summary": "Conversations with Technologists: Tinkering and Building Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-Ay0ASdx1S029VjA",
@@ -7861,7 +8088,8 @@
         "ai"
       ],
       "summary": "Content and Conversation Design AI Hackathon Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-GpsbVNEB0rpswd3",
@@ -7897,6 +8125,39 @@
       "event_type": "Conference"
     },
     {
+      "event_id": "evt-aE0bL6fWrODVwL6",
+      "title": "Newcastle | Claude Code Workshop",
+      "event_link": "https://lu.ma/claude-brly",
+      "cover_link": "https://images.lumacdn.com/api-uploads/y4/11beb775-da34-42d7-ba83-5fdaac8510ac.png",
+      "start_at": "2027-01-28T13:00:00.000Z",
+      "timezone": "Europe/London",
+      "end_at": "2027-01-28T17:00:00.000Z",
+      "city": "Newcastle upon Tyne",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "Claude Community",
+      "area": "Grainger Town",
+      "address": "TusPark Grainger Hub Newcastle, Grainger Town, Newcastle upon Tyne, United Kingdom",
+      "lat": 54.970545599999994,
+      "lng": -1.6161231999999999,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/sb/13f86667-6d25-4717-9a58-0ccf66e330b2.jpg",
+      "host_username": "",
+      "calendar_name": "Claude Community",
+      "scraped_for_city": "calendar:Claude Community",
+      "scraped_via_slug": "calendar",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Newcastle | Claude Code Workshop Hosted by Claude Community.",
+      "promoted": false,
+      "event_type": "Workshop"
+    },
+    {
       "event_id": "evt-wTp9iuRRhTnOvTC",
       "title": "Claude Code for Senior B2B Marketers: Claude Community x B2B Unplugged",
       "event_link": "https://lu.ma/claude-ox93",
@@ -7929,7 +8190,8 @@
       ],
       "summary": "Hands-on afternoon workshop for senior B2B marketers to build practical AI tools using Claude Code, co-hosted with B2B Unplugged.",
       "promoted": false,
-      "event_type": "Hackathon"
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-n80fE24GHrjxMG6",
@@ -8085,22 +8347,22 @@
       "start_at": "2027-01-28T18:00:00.000Z",
       "end_at": "2027-01-28T21:00:00.000Z",
       "timezone": "Europe/London",
-      "city": "",
+      "city": "London",
       "country": "",
       "mode": "online",
       "status": "open",
       "guest_count": 0,
-      "host_name": "London Hackathons",
+      "host_name": "Replit",
       "area": "",
       "address": "King\u2019s Cross, London (venue TBC)",
       "lat": null,
       "lng": null,
       "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_avatar": "https://images.lumacdn.com/calendars/g1/0a2b17ec-30b9-40ac-a526-6c0bcfa6b67f.png",
       "host_username": "",
-      "calendar_name": "London Hackathons",
-      "scraped_for_city": "calendar:London Hackathons",
+      "calendar_name": "Replit",
+      "scraped_for_city": "calendar:Replit",
       "scraped_via_slug": "calendar",
       "audiences": [
         "operators",
@@ -8112,7 +8374,8 @@
       ],
       "summary": "Evening of talks, demos and hands-on building with Replit and OpenAI, where developers can experiment and make progress on their own projects.",
       "promoted": false,
-      "event_type": "Hackathon"
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-YH5H7iyLhoxE8NU",
@@ -8230,17 +8493,17 @@
       "mode": "in_person",
       "status": "open",
       "guest_count": 0,
-      "host_name": "London Hackathons",
+      "host_name": "Viso Now",
       "area": "",
       "address": "Red Lion, London, United Kingdom",
       "lat": 51.51883960000001,
       "lng": -0.08598209999999999,
       "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_avatar": "https://cdn.lu.ma/avatars-default/community_avatar_21.png",
       "host_username": "",
-      "calendar_name": "London Hackathons",
-      "scraped_for_city": "calendar:London Hackathons",
+      "calendar_name": "Viso Now",
+      "scraped_for_city": "calendar:Viso Now",
       "scraped_via_slug": "calendar",
       "event_type": "Hackathon",
       "audiences": [
@@ -8250,7 +8513,8 @@
         "ai"
       ],
       "summary": "Computer Vision Build Night: Create Your First Vision AI Agent of 2027 + Win a Prize Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-9QEAfWEOjRzXeyk",
@@ -8430,7 +8694,8 @@
       ],
       "summary": "One-day hackathon for finance leaders to build AI agents with engineer support, no coding required, with fintech and legaltech partners.",
       "promoted": false,
-      "event_type": "Hackathon"
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-e2O5y2hM4x4bqwa",
@@ -8502,6 +8767,41 @@
       "event_type": "Hackathon"
     },
     {
+      "event_id": "evt-ck1eXQBuqSbkCzy",
+      "title": "Solving Rare Diseases With Lovable And UCL MedTech Society",
+      "event_link": "https://lu.ma/j0cfke98",
+      "cover_link": "https://images.lumacdn.com/uploads/ir/ee18f834-e70c-4107-bdc1-3f821560e7f0.png",
+      "start_at": "2027-01-30T09:00:00.000Z",
+      "timezone": "Europe/London",
+      "end_at": "2027-01-30T17:00:00.000Z",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "Hector Laine",
+      "area": "",
+      "address": "UCL Main Campus, London, United Kingdom",
+      "lat": 51.5244928,
+      "lng": -0.13442179999999998,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://cdn.lu.ma/avatars-default/community_avatar_7.png",
+      "host_username": "",
+      "calendar_name": "Hector Laine",
+      "scraped_for_city": "calendar:Hector Laine",
+      "scraped_via_slug": "calendar",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "healthtech"
+      ],
+      "summary": "Solving Rare Diseases With Lovable And UCL MedTech Society Hosted by Hector Laine.",
+      "promoted": false,
+      "event_type": "Meetup"
+    },
+    {
       "event_id": "calev-UH6T1VFRtsQ6seC",
       "title": "AI Hackathon, powered by CapCut",
       "event_link": "https://www.eventbrite.co.uk/e/ai-hackathon-powered-by-capcut-tickets-2004643621034",
@@ -8534,7 +8834,8 @@
         "ai"
       ],
       "summary": "AI Hackathon, powered by CapCut Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-u1JH3RNZUt29K5x",
@@ -9112,7 +9413,8 @@
       ],
       "summary": "Hackathon where teams build a multiplayer video game in 90 minutes using Mia-Platform and AI assistants, followed by demos, voting, and pizza.",
       "promoted": false,
-      "event_type": "Hackathon"
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-ERsSDgKPHcqAByg",
@@ -9377,17 +9679,17 @@
       "mode": "in_person",
       "status": "open",
       "guest_count": 0,
-      "host_name": "London Hackathons",
+      "host_name": "Big Screen Hack",
       "area": "",
       "address": "London, London, United Kingdom",
       "lat": 51.5072178,
       "lng": -0.12758619999999998,
       "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_avatar": "https://images.lumacdn.com/uploads/xr/44a2bdb3-2f0d-4256-af63-dd8359bd491d.png",
       "host_username": "",
-      "calendar_name": "London Hackathons",
-      "scraped_for_city": "calendar:London Hackathons",
+      "calendar_name": "Big Screen Hack",
+      "scraped_for_city": "calendar:Big Screen Hack",
       "scraped_via_slug": "calendar",
       "event_type": "Hackathon",
       "audiences": [
@@ -9395,7 +9697,8 @@
       ],
       "industries": [],
       "summary": "Interactive Cinema Hackathon: Kickoff Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-BQytCOVSKHhVe1D",
@@ -9462,7 +9765,8 @@
       "industries": [],
       "summary": "Creative hackathon where participants pitch the most ambitious and ridiculous hack concepts for a chance to have them brought to life by sponsors.",
       "promoted": false,
-      "event_type": "Hackathon"
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-8hb0E8OLI5rKkQS",
@@ -9477,17 +9781,17 @@
       "mode": "in_person",
       "status": "open",
       "guest_count": 0,
-      "host_name": "London Hackathons",
+      "host_name": "Big Screen Hack",
       "area": "",
       "address": "London, London, United Kingdom",
       "lat": 51.5072178,
       "lng": -0.12758619999999998,
       "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_avatar": "https://images.lumacdn.com/uploads/xr/44a2bdb3-2f0d-4256-af63-dd8359bd491d.png",
       "host_username": "",
-      "calendar_name": "London Hackathons",
-      "scraped_for_city": "calendar:London Hackathons",
+      "calendar_name": "Big Screen Hack",
+      "scraped_for_city": "calendar:Big Screen Hack",
       "scraped_via_slug": "calendar",
       "event_type": "Hackathon",
       "audiences": [
@@ -9495,7 +9799,8 @@
       ],
       "industries": [],
       "summary": "Interactive Cinema Hackathon: The Hack Weekend Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-wz5PmFMJwLwy45H",
@@ -9581,17 +9886,17 @@
       "mode": "in_person",
       "status": "open",
       "guest_count": 0,
-      "host_name": "London Hackathons",
+      "host_name": "UK AI Agents Lab",
       "area": "South Kensington",
       "address": "Blackett Laboratory, South Kensington, London, United Kingdom",
       "lat": 51.4996033,
       "lng": -0.1794334,
       "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_avatar": "https://images.lumacdn.com/uploads/9x/1b23dda6-d50e-4604-8a67-5448b937ef70.png",
       "host_username": "",
-      "calendar_name": "London Hackathons",
-      "scraped_for_city": "calendar:London Hackathons",
+      "calendar_name": "UK AI Agents Lab",
+      "scraped_for_city": "calendar:UK AI Agents Lab",
       "scraped_via_slug": "calendar",
       "event_type": "Hackathon",
       "audiences": [
@@ -9601,7 +9906,8 @@
         "ai"
       ],
       "summary": "AI Agent Hackathon Episode 6: Mathathon Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-mlCOSvmKb07OgtK",
@@ -9720,17 +10026,17 @@
       "mode": "in_person",
       "status": "open",
       "guest_count": 2,
-      "host_name": "London Hackathons",
+      "host_name": "Campaign Lab",
       "area": "",
       "address": "Newspeak House, London, United Kingdom",
       "lat": 51.5251662,
       "lng": -0.0713456,
       "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_avatar": "https://images.lumacdn.com/calendars/ib/c4e23808-4c8e-4dad-88fe-7d2117a23b34",
       "host_username": "",
-      "calendar_name": "London Hackathons",
-      "scraped_for_city": "calendar:London Hackathons",
+      "calendar_name": "Campaign Lab",
+      "scraped_for_city": "calendar:Campaign Lab",
       "scraped_via_slug": "calendar",
       "event_type": "Hackathon",
       "audiences": [
@@ -9738,7 +10044,8 @@
       ],
       "industries": [],
       "summary": "Campaign Lab Winter Hack Night! Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-vWKR6viqfmLUPOi",
@@ -10248,17 +10555,17 @@
       "mode": "in_person",
       "status": "open",
       "guest_count": 0,
-      "host_name": "London Hackathons",
+      "host_name": "Big Screen Hack",
       "area": "",
       "address": "London, London, United Kingdom",
       "lat": 51.5072178,
       "lng": -0.12758619999999998,
       "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_avatar": "https://images.lumacdn.com/uploads/xr/44a2bdb3-2f0d-4256-af63-dd8359bd491d.png",
       "host_username": "",
-      "calendar_name": "London Hackathons",
-      "scraped_for_city": "calendar:London Hackathons",
+      "calendar_name": "Big Screen Hack",
+      "scraped_for_city": "calendar:Big Screen Hack",
       "scraped_via_slug": "calendar",
       "event_type": "Hackathon",
       "audiences": [
@@ -10266,7 +10573,8 @@
       ],
       "industries": [],
       "summary": "Interactive Cinema Hackathon: Finalists\u2019 Dinner Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-t52c1FdCFcZsjed",
@@ -10515,6 +10823,72 @@
       "event_type": "Breakfast & dinner"
     },
     {
+      "event_id": "evt-lrd4Qb2SiLMnY8E",
+      "title": "The Future of Interactive Cinema: Screening Night",
+      "event_link": "https://lu.ma/0rll02qu",
+      "cover_link": "https://images.lumacdn.com/uploads/kz/04feda2a-e51c-4b54-a099-040a9646a1c8.jpg",
+      "start_at": "2027-02-11T19:00:00.000Z",
+      "timezone": "Europe/London",
+      "end_at": "2027-02-11T22:00:00.000Z",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "Big Screen Hack",
+      "area": "",
+      "address": "London, London, United Kingdom",
+      "lat": 51.5072178,
+      "lng": -0.12758619999999998,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/uploads/xr/44a2bdb3-2f0d-4256-af63-dd8359bd491d.png",
+      "host_username": "",
+      "calendar_name": "Big Screen Hack",
+      "scraped_for_city": "calendar:Big Screen Hack",
+      "scraped_via_slug": "calendar",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "The Future of Interactive Cinema: Screening Night Hosted by Big Screen Hack.",
+      "promoted": false,
+      "event_type": "Social"
+    },
+    {
+      "event_id": "evt-yOVxhwTlRA4y9xf",
+      "title": "The Future of Interactive Cinema: After-Party",
+      "event_link": "https://lu.ma/6iv69hdg",
+      "cover_link": "https://images.lumacdn.com/uploads/kz/04feda2a-e51c-4b54-a099-040a9646a1c8.jpg",
+      "start_at": "2027-02-11T22:00:00.000Z",
+      "timezone": "Europe/London",
+      "end_at": "2027-02-12T01:00:00.000Z",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "Big Screen Hack",
+      "area": "",
+      "address": "London, London, United Kingdom",
+      "lat": 51.5072178,
+      "lng": -0.12758619999999998,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/uploads/xr/44a2bdb3-2f0d-4256-af63-dd8359bd491d.png",
+      "host_username": "",
+      "calendar_name": "Big Screen Hack",
+      "scraped_for_city": "calendar:Big Screen Hack",
+      "scraped_via_slug": "calendar",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "The Future of Interactive Cinema: After-Party Hosted by Big Screen Hack.",
+      "promoted": false,
+      "event_type": "Social"
+    },
+    {
       "event_id": "evt-aegStP10BuikCSp",
       "title": "Dev Grind",
       "event_link": "https://lu.ma/rare-coaw",
@@ -10546,7 +10920,8 @@
       "industries": [],
       "summary": "A focused co-working day for developers and technical founders to ship code without talks, pitches, or hackathon distractions.",
       "promoted": false,
-      "event_type": "Hackathon"
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-1ni285OM7AZAfbw",
@@ -10612,7 +10987,8 @@
       ],
       "industries": [],
       "summary": "UCL Computer Science All-Girls Hackathon 2027 Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-xugElXm9lO2qVdc",
@@ -10859,7 +11235,8 @@
       ],
       "industries": [],
       "summary": "CityAI x OpenMercato Hackathon Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-JZGEAF8DoJ7GHYp",
@@ -10874,17 +11251,17 @@
       "mode": "in_person",
       "status": "open",
       "guest_count": 44,
-      "host_name": "London Hackathons",
+      "host_name": "Draki",
       "area": "",
       "address": "London, London, United Kingdom",
       "lat": 51.5072178,
       "lng": -0.12758619999999998,
       "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_avatar": "https://images.lumacdn.com/uploads/rs/4ae0a322-d2b0-47df-b47f-c41cb181ae6b.jpg",
       "host_username": "",
-      "calendar_name": "London Hackathons",
-      "scraped_for_city": "calendar:London Hackathons",
+      "calendar_name": "Draki",
+      "scraped_for_city": "calendar:Draki",
       "scraped_via_slug": "calendar",
       "event_type": "Hackathon",
       "audiences": [
@@ -10892,7 +11269,41 @@
       ],
       "industries": [],
       "summary": "Draki Pink Hackathon ll Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    {
+      "event_id": "evt-F8LLV87Xoo1GLVk",
+      "title": "Solve for London: A Civic Innovation Challenge",
+      "event_link": "https://lu.ma/l8pnvun2",
+      "cover_link": "https://images.lumacdn.com/uploads/54/63a7ec24-89c7-4fc2-928d-752176b3034d.png",
+      "start_at": "2027-02-20T11:00:00.000Z",
+      "timezone": "Europe/London",
+      "end_at": "2027-02-20T18:00:00.000Z",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "Lovable London Community",
+      "area": "",
+      "address": "London, United Kingdom",
+      "lat": 51.53263519725007,
+      "lng": -0.12432936036236697,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/uploads/ta/2ca44015-53fc-4f33-a545-9cdfbf4bbc11.jpg",
+      "host_username": "",
+      "calendar_name": "Lovable London Community",
+      "scraped_for_city": "calendar:Lovable London Community",
+      "scraped_via_slug": "calendar",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Solve for London: A Civic Innovation Challenge Hosted by Lovable London Community.",
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-nt2BrdKRQXEjvgH",
@@ -10943,17 +11354,17 @@
       "mode": "in_person",
       "status": "open",
       "guest_count": 2,
-      "host_name": "London Hackathons",
+      "host_name": "Campaign Lab",
       "area": "",
       "address": "Newspeak House, London, United Kingdom",
       "lat": 51.5251662,
       "lng": -0.0713456,
       "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_avatar": "https://images.lumacdn.com/calendars/ib/c4e23808-4c8e-4dad-88fe-7d2117a23b34",
       "host_username": "",
-      "calendar_name": "London Hackathons",
-      "scraped_for_city": "calendar:London Hackathons",
+      "calendar_name": "Campaign Lab",
+      "scraped_for_city": "calendar:Campaign Lab",
       "scraped_via_slug": "calendar",
       "event_type": "Hackathon",
       "audiences": [
@@ -10961,7 +11372,8 @@
       ],
       "industries": [],
       "summary": "Campaign Lab Winter Hack Night! Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-yrA6wwB6vRl2uMb",
@@ -11012,17 +11424,17 @@
       "mode": "in_person",
       "status": "open",
       "guest_count": 0,
-      "host_name": "London Hackathons",
+      "host_name": "Led by Community",
       "area": "",
       "address": "The Anthologist, London, United Kingdom",
       "lat": 51.5149377,
       "lng": -0.0913457,
       "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_avatar": "https://images.lumacdn.com/calendars/6n/5aae1dd5-3b3d-4e14-b8d3-a545fe1186fb",
       "host_username": "",
-      "calendar_name": "London Hackathons",
-      "scraped_for_city": "calendar:London Hackathons",
+      "calendar_name": "Led by Community",
+      "scraped_for_city": "calendar:Led by Community",
       "scraped_via_slug": "calendar",
       "event_type": "Hackathon",
       "audiences": [
@@ -11030,7 +11442,8 @@
       ],
       "industries": [],
       "summary": "Coffee, Customers & Community | London Coworking Club Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-k1ByECp9ImmanD4",
@@ -11244,7 +11657,8 @@
         "ai"
       ],
       "summary": "AI-Powered Education Meetup - Tuesday 23rd February Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-ylxsEUl5JNXVGvn",
@@ -11561,7 +11975,8 @@
       ],
       "industries": [],
       "summary": "How Can We Use Good Technology to Scale the Green Energy Sector? #2 Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-rf81C4CxwTV62Yh",
@@ -11635,6 +12050,39 @@
       "event_type": "Talk & panel"
     },
     {
+      "event_id": "evt-3AMfFXu45i1CkEn",
+      "title": "Builders & Brews: Hack Edition Nottingham",
+      "event_link": "https://lu.ma/builders-unbi",
+      "cover_link": "https://images.lumacdn.com/uploads/ri/81a44dcf-0036-41a6-aafa-61f950bbedfa.png",
+      "start_at": "2027-02-26T18:00:00.000Z",
+      "timezone": "Europe/London",
+      "end_at": "2027-02-26T21:00:00.000Z",
+      "city": "Nottingham",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "Builders & Brews",
+      "area": "",
+      "address": "Nottingham Trent University - Clifton Campus, Nottingham, United Kingdom",
+      "lat": 52.911791799999996,
+      "lng": -1.1853694,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/uploads/xn/f649a2bc-cc73-456b-9ca0-c6e2d74e3f08.jpg",
+      "host_username": "",
+      "calendar_name": "Builders & Brews",
+      "scraped_for_city": "calendar:Builders & Brews",
+      "scraped_via_slug": "calendar",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Builders & Brews: Hack Edition Nottingham Hosted by Builders & Brews.",
+      "promoted": false,
+      "event_type": "Meetup"
+    },
+    {
       "event_id": "evt-09MHiCj6nuYkVNd",
       "title": "Agents & APIs Hackathon London - Postman x Claude",
       "event_link": "https://lu.ma/anthropic-postman-LDN-hack",
@@ -11669,7 +12117,8 @@
       ],
       "summary": "A one-day hackathon by Postman and Anthropic for building production-ready AI agents using Claude Code and Postman's AI developer stack, with \u00a311,700 in prizes.",
       "promoted": false,
-      "event_type": "Hackathon"
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-P4FeIIfJycgJVHA",
@@ -11684,17 +12133,17 @@
       "mode": "in_person",
       "status": "open",
       "guest_count": 2,
-      "host_name": "London Hackathons",
+      "host_name": "Imperial College Law Society",
       "area": "",
       "address": "London, United Kingdom",
       "lat": 51.50745433470561,
       "lng": -0.10692268173644948,
       "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_avatar": "https://cdn.lu.ma/avatars-default/community_avatar_0.png",
       "host_username": "",
-      "calendar_name": "London Hackathons",
-      "scraped_for_city": "calendar:London Hackathons",
+      "calendar_name": "Imperial College Law Society",
+      "scraped_for_city": "calendar:Imperial College Law Society",
       "scraped_via_slug": "calendar",
       "event_type": "Hackathon",
       "audiences": [
@@ -11702,7 +12151,41 @@
       ],
       "industries": [],
       "summary": "The Invention Weekend Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    {
+      "event_id": "evt-4pdyVe1v9nKio5V",
+      "title": "Road to Riyadh: Online Workshops",
+      "event_link": "https://lu.ma/7joelnyn",
+      "cover_link": "https://images.lumacdn.com/uploads/m6/80352e36-7053-4472-a87b-9000dee16939.jpg",
+      "start_at": "2027-03-01T17:00:00.000Z",
+      "timezone": "Europe/London",
+      "end_at": "2027-04-09T17:00:00.000Z",
+      "city": "",
+      "country": "",
+      "mode": "online",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "Big Screen Hack",
+      "area": "",
+      "address": "",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/uploads/xr/44a2bdb3-2f0d-4256-af63-dd8359bd491d.png",
+      "host_username": "",
+      "calendar_name": "Big Screen Hack",
+      "scraped_for_city": "calendar:Big Screen Hack",
+      "scraped_via_slug": "calendar",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Road to Riyadh: Online Workshops Hosted by Big Screen Hack.",
+      "promoted": false,
+      "event_type": "Workshop"
     },
     {
       "event_id": "evt-rnHk8adeVvhkLlj",
@@ -11893,22 +12376,22 @@
       "start_at": "2027-03-06T09:00:00.000Z",
       "end_at": "2027-03-06T17:00:00.000Z",
       "timezone": "Europe/London",
-      "city": "",
+      "city": "London",
       "country": "",
       "mode": "online",
       "status": "open",
       "guest_count": 61,
-      "host_name": "London Hackathons",
+      "host_name": "Arun Nadarasa",
       "area": "",
       "address": "St Andrews Health Centre, 2 Hannaford Walk, London E3 3FF",
       "lat": null,
       "lng": null,
       "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_avatar": "https://cdn.lu.ma/avatars-default/community_avatar_10.png",
       "host_username": "",
-      "calendar_name": "London Hackathons",
-      "scraped_for_city": "calendar:London Hackathons",
+      "calendar_name": "Arun Nadarasa",
+      "scraped_for_city": "calendar:Arun Nadarasa",
       "scraped_via_slug": "calendar",
       "event_type": "Hackathon",
       "audiences": [
@@ -11916,7 +12399,8 @@
       ],
       "industries": [],
       "summary": "Hermes Clinical Hackathon Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-NOujqotbUZI0PHw",
@@ -11931,17 +12415,17 @@
       "mode": "in_person",
       "status": "open",
       "guest_count": 0,
-      "host_name": "London Hackathons",
+      "host_name": "Daniella Garces Beavis",
       "area": "South Kensington",
       "address": "Dyson School of Design Engineering, Imperial College London, South Kensington, London, United Kingdom",
       "lat": 51.497959099999996,
       "lng": -0.1744928,
       "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_avatar": "https://cdn.lu.ma/avatars-default/community_avatar_16.png",
       "host_username": "",
-      "calendar_name": "London Hackathons",
-      "scraped_for_city": "calendar:London Hackathons",
+      "calendar_name": "Daniella Garces Beavis",
+      "scraped_for_city": "calendar:Daniella Garces Beavis",
       "scraped_via_slug": "calendar",
       "event_type": "Hackathon",
       "audiences": [
@@ -11949,7 +12433,8 @@
       ],
       "industries": [],
       "summary": "Girls Who Code Hackathon Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-NcJvFd0XKFUfLfb",
@@ -11964,17 +12449,17 @@
       "mode": "in_person",
       "status": "open",
       "guest_count": 2,
-      "host_name": "London Hackathons",
+      "host_name": "Campaign Lab",
       "area": "",
       "address": "Newspeak House, London, United Kingdom",
       "lat": 51.5251662,
       "lng": -0.0713456,
       "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_avatar": "https://images.lumacdn.com/calendars/ib/c4e23808-4c8e-4dad-88fe-7d2117a23b34",
       "host_username": "",
-      "calendar_name": "London Hackathons",
-      "scraped_for_city": "calendar:London Hackathons",
+      "calendar_name": "Campaign Lab",
+      "scraped_for_city": "calendar:Campaign Lab",
       "scraped_via_slug": "calendar",
       "event_type": "Hackathon",
       "audiences": [
@@ -11982,7 +12467,8 @@
       ],
       "industries": [],
       "summary": "Campaign Lab Spring Hack Night! Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-foQ9g8nffkzuT99",
@@ -11997,17 +12483,17 @@
       "mode": "in_person",
       "status": "open",
       "guest_count": 0,
-      "host_name": "London Hackathons",
+      "host_name": "Led by Community",
       "area": "",
       "address": "The Anthologist, London, United Kingdom",
       "lat": 51.5149377,
       "lng": -0.0913457,
       "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_avatar": "https://images.lumacdn.com/calendars/6n/5aae1dd5-3b3d-4e14-b8d3-a545fe1186fb",
       "host_username": "",
-      "calendar_name": "London Hackathons",
-      "scraped_for_city": "calendar:London Hackathons",
+      "calendar_name": "Led by Community",
+      "scraped_for_city": "calendar:Led by Community",
       "scraped_via_slug": "calendar",
       "event_type": "Hackathon",
       "audiences": [
@@ -12015,7 +12501,8 @@
       ],
       "industries": [],
       "summary": "Coffee, Customers & Community | London Coworking Club Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-gihcxXlc1vPtEwJ",
@@ -12230,7 +12717,8 @@
       ],
       "industries": [],
       "summary": "StitchUp Meetup \u2013 Studio session Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-Gx2VEM8FCzfaCzS",
@@ -12265,7 +12753,8 @@
       ],
       "summary": "AI London 2027: Hackathon + Conference Hosted by Encode Club.",
       "promoted": false,
-      "event_type": "Hackathon"
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-YFGBo1yfYxwBJYs",
@@ -12453,17 +12942,17 @@
       "mode": "in_person",
       "status": "open",
       "guest_count": 1,
-      "host_name": "London Hackathons",
+      "host_name": "Campaign Lab",
       "area": "",
       "address": "Newspeak House, London, United Kingdom",
       "lat": 51.5251662,
       "lng": -0.0713456,
       "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_avatar": "https://images.lumacdn.com/calendars/ib/c4e23808-4c8e-4dad-88fe-7d2117a23b34",
       "host_username": "",
-      "calendar_name": "London Hackathons",
-      "scraped_for_city": "calendar:London Hackathons",
+      "calendar_name": "Campaign Lab",
+      "scraped_for_city": "calendar:Campaign Lab",
       "scraped_via_slug": "calendar",
       "event_type": "Hackathon",
       "audiences": [
@@ -12471,7 +12960,8 @@
       ],
       "industries": [],
       "summary": "Campaign Lab Spring Hack Night! Hosted by London Hackathons.",
-      "promoted": false
+      "promoted": false,
+      "hackathon_calendar": true
     },
     {
       "event_id": "evt-0mD0uRmsk5l2vPz",

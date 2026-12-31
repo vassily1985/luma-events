@@ -112,6 +112,20 @@ def _normalize_promoted(e: dict) -> dict:
     return out
 
 
+# Hosts that mostly run events abroad: take their UK events and online hackathons only.
+GLOBAL_CALENDARS = re.compile(
+    r"/(claudecommunity|builderandbrews|bigscreen|postman-dev-events|drakii)/?$", re.I)
+
+
+def uk_or_online_hack(e: dict) -> bool:
+    if e.get("mode") == "online" and rules_tagger.tag_type(e) == "Hackathon":
+        return True
+    country = (e.get("country") or "").strip().upper()
+    if country:
+        return country in ("GB", "UK", "UNITED KINGDOM")
+    return e.get("timezone") == "Europe/London"
+
+
 def scrape_region(
     region: str,
     cities: list[str],
@@ -134,7 +148,10 @@ def scrape_region(
 
     if trusted_calendars:
         print(f"[{region}] Pulling from {len(trusted_calendars)} trusted calendars...")
-        cal_events = scraper.fetch_from_calendars(trusted_calendars)
+        world = [c for c in trusted_calendars if GLOBAL_CALENDARS.search(c["url"])]
+        cal_events = scraper.fetch_from_calendars(
+            [c for c in trusted_calendars if c not in world])
+        cal_events += [e for e in scraper.fetch_from_calendars(world) if uk_or_online_hack(e)]
         kept = 0
         skipped_non_uk = 0
         for e in cal_events:
