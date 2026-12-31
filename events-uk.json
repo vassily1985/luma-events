@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:01:13.449666+00:00",
+  "generated_at": "2026-12-31T20:25:02.972343+00:00",
   "region": "uk",
   "cities": [
     "london",
@@ -14,41 +14,8 @@
     "belfast",
     "leeds"
   ],
-  "count": 318,
+  "count": 356,
   "events": [
-    {
-      "event_id": "evt-EgmnBzv5a0AWONZ",
-      "title": "Nerds Winter of Code",
-      "event_link": "https://lu.ma/nerds-winter-of-code",
-      "cover_link": "https://images.lumacdn.com/uploads/h7/51191fe0-d44b-47cb-b726-34a29be50d37.png",
-      "start_at": "2026-12-31T18:30:00.000Z",
-      "end_at": "2027-01-31T18:00:00.000Z",
-      "timezone": "Asia/Kolkata",
-      "city": "",
-      "country": "",
-      "mode": "online",
-      "status": "open",
-      "guest_count": 0,
-      "host_name": "AI Collective",
-      "area": "",
-      "address": "",
-      "lat": null,
-      "lng": null,
-      "is_free": false,
-      "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/calendars/0w/e35ab921-a45a-454e-b3dd-20501c0698fe.png",
-      "host_username": "",
-      "calendar_name": "AI Collective",
-      "scraped_for_city": "calendar:AI Collective",
-      "scraped_via_slug": "calendar",
-      "audiences": [
-        "operators",
-        "students"
-      ],
-      "industries": [],
-      "summary": "Month-long open-source contribution programme for developers, students and designers to collaborate and build the open-source ecosystem.",
-      "promoted": false
-    },
     {
       "event_id": "evt-y7Kj1XEZUAtvXI3",
       "title": "DATE TBC - Build Night London - Collabor8 x Base44",
@@ -80,7 +47,8 @@
       ],
       "industries": [],
       "summary": "Evening build session for makers, hosted by Collabor8 and Base44.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-4k3cZXuikkeSYuG",
@@ -94,7 +62,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "waitlist",
-      "guest_count": 30,
+      "guest_count": 31,
       "host_name": "Dea Bankova",
       "area": "",
       "address": "Sekforde Arms, London, United Kingdom",
@@ -112,7 +80,8 @@
       ],
       "industries": [],
       "summary": "A community meetup to discuss keeping the AlgoRhythms live coding event series running, with space for newcomers to learn and jam.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-KfC3CVHuChQ3gXJ",
@@ -148,7 +117,8 @@
         "healthtech"
       ],
       "summary": "Morning panel exploring how AI is transforming cancer diagnostics, drug discovery and clinical trials, with networking for founders, researchers and investors.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Breakfast & dinner"
     },
     {
       "event_id": "evt-ai9yU98xAjpmDjc",
@@ -180,7 +150,8 @@
       ],
       "industries": [],
       "summary": "Exclusive financial management workshop for pitch competition finalists, covering cash flow, burn rate and runway planning.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-7PmOp19EETNs7eZ",
@@ -215,7 +186,8 @@
         "ai"
       ],
       "summary": "A monthly relaxed evening in Clapham Junction for women to share experiences, ask questions and learn about AI together.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-aqpt54EXVdTAIBA",
@@ -250,7 +222,8 @@
         "creator"
       ],
       "summary": "Evening networking event in Holborn for media, entertainment, streaming and creative industry professionals and founders.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-tVXHcAaxbbXdFer",
@@ -264,7 +237,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 58,
+      "guest_count": 60,
       "host_name": "Networx London",
       "area": "",
       "address": "Sycamore Covent Garden, London, United Kingdom",
@@ -286,7 +259,8 @@
         "commerce"
       ],
       "summary": "Networking evening for marketing, e-commerce and AI professionals featuring founder spotlights, open networking and informal collaboration.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-bHbVeJj1d70HBS3",
@@ -300,7 +274,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 78,
+      "guest_count": 82,
       "host_name": "Rachel Macnaghten",
       "area": "",
       "address": "London, United Kingdom",
@@ -320,7 +294,8 @@
       ],
       "industries": [],
       "summary": "A casual 5K run or walk along the Southbank for London startup operators, founders, investors and builders, with a social afterwards.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-LCSPFSY5gChNFtH",
@@ -357,7 +332,8 @@
         "ai"
       ],
       "summary": "An AI startup demo night in Stamford where three pre-seed ventures pitch voice AI, sustainability data and small business acquisition tools. Audience voting and networking included.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-0ak8kGf9sRUwpj7",
@@ -392,6 +368,42 @@
       ],
       "industries": [],
       "summary": "Free coffee and co-working session in London for founders, investors and operators to work alongside each other and build connections.",
+      "promoted": false,
+      "event_type": "Co-working"
+    },
+    {
+      "event_id": "evt-2XGM4G3hDtIqae9",
+      "title": "Hardware after the prototype: lunch edition",
+      "event_link": "https://lu.ma/1i2u54o6",
+      "cover_link": "https://images.lumacdn.com/gallery-images/iw/6d364f57-87f8-420c-94fa-371a2b1369df.png",
+      "start_at": "2027-01-06T12:00:00.000Z",
+      "end_at": "2027-01-06T13:30:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "approval_required",
+      "guest_count": 0,
+      "host_name": "Chloe Liang",
+      "area": "",
+      "address": "Moorgate, London, United Kingdom",
+      "lat": 51.5170717,
+      "lng": -0.0887933,
+      "is_free": true,
+      "spots_remaining": 21,
+      "host_avatar": "https://images.lumacdn.com/avatars/un/51c22f86-fc28-42af-beff-df02075320f1.jpg",
+      "host_username": null,
+      "calendar_name": "Personal",
+      "scraped_for_city": "london",
+      "scraped_via_slug": "tech",
+      "event_type": "Breakfast & dinner",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "deeptech"
+      ],
+      "summary": "Hardware after the prototype: lunch edition Hosted by Chloe Liang.",
       "promoted": false
     },
     {
@@ -424,7 +436,8 @@
       ],
       "industries": [],
       "summary": "Pitch coaching session for The Pitch 2027 finalists with SeedLegals founder Anthony Rose on structuring and delivering investor pitches.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-2QdrDv7NppjGwLS",
@@ -438,14 +451,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "approval_required",
-      "guest_count": 76,
+      "guest_count": 79,
       "host_name": "Startup Valley",
       "area": "",
       "address": "Ramen Space, London, United Kingdom",
       "lat": 51.5451975,
       "lng": -0.0748505,
       "is_free": false,
-      "spots_remaining": 43,
+      "spots_remaining": 40,
       "host_avatar": "https://images.lumacdn.com/avatars/ei/42eb6b39-e3b3-4f69-ae9c-c0953fa04546.png",
       "host_username": "svc",
       "calendar_name": "Startup Valley",
@@ -460,7 +473,8 @@
       ],
       "industries": [],
       "summary": "Pitch night with structured networking where founders present to angels and VCs for feedback, with diverse startup lineup.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-we7JmwWsHFgblY1",
@@ -492,7 +506,8 @@
       ],
       "industries": [],
       "summary": "Tech Startups in the Pub, Oxford Street - Relaxed Networking Hosted by Oliver Kraus.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-JTAWZXl0PIfaQCI",
@@ -524,7 +539,8 @@
       ],
       "industries": [],
       "summary": "French Tech London kicks off 2027 with a relaxed networking evening for builders and entrepreneurs from all backgrounds.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-g4eHUqauFcQK5yL",
@@ -545,7 +561,7 @@
       "lat": 51.525285,
       "lng": -0.08820599999999999,
       "is_free": false,
-      "spots_remaining": 160,
+      "spots_remaining": 158,
       "host_avatar": "https://images.lumacdn.com/avatars/mk/4d639a8d-f4df-420b-a98f-f45358a09f2b.png",
       "host_username": "TBDGroup",
       "calendar_name": "TBD Group",
@@ -560,7 +576,8 @@
         "creator"
       ],
       "summary": "Monthly breakfast exploring TikTok's evolution into search, shopping and discovery with UK retail lead Herculano Rodrigues.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-97z5pYWZhghuu2D",
@@ -593,7 +610,8 @@
       ],
       "industries": [],
       "summary": "Fourth annual fundraising summit for female founders at UCL, covering investor pitching, deck critiques, and AI tools for raising capital.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-fXSWUjQ9OyBWvFe",
@@ -625,7 +643,8 @@
       ],
       "industries": [],
       "summary": "Exclusive insurance and risk protection session for The Pitch 2027 finalists, covering investor expectations and contract requirements.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-zU4xMqXdglirIfr",
@@ -657,40 +676,8 @@
       ],
       "industries": [],
       "summary": "Pitch practice session for The Pitch 2027 finalists with SeedLegals founder Anthony Rose, offering live feedback and investor-ready delivery tips.",
-      "promoted": false
-    },
-    {
-      "event_id": "evt-pu0QvGcmRbVuIEh",
-      "title": "Lovable - Learn Something New",
-      "event_link": "https://lu.ma/xcxrt7bm",
-      "cover_link": "https://images.lumacdn.com/uploads/ah/e7372c76-41eb-4192-9707-08a1dcb605bb.jpg",
-      "start_at": "2027-01-07T18:00:00.000Z",
-      "end_at": "2027-01-07T21:00:00.000Z",
-      "timezone": "Europe/London",
-      "city": "London",
-      "country": "United Kingdom",
-      "mode": "in_person",
-      "status": "waitlist",
-      "guest_count": 78,
-      "host_name": "Nikhita",
-      "area": "Temple",
-      "address": "Temple, London, United Kingdom",
-      "lat": 51.51105160078339,
-      "lng": -0.11560136794952314,
-      "is_free": true,
-      "spots_remaining": 0,
-      "host_avatar": "https://images.lumacdn.com/uploads/ep/b3b00d53-2bc8-48e3-a287-9f1bfde428db.jpg",
-      "host_username": null,
-      "calendar_name": "Personal",
-      "scraped_for_city": "london",
-      "scraped_via_slug": "ai",
-      "audiences": [
-        "female founders",
-        "founders"
-      ],
-      "industries": [],
-      "summary": "Creative session for building personal projects with Lovable's no-code platform, hosted by a SheBuilds alum sharing her experience.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-o5oo3YEpOmYthGz",
@@ -711,7 +698,7 @@
       "lat": 52.2337476,
       "lng": 0.14611259999999998,
       "is_free": true,
-      "spots_remaining": 20,
+      "spots_remaining": 18,
       "host_avatar": "https://images.lumacdn.com/avatars/jw/543266c7-316c-4e15-9f87-975f092050e0.png",
       "host_username": "onuralp",
       "calendar_name": "AI Meetup",
@@ -726,7 +713,8 @@
         "ai"
       ],
       "summary": "Monthly Cambridge gathering with two short talks on practical AI projects, open to anyone curious about real-world AI applications.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-eo2ehZm8l0nQ8n4",
@@ -758,7 +746,8 @@
       ],
       "industries": [],
       "summary": "Two-part readiness assessment with written report for overseas startups preparing UK market entry, or UK firms eyeing US expansion.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Workshop"
     },
     {
       "event_id": "evt-5TELYYCNeUVvU7g",
@@ -791,7 +780,8 @@
       ],
       "industries": [],
       "summary": "Founders and operators coworking day with focused work sessions, lunch and optional social drinks.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Co-working"
     },
     {
       "event_id": "evt-B7jY7SJLlumdY0i",
@@ -824,7 +814,8 @@
       ],
       "industries": [],
       "summary": "A Manchester networking meetup for B2B SaaS marketers and founders focused on account-based marketing tactics.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-O9B62a0QYk5PCHc",
@@ -860,7 +851,8 @@
         "security"
       ],
       "summary": "Monthly meetup at Nesta exploring open agent platforms, with talks on security and hands-on demos from the OpenClaw community.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-xEKH2C4YJZrfmky",
@@ -892,7 +884,8 @@
       ],
       "industries": [],
       "summary": "Marketing workshop for pitch competition finalists on aligning pitch decks, websites and LinkedIn to build consistent investor confidence.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-7LcjznU93w0qGdg",
@@ -928,7 +921,8 @@
         "fintech"
       ],
       "summary": "Drop by a caf\u00e9 to demo biometric palm payments, hear about Five's vision for payments and identity, and have your startup's fortune read.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-iYipyOE0uB7vxu0",
@@ -964,7 +958,8 @@
         "healthtech"
       ],
       "summary": "Informal coffee meetup for those working at the intersection of AI and drug development, from discovery to clinical trials.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-emLD6aBBF2OtMVi",
@@ -999,7 +994,8 @@
         "devtools"
       ],
       "summary": "A gym workout followed by a hands-on workshop building continually learning AI assistants, covering both token-space memory and weight-space fine-tuning techniques.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Workshop"
     },
     {
       "event_id": "evt-QNrGMSUUBQkNZy7",
@@ -1013,7 +1009,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 17,
+      "guest_count": 19,
       "host_name": "Abhyuday Luthra",
       "area": "",
       "address": "Encode Hub, London, United Kingdom",
@@ -1033,7 +1029,8 @@
       ],
       "industries": [],
       "summary": "A laid-back coworking day for builders, makers and tinkerers to work on personal projects alongside others, with optional informal demos.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-GP85WVUDUj5D17h",
@@ -1068,7 +1065,8 @@
         "ai"
       ],
       "summary": "Weekend meetup for Birmingham professionals curious about practical AI adoption and trustworthy AI agents.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Workshop"
     },
     {
       "event_id": "evt-mkW04mroU3p2sKw",
@@ -1103,7 +1101,8 @@
         "ai"
       ],
       "summary": "Leeds gathering on AI safety risks, featuring a letter-writing session for all experience levels to take action on mitigating advanced AI threats.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-KmV8SZMpB7OkujU",
@@ -1135,7 +1134,8 @@
       ],
       "industries": [],
       "summary": "\ud83d\udc27 Linux users' group Edinburgh meetup Hosted by Douglas Ian Scott.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-SR8gRQtdg13c3IR",
@@ -1171,7 +1171,8 @@
         "deeptech"
       ],
       "summary": "Monthly maker meetup in Wimbledon for hands-on projects spanning electronics, coding, robotics and 3D printing.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-NcjHAkeV8yF4Ngl",
@@ -1205,7 +1206,8 @@
         "ai"
       ],
       "summary": "Free immersive exhibition and community AI lab exploring humanity's relationship with information from ancient archives to artificial intelligence.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-d5rnuuQJHXdtnCb",
@@ -1241,7 +1243,8 @@
         "ai"
       ],
       "summary": "An online member introduction series where AI Collective members pitch who they are, what they need and what they can offer.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-IWmQgIaB404rMOW",
@@ -1255,14 +1258,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 59,
+      "guest_count": 71,
       "host_name": "Marcel Juenemann",
       "area": "",
       "address": "The Bricklayers Arms, London, United Kingdom",
       "lat": 51.526161200000004,
       "lng": -0.0810999,
       "is_free": true,
-      "spots_remaining": 141,
+      "spots_remaining": 129,
       "host_avatar": "https://images.lumacdn.com/uploads/a7/d6abe63a-3409-4c2e-bb06-bf71da86e071.jpg",
       "host_username": "marcelj",
       "calendar_name": "Tech for Good Community",
@@ -1275,7 +1278,8 @@
       ],
       "industries": [],
       "summary": "Informal pub gathering in Shoreditch for people using technology to create positive social impact, open to all backgrounds and experience levels.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-NG7YVvbMsHGUpyd",
@@ -1308,7 +1312,8 @@
       ],
       "industries": [],
       "summary": "Bi-weekly hack night for progressive campaigners and technologists to build election tools and work on political tech side projects.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-WpyGi9jK3vlGt9o",
@@ -1344,7 +1349,8 @@
         "ai"
       ],
       "summary": "Hands-on evening session where participants build a personal 2027 goal as an app using Lovable, with legal guidance on UK visas and business setup.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-ue1CoGrfFn0F7n9",
@@ -1379,7 +1385,8 @@
         "gaming"
       ],
       "summary": "A press preview and launch party for Charlie Bravo SOS, a mixed reality game for Meta Quest, with hands-on play sessions, creator interviews and behind-the-scenes talks.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-DyFhWWo2mEFSiou",
@@ -1411,74 +1418,8 @@
       ],
       "industries": [],
       "summary": "Leadership workshop exclusively for The Pitch 2027 finalists. Covers team management, delegation, recruitment and what investors seek in founding teams.",
-      "promoted": false
-    },
-    {
-      "event_id": "evt-xugElXm9lO2qVdc",
-      "title": "Digital Sovereignty for Executives: Do You Own Your Cloud or Just Consume It? (Session2)",
-      "event_link": "https://lu.ma/yurakp7o",
-      "cover_link": "https://images.lumacdn.com/event-covers/xy/deef18a6-42f8-4f29-b972-5ece14aa9022.jpg",
-      "start_at": "2027-01-12T12:00:00.000Z",
-      "end_at": "2027-01-12T14:30:00.000Z",
-      "timezone": "Europe/London",
-      "city": "London",
-      "country": "United Kingdom",
-      "mode": "in_person",
-      "status": "open",
-      "guest_count": 13,
-      "host_name": "Danette Copestake",
-      "area": "",
-      "address": "The Royal Air Force Club, London, United Kingdom",
-      "lat": 51.5041667,
-      "lng": -0.1486111,
-      "is_free": true,
-      "spots_remaining": 27,
-      "host_avatar": "https://images.lumacdn.com/avatars/rx/04f83620-32ac-4402-aef4-ee1c23e79943.jpg",
-      "host_username": "danette",
-      "calendar_name": "Personal",
-      "scraped_for_city": "london",
-      "scraped_via_slug": "tech",
-      "audiences": [
-        "founders"
-      ],
-      "industries": [],
-      "summary": "Invitation-only executive briefing on cloud sovereignty, control and risk for senior leaders. Private Chatham House roundtable with peer networking lunch.",
-      "promoted": false
-    },
-    {
-      "event_id": "evt-oP76sOK6FiXfGsf",
-      "title": "DIGITAL SOVEREIGNTY for Executives: Who Really Controls Your Data, AI and Risk? (Session 1)",
-      "event_link": "https://lu.ma/hsb8gso0",
-      "cover_link": "https://images.lumacdn.com/uploads/m7/def59b2c-dee0-4013-88cb-626f26058ebd.jpg",
-      "start_at": "2027-01-12T13:00:00.000Z",
-      "end_at": "2027-01-12T15:00:00.000Z",
-      "timezone": "Europe/London",
-      "city": "London",
-      "country": "United Kingdom",
-      "mode": "in_person",
-      "status": "waitlist",
-      "guest_count": 0,
-      "host_name": "Danette Copestake",
-      "area": "",
-      "address": "The Royal Air Force Club, London, United Kingdom",
-      "lat": 51.5041667,
-      "lng": -0.1486111,
-      "is_free": true,
-      "spots_remaining": 9,
-      "host_avatar": "https://images.lumacdn.com/avatars/rx/04f83620-32ac-4402-aef4-ee1c23e79943.jpg",
-      "host_username": "danette",
-      "calendar_name": "Personal",
-      "scraped_for_city": "london",
-      "scraped_via_slug": "ai",
-      "audiences": [
-        "founders"
-      ],
-      "industries": [
-        "ai",
-        "security"
-      ],
-      "summary": "Invitation-only executive briefing on digital sovereignty, control and risk for C-suite and senior decision-makers.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-mzgpKc8QzBtPoMA",
@@ -1512,7 +1453,8 @@
         "security"
       ],
       "summary": "London security engineers' meetup with main talk, lightning talk and pub social. Pizza, refreshments and networking for cybersecurity professionals.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-CkRGWcODmv71ZsE",
@@ -1546,6 +1488,42 @@
         "ai"
       ],
       "summary": "Practical AI automation workshop for founders to redesign business workflows. Hands-on session with Alina Vasile of Orbflo.",
+      "promoted": false,
+      "event_type": "Meetup"
+    },
+    {
+      "event_id": "calev-wBHCR3YBBhnbYF0",
+      "title": "Vibe Coding Together | New Year Resolutions",
+      "event_link": "https://www.meetup.com/vibe-coding-collective/events/317513194/",
+      "cover_link": "",
+      "start_at": "2027-01-12T18:00:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "London, London",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "devtools"
+      ],
+      "summary": "Vibe Coding Together | New Year Resolutions Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -1581,7 +1559,8 @@
         "ai"
       ],
       "summary": "Private gala dinner for chief revenue officers at the House of Lords, hosted by Lord Duncan with Curvo AI. Discussion on AI-driven sales economics and usage-based pricing.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-TxI8t8AU1Dbx7hA",
@@ -1615,7 +1594,8 @@
       ],
       "industries": [],
       "summary": "Rooftop networking evening for founders, finance and tech professionals in the City. Founder spotlight Q&A and informal conversations.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-GetZm3lc7J4GQC6",
@@ -1651,7 +1631,8 @@
       ],
       "industries": [],
       "summary": "Startup funding mixer bringing together founders, angels and VCs for networking and founder spotlights. No pitches, informal atmosphere.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-1bJBSHAyB4wE2I0",
@@ -1687,7 +1668,8 @@
         "creator"
       ],
       "summary": "Invite-only dinner exploring how tech brands and VCs are building media capabilities and leveraging creators for growth. Hosted by Passionfroot.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Breakfast & dinner"
     },
     {
       "event_id": "evt-NxMs4nWJsKNg0nm",
@@ -1724,7 +1706,8 @@
         "crypto"
       ],
       "summary": "TAO Socials celebrates Bittensor's sixth birthday and launches Federation's UK hub for the decentralised AI community.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-jp1FXr8rDo4zPzL",
@@ -1758,6 +1741,40 @@
         "ai"
       ],
       "summary": "Harriet's breakfast discussion for people leaders on how AI advances will transform HR and employee workflows in 2027.",
+      "promoted": false,
+      "event_type": "Breakfast & dinner"
+    },
+    {
+      "event_id": "calev-CPszHjgH0cxYG3P",
+      "title": "\ud83d\udcda Coworking Day at the British Library",
+      "event_link": "https://www.meetup.com/london_coworking_friends/events/317793233/",
+      "cover_link": "",
+      "start_at": "2027-01-13T09:30:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "British Library, British Library",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "\ud83d\udcda Coworking Day at the British Library Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -1790,7 +1807,8 @@
       ],
       "industries": [],
       "summary": "Music tech founders learn about Creative UK's debt finance and explore whether debt or equity suits their growth stage.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-O8okLqjNavexZbc",
@@ -1828,7 +1846,8 @@
         "crypto"
       ],
       "summary": "Casual coffee meetup for the Avalanche blockchain community to connect, hear ecosystem updates and network across East London.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-34goW1how5DTk3G",
@@ -1864,7 +1883,8 @@
         "commerce"
       ],
       "summary": "Lunch discussion on how AI assistants and agentic search are reshaping paid and organic strategies for ecommerce and travel brands.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-s8D2WJDNrELqu1p",
@@ -1896,7 +1916,8 @@
       ],
       "industries": [],
       "summary": "Practical session for UK startup founders on understanding VC term sheets, governance and long-term implications.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Workshop"
     },
     {
       "event_id": "evt-EulWGo87qPk4EYD",
@@ -1928,7 +1949,8 @@
       ],
       "industries": [],
       "summary": "Pitch competition finalists learn how to win first customers, demonstrate traction and craft a compelling story for judges and investors.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Workshop"
     },
     {
       "event_id": "evt-wva74DCVAwth7gw",
@@ -1963,7 +1985,8 @@
       ],
       "industries": [],
       "summary": "Bristol founders pitch their startups to an audience of investors, students and ecosystem members, with a people's choice award.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-NHae6oMcT9O4jdU",
@@ -1998,7 +2021,8 @@
         "crypto"
       ],
       "summary": "Festive networking soir\u00e9e for Black founders, entrepreneurs and tech professionals across fintech, blockchain and digital assets.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-Cqmn42H7rihjrif",
@@ -2012,14 +2036,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "approval_required",
-      "guest_count": 39,
+      "guest_count": 38,
       "host_name": "Lychee",
       "area": "",
       "address": "London, United Kingdom",
       "lat": 51.49306527039448,
       "lng": -0.12999935802784535,
       "is_free": true,
-      "spots_remaining": 111,
+      "spots_remaining": 112,
       "host_avatar": "https://images.lumacdn.com/uploads/nd/295730e8-8975-4e09-882d-69a39f16d696.png",
       "host_username": "joinlychee",
       "calendar_name": "Lychee",
@@ -2031,7 +2055,8 @@
       ],
       "industries": [],
       "summary": "Relaxed bi-weekly games night for startup folk with board games, drinks and casual networking in a pub-style setting.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-LAs64Y4AIb4eCq7",
@@ -2045,14 +2070,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 111,
+      "guest_count": 113,
       "host_name": "CityVentures",
       "area": "",
       "address": "Bayes Business School, London, United Kingdom",
       "lat": 51.5220735,
       "lng": -0.08998819999999999,
       "is_free": true,
-      "spots_remaining": 369,
+      "spots_remaining": 367,
       "host_avatar": "https://images.lumacdn.com/uploads/x8/858adcbc-ddab-469f-810c-543635264ec7.png",
       "host_username": "cityventures",
       "calendar_name": "CityVentures",
@@ -2066,7 +2091,8 @@
       ],
       "industries": [],
       "summary": "Early-stage founders demo their startups at Geovation and receive live audience feedback, followed by networking with investors and the location-data community.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-CFGJqz9OEXyNKEY",
@@ -2080,7 +2106,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 103,
+      "guest_count": 104,
       "host_name": "Barcelona Digital Nomads",
       "area": "",
       "address": "The Folly, London, United Kingdom",
@@ -2100,7 +2126,8 @@
         "ai"
       ],
       "summary": "Informal after-work drinks for entrepreneurs and founders working in or excited about AI to exchange ideas and make connections.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-CyLSVkJHJglNQE6",
@@ -2114,14 +2141,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 53,
+      "guest_count": 55,
       "host_name": "Joseph Miller",
       "area": "",
       "address": "Horse & Wig, London, United Kingdom",
       "lat": 51.519060599999996,
       "lng": -0.1136388,
       "is_free": true,
-      "spots_remaining": 22,
+      "spots_remaining": 20,
       "host_avatar": "https://images.lumacdn.com/uploads/xb/57cdd44d-1a16-4b52-b21a-3b6ba2765845.png",
       "host_username": "pauseai.uk",
       "calendar_name": "PauseAI UK",
@@ -2136,7 +2163,8 @@
         "ai"
       ],
       "summary": "Monthly gathering for Londoners concerned about AI risks including deepfakes, bias, job loss and existential risk, organised by PauseAI.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-yOvry07T8ZSI7GN",
@@ -2170,7 +2198,8 @@
         "devtools"
       ],
       "summary": "Regular meetup for Nix users to discuss the Nix ecosystem and NixCon highlights, with pizza and drinks provided.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-yUPG9gp5dIGgUVN",
@@ -2203,6 +2232,79 @@
       ],
       "industries": [],
       "summary": "Tech Launchpads hosts a free evening for entrepreneurs and talent to meet potential co-founders and explore startup collaborations.",
+      "promoted": false,
+      "event_type": "Co-founder matching"
+    },
+    {
+      "event_id": "calev-4COdcLtXOKuZVdm",
+      "title": "Video Game Developers",
+      "event_link": "https://www.meetup.com/meetup-group-beimvdsy/events/317828737/",
+      "cover_link": "",
+      "start_at": "2027-01-13T18:30:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Middle Eight Hotel - Covent Garden, Middle Eight Hotel - Covent Garden",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders",
+        "operators"
+      ],
+      "industries": [
+        "devtools",
+        "gaming"
+      ],
+      "summary": "Video Game Developers Hosted by London Hackathons.",
+      "promoted": false
+    },
+    {
+      "event_id": "calev-8mAaqcey8yQZu3B",
+      "title": "Have a Video Game Idea? Let's Build It Together.",
+      "event_link": "https://www.eventbrite.co.uk/e/have-a-video-game-idea-lets-build-it-together-tickets-2005053611326",
+      "cover_link": "",
+      "start_at": "2027-01-13T18:30:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Middle Eight Hotel, 66 Great Queen St, Middle Eight Hotel, 66 Great Queen St",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "gaming"
+      ],
+      "summary": "Have a Video Game Idea? Let's Build It Together. Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -2242,7 +2344,8 @@
         "robotics"
       ],
       "summary": "Seed and early-stage AI startups pitch to investors in New York, spotlighting physical AI, robotics and embodied systems with live demos and community voting.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-TIeyhJXwCcG4Xuu",
@@ -2277,7 +2380,8 @@
         "fintech"
       ],
       "summary": "Senior finance and HR leaders discuss how AI and automation are reshaping decision-making, team-building and talent needs.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-Cz7u2FiebxqbIjd",
@@ -2311,7 +2415,8 @@
         "security"
       ],
       "summary": "Monthly breakfast briefing on current cyber threats, with demos and open Q&A for businesses wanting practical security guidance.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Breakfast & dinner"
     },
     {
       "event_id": "evt-r72xTKSQ4XjMJln",
@@ -2344,7 +2449,8 @@
       ],
       "industries": [],
       "summary": "Masterclass with Preethi Nair for female and non-binary founders to set bolder visions and unlock creative thinking for the year ahead.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-K2GagR05acDbx1f",
@@ -2376,6 +2482,40 @@
       ],
       "industries": [],
       "summary": "Practical session for pitch competition finalists on managing raised capital, covering runway planning, reserves and investment options.",
+      "promoted": false,
+      "event_type": "Talk & panel"
+    },
+    {
+      "event_id": "calev-dhyEQjtGPX1DxH5",
+      "title": "Lunch and Learn Hosted by Deborah Chandler",
+      "event_link": "https://www.eventbrite.co.uk/e/lunch-and-learn-hosted-by-deborah-chandler-tickets-2007715953463",
+      "cover_link": "",
+      "start_at": "2027-01-14T12:30:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Better Space, Better Space",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Lunch and Learn Hosted by Deborah Chandler Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -2410,7 +2550,8 @@
         "fintech"
       ],
       "summary": "Workshop revealing hidden costs in international payments and currency conversion, with real-world examples and three habits to protect runway when paying suppliers or converting raise funds.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-ovo2H25J033Bq0v",
@@ -2444,7 +2585,8 @@
         "ai"
       ],
       "summary": "Intimate monthly discussion for 25 people on human creativity and judgement in an increasingly AI-native world.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-tBPlwHKcTWCUIK7",
@@ -2479,7 +2621,8 @@
         "ai"
       ],
       "summary": "Monthly informal co-working session for AI builders in Stamford. Bring a project, join others, or vibe code with coffee and community.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-2e5VIYflhN3hOHl",
@@ -2511,7 +2654,8 @@
       ],
       "industries": [],
       "summary": "Exclusive pitch practice session for The Pitch 2027 finalists. Get live feedback from SeedLegals founder Anthony Rose to sharpen your investor presentation.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-gUTiBEZod1Bs9EL",
@@ -2546,7 +2690,8 @@
         "ai"
       ],
       "summary": "A practical workshop on creating personalised AI brand voices that capture your authentic style.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-doAY91QcYLlD16R",
@@ -2560,7 +2705,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 181,
+      "guest_count": 182,
       "host_name": "LiveKit",
       "area": "",
       "address": "Encode Hub, London, United Kingdom",
@@ -2582,7 +2727,8 @@
         "devtools"
       ],
       "summary": "Developer event unveiling LiveKit's Agents 2.0 for voice AI, with keynote, networking and drinks in Shoreditch.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Conference"
     },
     {
       "event_id": "evt-aDHLshHCQKgzsRe",
@@ -2614,7 +2760,8 @@
       ],
       "industries": [],
       "summary": "Free after-work gathering for designers in Belfast with talks, discussions and experience sharing. Features Ian Sayers on creative process stories.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-fJTY4CCxbUcRRr7",
@@ -2652,7 +2799,8 @@
         "healthtech"
       ],
       "summary": "Evening of live neurotechnology demos, startup showcases and expert panel on translating research into commercial impact.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-tCgNsXo1AFfZZXA",
@@ -2688,7 +2836,8 @@
         "ai"
       ],
       "summary": "An evening event in London for building practical AI skills, with talks, lightning sessions and networking for AI practitioners and professionals.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Workshop"
     },
     {
       "event_id": "evt-i3oUBZpRA3wySbr",
@@ -2721,7 +2870,8 @@
       ],
       "industries": [],
       "summary": "A one-evening student hackathon where participants use Lovable to build an MVP from scratch in four hours, with live pitches to judges at the end.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-nDN0MdEmtrXUlCT",
@@ -2757,7 +2907,8 @@
         "ai"
       ],
       "summary": "A virtual lunch exploring how AI is reshaping go-to-market strategies and community building.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-8JZ4PPPdHum7eaT",
@@ -2790,7 +2941,8 @@
       ],
       "industries": [],
       "summary": "A focused co-working day for developers and technical founders to ship code without distractions.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-wbb2H8zU0mmTEr1",
@@ -2825,7 +2977,8 @@
         "deeptech"
       ],
       "summary": "A founder-investor panel on fundraising challenges specific to consumer hardware, featuring investors and founders of physical product companies.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-0Xqe77XAySrapk9",
@@ -2839,14 +2992,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 7,
+      "guest_count": 8,
       "host_name": "Andrew Williams",
       "area": "The University of Edinburgh",
       "address": "The Bayes Centre, The University of Edinburgh, The University of Edinburgh, Edinburgh, United Kingdom",
       "lat": 55.9450412,
       "lng": -3.1870946,
       "is_free": true,
-      "spots_remaining": 13,
+      "spots_remaining": 12,
       "host_avatar": "https://images.lumacdn.com/avatars/vn/ce55ab52-142d-45c2-bc04-47389c608305.jpg",
       "host_username": "founders-hub",
       "calendar_name": "Founders Hub",
@@ -2857,7 +3010,8 @@
       ],
       "industries": [],
       "summary": "Regular Friday co-working at Edinburgh's Bayes Centre for founders building scalable tech businesses, with networking and round tables.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-WMZ8vnlJGGmdcoa",
@@ -2892,7 +3046,8 @@
         "devtools"
       ],
       "summary": "Hands-on afternoon workshop building and deploying a customer support agent to production using Amazon Bedrock AgentCore at AWS's London office.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Workshop"
     },
     {
       "event_id": "evt-uJ1SDetCUH74QhJ",
@@ -2928,7 +3083,42 @@
         "ai"
       ],
       "summary": "Evening networking event connecting estate agents, property tech founders and landlords to discuss practical AI applications in the property sector.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
+    },
+    {
+      "event_id": "evt-EgmnBzv5a0AWONZ",
+      "title": "Nerds Winter of Code",
+      "event_link": "https://lu.ma/nerds-winter-of-code",
+      "cover_link": "https://images.lumacdn.com/uploads/h7/51191fe0-d44b-47cb-b726-34a29be50d37.png",
+      "start_at": "2027-01-15T18:30:00.000Z",
+      "end_at": "2027-01-31T18:00:00.000Z",
+      "timezone": "Asia/Kolkata",
+      "city": "",
+      "country": "",
+      "mode": "online",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "AI Collective",
+      "area": "",
+      "address": "",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/0w/e35ab921-a45a-454e-b3dd-20501c0698fe.png",
+      "host_username": "",
+      "calendar_name": "AI Collective",
+      "scraped_for_city": "calendar:AI Collective",
+      "scraped_via_slug": "calendar",
+      "audiences": [
+        "operators",
+        "students"
+      ],
+      "industries": [],
+      "summary": "Month-long open-source contribution programme for developers, students and designers to collaborate and build the open-source ecosystem.",
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-tlJ1kEyDy1I2dEI",
@@ -2961,7 +3151,8 @@
       ],
       "industries": [],
       "summary": "A one-day data hackathon using London's housing and planning data to create policy briefs and dashboards for the housing crisis.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-ZBoOrHTJnLFgCxm",
@@ -2993,7 +3184,8 @@
       ],
       "industries": [],
       "summary": "A creative hackathon for engineers to build tools solving problems in a stylist's working day, with prizes for the best pitch and demos open to guests.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-OLq5cSeGLT11WYf",
@@ -3031,7 +3223,8 @@
         "deeptech"
       ],
       "summary": "Relaxed coffee chat exploring China's AI, robotics and hardware ecosystem, Shenzhen startups, and opportunities for international collaboration.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-23jL6f4cJNFLDnW",
@@ -3067,6 +3260,43 @@
         "healthtech"
       ],
       "summary": "Career workshop helping allied health professionals explore digital health, AI and health-tech opportunities.",
+      "promoted": false,
+      "event_type": "Workshop"
+    },
+    {
+      "event_id": "evt-VXxKU1FASpvdEem",
+      "title": "Vibecoding Penthouse Game Jam #3",
+      "event_link": "https://lu.ma/4545d8jh",
+      "cover_link": "https://images.lumacdn.com/uploads/8v/d6cfc192-0186-43df-9005-79d26d18431b.png",
+      "start_at": "2027-01-16T12:00:00.000Z",
+      "end_at": "2027-01-16T20:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "",
+      "country": "",
+      "mode": "online",
+      "status": "open",
+      "guest_count": 35,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "devtools",
+        "gaming"
+      ],
+      "summary": "Vibecoding Penthouse Game Jam #3 Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -3101,6 +3331,40 @@
         "ai"
       ],
       "summary": "A canvassing event for PauseAI UK, campaigning to pause artificial intelligence development.",
+      "promoted": false,
+      "event_type": "Meetup"
+    },
+    {
+      "event_id": "calev-Fi2GIDmfJpj8WlL",
+      "title": "London Side Project Co-working",
+      "event_link": "https://www.meetup.com/london-digital-side-project-group/events/317714296/",
+      "cover_link": "",
+      "start_at": "2027-01-16T13:30:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "ibis London Earls Court, ibis London Earls Court",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "London Side Project Co-working Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -3137,7 +3401,8 @@
         "ai"
       ],
       "summary": "Virtual hackathon pairing global builders with UAE company briefs to create AI products, with credits, mentorship, and live finals presentations.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-rEXOrW7AkHwjinN",
@@ -3173,7 +3438,8 @@
         "ai"
       ],
       "summary": "Easy winter walk through Kensington Gardens for people working on or curious about AI safety, with no formal talks and optional pub afterwards.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-ifUtmB5x2G3vB6U",
@@ -3209,7 +3475,8 @@
         "ai"
       ],
       "summary": "Invitation-only executive roundtable in Birmingham on AI's impact on work, skills and economic growth across the West Midlands.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-p0jS7cnr4V4CxmQ",
@@ -3244,7 +3511,8 @@
         "gaming"
       ],
       "summary": "Exclusive F1 simulator evening in London for senior mobile gaming leaders during PGC London.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-Bw2wAX58mZAQHkz",
@@ -3258,14 +3526,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "approval_required",
-      "guest_count": 134,
+      "guest_count": 135,
       "host_name": "KAZIMI - Verify humans. Detect bots.",
       "area": "",
       "address": "Aviary, London, United Kingdom",
       "lat": 51.5218293,
       "lng": -0.0856371,
       "is_free": true,
-      "spots_remaining": 44,
+      "spots_remaining": 43,
       "host_avatar": "https://images.lumacdn.com/uploads/td/f405f548-b562-4652-b8a2-4e2714ef7d46.png",
       "host_username": "appafterhours",
       "calendar_name": "App After Hours by Adspin",
@@ -3278,7 +3546,8 @@
         "gaming"
       ],
       "summary": "An invite-only rooftop drinks evening for app and gaming brand professionals during PGC London, strictly excluding vendors and agencies.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-319lXaASPAARvl4",
@@ -3312,7 +3581,8 @@
         "security"
       ],
       "summary": "A UK OSINT Community seminar on hybrid warfare featuring expert speakers from intelligence and defence backgrounds, followed by drinks and networking.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-WkSjGI795zKxKGo",
@@ -3348,7 +3618,8 @@
         "gaming"
       ],
       "summary": "A curated evening mixer in London for games industry founders, executives, publishers and investors featuring roundtables, speed networking and a prize draw.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-t3mqOdfHFypHCTE",
@@ -3384,7 +3655,8 @@
         "ai"
       ],
       "summary": "Monthly beginner-friendly meetup for people to explore new technology together, with the first session focused on creating personal AI assistants.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-u0fY2BuqNUJkAGC",
@@ -3418,7 +3690,8 @@
         "gaming"
       ],
       "summary": "An evening for games industry professionals featuring a panel discussion, networking and live art on a Shoreditch rooftop.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-Eh3lyY8eKzgh6cR",
@@ -3454,7 +3727,8 @@
         "gaming"
       ],
       "summary": "A relaxed arcade games evening during PGC London for game publishers, app developers and growth professionals, with an open bar and gaming competitions.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Conference"
     },
     {
       "event_id": "evt-8dPutUFp6g6iuDk",
@@ -3488,7 +3762,8 @@
       ],
       "industries": [],
       "summary": "Morning networking breakfast in Leeds for Yorkshire's early-stage startup community, focused on connection and collaboration.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-XzzWcFA5GEAB4Sp",
@@ -3523,7 +3798,8 @@
         "fintech"
       ],
       "summary": "Intimate breakfast for CFOs and finance leaders at high-growth companies to discuss building an AI-native finance and treasury function.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Breakfast & dinner"
     },
     {
       "event_id": "evt-431m0YhRPR1WSxg",
@@ -3555,7 +3831,8 @@
       ],
       "industries": [],
       "summary": "Hands-on workshop where Seed to Series A founders use AI to build a first-draft 2027 budget with their own numbers, then refine it with finance experts.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Workshop"
     },
     {
       "event_id": "evt-2teMEhFPX8osmSB",
@@ -3590,7 +3867,8 @@
         "devtools"
       ],
       "summary": "Hands-on workshop in London for developers to build production-ready agentic AI systems with expert engineers, covering security and identity boundaries.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Conference"
     },
     {
       "event_id": "evt-oA19yERTz7lL37p",
@@ -3626,7 +3904,8 @@
         "fintech"
       ],
       "summary": "Intimate fintech due diligence session for angel investors and VCs to interrogate two high-growth founders in a private, curated setting.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-Fc61KoEQ6Gvgjdb",
@@ -3663,7 +3942,8 @@
         "devtools"
       ],
       "summary": "A live deep-dive session showing hackathon participants how to use GenCode to go from problem statement to working product.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-2R5Z2RuSVXOsfDI",
@@ -3699,7 +3979,8 @@
         "creator"
       ],
       "summary": "Hands-on workshop teaching AI-assisted filmmaking techniques. Create a short studio-quality video clip using prompting and editing skills in 90 minutes.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-8hsrXPJhiwvRV9o",
@@ -3731,7 +4012,8 @@
       ],
       "industries": [],
       "summary": "A casual meetup for founders and startup builders to connect, share experiences and find collaborators in London.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-pwEFfsIVqVBHucS",
@@ -3768,7 +4050,8 @@
         "climate"
       ],
       "summary": "Monthly deeptech series exploring sustainable materials and circular business models, with panel discussion and networking.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-jWCaRlqR7nrUf4T",
@@ -3802,7 +4085,8 @@
       ],
       "industries": [],
       "summary": "Evening networking drinks in Newcastle for the North East's early-stage startup community, focused on connection and collaboration.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-gsuMsueLuWCWmYD",
@@ -3840,7 +4124,8 @@
         "commerce"
       ],
       "summary": "Exclusive invitation-only networking evening at BDO London connecting founders, executives and investors across fintech, e-commerce and AI.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-j6NTkEk80AdZG1A",
@@ -3854,7 +4139,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 28,
+      "guest_count": 29,
       "host_name": "Georgina Miles",
       "area": "",
       "address": "Doggett's Coat and Badge, London, United Kingdom",
@@ -3874,7 +4159,8 @@
       ],
       "industries": [],
       "summary": "Casual 5K run along the Thames for London's tech community, followed by drinks. All paces welcome.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-jhv7Txtssjd8xI1",
@@ -3909,7 +4195,8 @@
         "ai"
       ],
       "summary": "Panel discussion exploring how AI is reshaping roles across product, engineering and delivery, with predictions for 2027 and relaxed networking.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-AXEoGppErHBqWGo",
@@ -3923,7 +4210,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 82,
+      "guest_count": 84,
       "host_name": "LondonAI",
       "area": "Barbican",
       "address": "BearingPoint, Barbican, London, United Kingdom",
@@ -3946,6 +4233,42 @@
         "ai"
       ],
       "summary": "Free London AI community event with talks, networking and pizza for practitioners, technologists and business leaders curious about artificial intelligence.",
+      "promoted": false,
+      "event_type": "Talk & panel"
+    },
+    {
+      "event_id": "evt-RjWOnqaWhYDLe91",
+      "title": "PauseAI UCL: Declaration of AI Emergency",
+      "event_link": "https://lu.ma/lfkyhavs",
+      "cover_link": "https://images.lumacdn.com/uploads/tb/e9c7858e-3ad7-491b-a7a8-855614625467.png",
+      "start_at": "2027-01-19T18:00:00.000Z",
+      "end_at": "2027-01-19T21:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "approval_required",
+      "guest_count": 0,
+      "host_name": "Reuben Pritchard",
+      "area": "",
+      "address": "London, United Kingdom",
+      "lat": 51.52544066509452,
+      "lng": -0.13587305666194993,
+      "is_free": true,
+      "spots_remaining": 190,
+      "host_avatar": "https://images.lumacdn.com/uploads/k7/08e6cf73-ea8e-4e88-94df-3bc157d97535.webp",
+      "host_username": "pauseai.uk",
+      "calendar_name": "PauseAI UK",
+      "scraped_for_city": "london",
+      "scraped_via_slug": "ai",
+      "event_type": "Talk & panel",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "ai"
+      ],
+      "summary": "PauseAI UCL: Declaration of AI Emergency Hosted by Reuben Pritchard.",
       "promoted": false
     },
     {
@@ -3982,7 +4305,8 @@
         "ai"
       ],
       "summary": "Debate on whether AI agents will replace human decision-making in knowledge work, with perspectives for investors, leaders and employees.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-7kW4xwoHOO8xEOW",
@@ -4015,7 +4339,8 @@
       ],
       "industries": [],
       "summary": "Book launch on preserving independent thinking in education amid AI proliferation, with panel discussion, Q&A and signing on the LIS campus.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-MRNFHWrlIV9nwZb",
@@ -4049,7 +4374,8 @@
         "healthtech"
       ],
       "summary": "Panel discussion on transitioning into clinical product roles in healthtech, featuring hiring insights and career progression advice.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-RZvlObgs3aOrNvY",
@@ -4085,7 +4411,8 @@
         "devtools"
       ],
       "summary": "Panel debate on Forward Deployed Engineers in AI\u2014are they a lasting role or temporary fix? Followed by drinks and networking at Encord's London office.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-A06KYRK0lvTlNG2",
@@ -4119,7 +4446,8 @@
       ],
       "industries": [],
       "summary": "Fortnightly relaxed 5K run and social for London startup operators, with walking option and post-run networking.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-csZFjX1x02ZHtfn",
@@ -4151,7 +4479,8 @@
       ],
       "industries": [],
       "summary": "Lead Without the Title: Managing People, Deadlines & Chaos Hosted by Women of the Warf.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-nG3FMxOgXbdyEGH",
@@ -4187,7 +4516,8 @@
         "commerce"
       ],
       "summary": "Working breakfast for retail and consumer-brand leaders to collaboratively build an AI agent around shared business challenges in one hour.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Breakfast & dinner"
     },
     {
       "event_id": "evt-hxMyYGExDY2akUf",
@@ -4219,7 +4549,8 @@
       ],
       "industries": [],
       "summary": "Breakfast gathering for Chiefs of Staff at seed to Series C+ tech firms, with panel and themed breakout discussions.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-QZJa4GrMvonhbr0",
@@ -4253,7 +4584,8 @@
       ],
       "industries": [],
       "summary": "Morning networking breakfast in Liverpool for the North West's early-stage startup community, focused on connection and collaboration.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-tDbMbsHF1fkm2ub",
@@ -4288,7 +4620,8 @@
         "ai"
       ],
       "summary": "Intimate executive breakfast for B2B revenue leaders to share practical strategies on enterprise growth and AI-powered pipeline generation.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Breakfast & dinner"
     },
     {
       "event_id": "evt-uHSX4T5Xn7ctJTR",
@@ -4332,7 +4665,8 @@
         "ai",
         "fintech"
       ],
-      "description": ""
+      "description": "",
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-oxopYcCsNVNh59F",
@@ -4365,7 +4699,8 @@
       ],
       "industries": [],
       "summary": "Panel exploring how technology can support and enhance hospitality teams without replacing the human touch.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-vLHrGGpl7VF0Ljb",
@@ -4402,7 +4737,8 @@
         "deeptech"
       ],
       "summary": "Strategic workshop on post-quantum cryptography, quantum risk and migration planning for business leaders.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-osSQJIOgNP9ud5l",
@@ -4436,6 +4772,40 @@
         "healthtech"
       ],
       "summary": "Morning event for GP practices showcasing new patient triage features including two-way translation, with demos and lunch.",
+      "promoted": false,
+      "event_type": "Meetup"
+    },
+    {
+      "event_id": "calev-dwXu0RBgEYu41IH",
+      "title": "\ud83d\udcda Coworking Day at the British Library",
+      "event_link": "https://www.meetup.com/london_coworking_friends/events/317793247/",
+      "cover_link": "",
+      "start_at": "2027-01-20T09:30:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "British Library, British Library",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "\ud83d\udcda Coworking Day at the British Library Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -4474,7 +4844,8 @@
         "crypto"
       ],
       "summary": "Open breakfast morning at Antidote's Bitcoin workspace, welcoming the community for coffee, conversation and co-working.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Breakfast & dinner"
     },
     {
       "event_id": "evt-TvuTH7rcyI0mB7b",
@@ -4508,7 +4879,8 @@
       ],
       "industries": [],
       "summary": "Webinar for Irish startups on securing SEIS/EIS advance assurance to attract UK angel investors with tax relief.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Workshop"
     },
     {
       "event_id": "evt-9yxCP8FRjw3Ej81",
@@ -4540,6 +4912,41 @@
       ],
       "industries": [],
       "summary": "Speed networking event in London for marketing engineers and builders to swap experiments and challenges.",
+      "promoted": false,
+      "event_type": "Meetup"
+    },
+    {
+      "event_id": "calev-lrbHYC6uUUHcYdd",
+      "title": "ARC Computing Club \u2014 20 Jan (UCL students only)",
+      "event_link": "https://pretix.eu/ARC/cluster-club/5189251/",
+      "cover_link": "",
+      "start_at": "2027-01-20T14:00:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Chadwick Building, London, United Kingdom",
+      "lat": 51.524089599999996,
+      "lng": -0.1340718,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders",
+        "students"
+      ],
+      "industries": [],
+      "summary": "ARC Computing Club \u2014 20 Jan (UCL students only) Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -4575,7 +4982,8 @@
         "ai"
       ],
       "summary": "Virtual session on translating AI capabilities into measurable business results through practical frameworks.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-8vdBDq8Oi7tUalI",
@@ -4607,7 +5015,8 @@
       ],
       "industries": [],
       "summary": "Structured assessment for overseas startups evaluating readiness before expanding into the UK market.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Workshop"
     },
     {
       "event_id": "evt-LNNJfBY5zzACh81",
@@ -4641,7 +5050,8 @@
       ],
       "industries": [],
       "summary": "Intimate evening drinks for West Midlands founders, investors and operators to network and collaborate.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-6JpI90trhAcM5Kc",
@@ -4675,7 +5085,8 @@
         "crypto"
       ],
       "summary": "Web3 builder meetup with keynotes, panels and flash talks for Manchester's blockchain community to share projects.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-EnEVxKFzG2DBbV1",
@@ -4709,7 +5120,8 @@
         "ai"
       ],
       "summary": "Curated dinner for pre-seed to Series A AI founders to share honest conversation and build connections, hosted by Critical Mass and Lightbringer.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Breakfast & dinner"
     },
     {
       "event_id": "evt-HPXCcivqWHLHl6F",
@@ -4744,7 +5156,8 @@
         "ai"
       ],
       "summary": "Informal meetup for hands-on AI builders, developers and founders featuring demos, pizza and networking.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-ur85fOwOQ1ZKjwb",
@@ -4780,7 +5193,8 @@
         "devtools"
       ],
       "summary": "CTO roundtable and dinner on assessing engineering talent as AI reshapes software development, hosted by Codility and Riviera Partners.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Breakfast & dinner"
     },
     {
       "event_id": "evt-ZCjWRIikaZ2BlmV",
@@ -4812,7 +5226,8 @@
       ],
       "industries": [],
       "summary": "Celebratory after-party for BETT attendees following Magma Maths' seven award nominations.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-fQHnOkHwjdmKJcX",
@@ -4848,7 +5263,8 @@
         "ai"
       ],
       "summary": "Evening session exploring how individuals can help shape a positive AI future, open to anyone curious or concerned about AI's societal impact.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-r2fQtBONicsFYGe",
@@ -4883,7 +5299,8 @@
         "security"
       ],
       "summary": "Free team-based cyber escape room teaching practical security skills, hosted with the Met Police.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-9FtZemXKNvVhM2E",
@@ -4917,7 +5334,8 @@
         "ai"
       ],
       "summary": "Panel and discussion on how AI is changing user research practice, with Oxford academics and industry practitioners at Capital.com's office.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-bB4wBZkaPf0bt8b",
@@ -4949,7 +5367,8 @@
       ],
       "industries": [],
       "summary": "Relaxed pub launch party for solicitors, barristers and legal technologists to hear company announcements.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-1uxopIHUMwlPoWr",
@@ -4963,14 +5382,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "approval_required",
-      "guest_count": 171,
+      "guest_count": 172,
       "host_name": "Nearform",
       "area": "",
       "address": "London, United Kingdom",
       "lat": 51.521843399016745,
       "lng": -0.07515778316658839,
       "is_free": true,
-      "spots_remaining": 49,
+      "spots_remaining": 48,
       "host_avatar": "https://images.lumacdn.com/avatars/j1/37f516c2-7698-451d-9c7e-fdc65db1ff6e.png",
       "host_username": "nearformltd",
       "calendar_name": "Future Form: Practical Talks on Data, AI & Design",
@@ -4985,7 +5404,8 @@
         "security"
       ],
       "summary": "Practical discussion on deploying AI safely, covering frontier lab practices and enterprise AI safety with speakers from Anthropic and Nearform.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-W9Ln48firPhjSDh",
@@ -5017,7 +5437,8 @@
       ],
       "industries": [],
       "summary": "Relaxed January drinks for founders and startup friends to reconnect and kick off the new year.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-zyf0fqS9BVrA0K6",
@@ -5051,7 +5472,8 @@
         "crypto"
       ],
       "summary": "Evening meetup for Bitcoin enthusiasts to discuss latest news, protocol updates and ecosystem developments over drinks.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-FSI4DJJbzIFQXnj",
@@ -5083,7 +5505,8 @@
       ],
       "industries": [],
       "summary": "Intimate VIP dinner for app founders and senior leaders to reflect on 2026 and discuss bets for 2027 over Michelin-starred food.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Breakfast & dinner"
     },
     {
       "event_id": "evt-Q2okFClys9cnOqL",
@@ -5117,7 +5540,8 @@
         "ai"
       ],
       "summary": "A casual, speaker-free meetup for data and AI professionals to forge meaningful connections and friendships.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-ar6MyZiiV5AfPun",
@@ -5151,7 +5575,8 @@
         "ai"
       ],
       "summary": "Indianapolis-based discussion on AI's impact on students, graduate careers and educators in the education system.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-p9MlLSmOkYGDM2B",
@@ -5185,7 +5610,8 @@
       ],
       "industries": [],
       "summary": "Morning coffee networking for East Midlands founders, investors and operators to build startup ecosystem connections.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-pfyTHuILyR3QAF1",
@@ -5217,7 +5643,8 @@
       ],
       "industries": [],
       "summary": "Senior tech leaders discuss scaling organisations whilst maintaining efficiency, drawing on public and private sector perspectives.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-3cY7BGDJFPEPqcn",
@@ -5252,7 +5679,8 @@
         "fintech"
       ],
       "summary": "Invitation-only roundtable for FinTech marketing and communications leaders on building trust and reputation.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-bWH2EFrQvV8msYI",
@@ -5286,7 +5714,8 @@
         "security"
       ],
       "summary": "Executive forum for senior leaders in critical national infrastructure to discuss the UK Cyber Security & Resilience Bill and shift from compliance to resilience.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Conference"
     },
     {
       "event_id": "evt-dGCkeMtvMHA0oU0",
@@ -5321,7 +5750,8 @@
         "commerce"
       ],
       "summary": "Breakfast event for retail and FMCG senior leaders on AI's growing influence on consumer behaviour and purchasing decisions.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-0c8jV3EIxOiyBb8",
@@ -5357,7 +5787,8 @@
         "fintech"
       ],
       "summary": "Casual 5k run for insurtech professionals, starting at Lloyd's with coffee and croissants afterwards.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-NTiXqZ1TRnpZJaM",
@@ -5378,7 +5809,7 @@
       "lat": 51.516926399999996,
       "lng": -0.077959,
       "is_free": true,
-      "spots_remaining": 83,
+      "spots_remaining": 82,
       "host_avatar": "https://images.lumacdn.com/avatars/q8/e6fcf66a-c0f5-4881-8b27-d00e75d8fed1",
       "host_username": "womenofsaas",
       "calendar_name": "Women of SaaS Calendar",
@@ -5393,7 +5824,8 @@
         "ai"
       ],
       "summary": "Practical discussion on real-world AI applications for women in SaaS, with fireside chat and networking drinks.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-iGHpEywI9lEegST",
@@ -5425,7 +5857,8 @@
       ],
       "industries": [],
       "summary": "Practical session on five common pitch mistakes from 500+ startup applications, with actionable advice to strengthen investor applications.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-zYXEqEDkUySYsLg",
@@ -5460,7 +5893,8 @@
         "ai"
       ],
       "summary": "Evening hackathon to build and test voice agents against simulated callers; no coding required, with prizes and pub drinks after.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-GwfsElE7mMH12C0",
@@ -5495,7 +5929,8 @@
         "ai"
       ],
       "summary": "Founder discussion on building defensible AI startups through proprietary data, workflows and deep industry integration rather than thin wrappers.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Workshop"
     },
     {
       "event_id": "evt-o3lmOpphMFhMzT2",
@@ -5532,7 +5967,8 @@
         "devtools"
       ],
       "summary": "In-person technical workshop at NatWest for women in tech to build their first AI-powered React app. Bring your laptop; limited to 45 spots.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-W5JIoiN4O1V0GWg",
@@ -5567,7 +6003,8 @@
         "deeptech"
       ],
       "summary": "Networking drinks for UK defence tech community with keynote from Ukraine FPV pilot and founder speed pitches.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-l9Z82F8A5Kd0mQF",
@@ -5602,7 +6039,8 @@
         "ai"
       ],
       "summary": "Forward-looking panel exploring how AI will reshape company building and venture capital in 2027, with scaled founders and investors, followed by networking.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-uwbxwx6rCs1Hwwt",
@@ -5637,7 +6075,8 @@
         "gaming"
       ],
       "summary": "Casual Manchester pub networking for games industry professionals, from developers to content creators, in the Northern Quarter.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-McF6t3RD3xPJPOi",
@@ -5658,7 +6097,7 @@
       "lat": 51.539141799999996,
       "lng": -0.1422011,
       "is_free": true,
-      "spots_remaining": 58,
+      "spots_remaining": 57,
       "host_avatar": "https://images.lumacdn.com/avatars/u3/70df3ffb-a23f-4747-91d4-f2182821feda.jpg",
       "host_username": "Orbit-Socials",
       "calendar_name": "Orbit Socials",
@@ -5671,7 +6110,8 @@
         "deeptech"
       ],
       "summary": "Alcohol-free social gathering for the London space community to connect over zero-proof cocktails and snacks.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-MOFNeuOoB7u0JeJ",
@@ -5707,7 +6147,8 @@
         "devtools"
       ],
       "summary": "Hands-on evening workshop building data and AI workflows with Kestra's open-source orchestration platform, pizza and show-and-tell included.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-lRm2474q1Cc6IAE",
@@ -5739,7 +6180,8 @@
       ],
       "industries": [],
       "summary": "Relaxed evening of business networking for entrepreneurs with optional five-minute startup pitches and open networking.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-ytUxv2xtBjxIYs3",
@@ -5772,7 +6214,8 @@
       ],
       "industries": [],
       "summary": "After-work networking for SaaS founders and product professionals to swap notes on building and growing software businesses.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-92FUWvIKlJhNsCA",
@@ -5808,7 +6251,8 @@
         "ai"
       ],
       "summary": "Practical discussion with OpenAI women on how AI teams test, evaluate and align models, covering safety, red-teaming and product decisions.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-njWhOuoSv7g83Nk",
@@ -5844,7 +6288,8 @@
         "commerce"
       ],
       "summary": "Panel discussion exploring where AI genuinely boosts productivity versus adding complexity, featuring practitioners from e-commerce, software and interior design.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-QVKreNWEiGBVjOd",
@@ -5878,7 +6323,8 @@
       ],
       "industries": [],
       "summary": "Focused coworking day for female founders and operators at a London coworking space, with optional social drinks.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Co-working"
     },
     {
       "event_id": "evt-ANVmD7DCGDxZWt4",
@@ -5910,6 +6356,40 @@
       ],
       "industries": [],
       "summary": "Local government digital teams gather to share experiences and problem-solve around the LocalGov Drupal platform, with pub social afterwards.",
+      "promoted": false,
+      "event_type": "Networking"
+    },
+    {
+      "event_id": "evt-1vaVIl3CSo3IeKE",
+      "title": "Builders & Brews: Hack Edition London",
+      "event_link": "https://lu.ma/builders-nx5e",
+      "cover_link": "https://images.lumacdn.com/uploads/t6/163955c2-a67b-4b78-ab49-15a593ffa8da.png",
+      "start_at": "2027-01-22T18:30:00.000Z",
+      "end_at": "2027-01-22T21:30:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Encode Hub, London, United Kingdom",
+      "lat": 51.5275865,
+      "lng": -0.08377020000000002,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Builders & Brews: Hack Edition London Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -5946,7 +6426,8 @@
         "devtools"
       ],
       "summary": "Developer conference focused on practical, production-ready skills in applied AI, cloud infrastructure, and modern web/mobile development.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Conference"
     },
     {
       "event_id": "evt-hwqJ3ugdcsgg0uM",
@@ -5982,7 +6463,8 @@
         "deeptech"
       ],
       "summary": "A beginner-friendly weekend hackathon in Oxford where teams build robots from scratch, with kits provided and \u00a31k+ in prizes.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-l8SgBlb9f4tsnVu",
@@ -6016,6 +6498,40 @@
         "healthtech"
       ],
       "summary": "A motorsport-themed hackathon where STEM students from across the UK tackle real-world healthcare challenges through engineering and innovation.",
+      "promoted": false,
+      "event_type": "Conference"
+    },
+    {
+      "event_id": "evt-1TLaZbBXqEyzsae",
+      "title": "London Aerospace Hackathon",
+      "event_link": "https://lu.ma/tqnpm7ih",
+      "cover_link": "https://images.lumacdn.com/uploads/y0/548c19d7-2e7c-4707-a875-7673cdff944d.jpg",
+      "start_at": "2027-01-23T09:00:00.000Z",
+      "end_at": "2027-01-24T18:30:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "London, London, United Kingdom",
+      "lat": 51.5072178,
+      "lng": -0.12758619999999998,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "London Aerospace Hackathon Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -6030,7 +6546,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 70,
+      "guest_count": 71,
       "host_name": "Stefanie Mulder",
       "area": "",
       "address": "London, United Kingdom",
@@ -6048,7 +6564,8 @@
       ],
       "industries": [],
       "summary": "Bi-monthly morning walk through London parks for founders and builders to share candid conversations about startup life, followed by optional coffee.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-b7cdC7SJwiAWgbJ",
@@ -6062,7 +6579,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 126,
+      "guest_count": 132,
       "host_name": "Dominic Norton",
       "area": "",
       "address": "IDEALondon, London, United Kingdom",
@@ -6084,7 +6601,8 @@
         "gaming"
       ],
       "summary": "48-hour hackathon where reinforcement learning engineers build autonomous Street Fighter agents, competing live while being scouted by tech employers.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-1AaCQ3EzA1lG4Jw",
@@ -6120,7 +6638,8 @@
         "ai"
       ],
       "summary": "One-day hackathon for marketers, founders and operators to build and test AI-powered go-to-market campaigns using ready-made agent kits.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-duDdgjpBrUSxin0",
@@ -6152,6 +6671,40 @@
       ],
       "industries": [],
       "summary": "Walking tour of Park Royal data centre clusters Hosted by Olivia Law-Zygadlo.",
+      "promoted": false,
+      "event_type": "Social"
+    },
+    {
+      "event_id": "evt-JuIrSRMlhPZ3tDE",
+      "title": "ART HACK - the after party",
+      "event_link": "https://lu.ma/ictvsa9u",
+      "cover_link": "https://images.lumacdn.com/uploads/75/d953cf46-3941-41d5-b232-914b8e28d26a.jpg",
+      "start_at": "2027-01-23T19:00:00.000Z",
+      "end_at": "2027-01-24T00:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "London, United Kingdom",
+      "lat": 51.53263519725007,
+      "lng": -0.10698107752111241,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "ART HACK - the after party Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -6185,7 +6738,8 @@
       ],
       "industries": [],
       "summary": "A monthly maker meetup in Wimbledon for electronics, coding, robotics and 3D printing enthusiasts. Bring your own kit to work on projects alongside fellow hobbyists.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-e6ZytqUhtH6Ekpr",
@@ -6219,7 +6773,8 @@
         "ai"
       ],
       "summary": "Hands-on AI workshop for reward professionals to build tools for their own jobs using Lovable.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Workshop"
     },
     {
       "event_id": "evt-X1c7uE4Z80V6PBA",
@@ -6253,6 +6808,40 @@
       ],
       "industries": [],
       "summary": "Bi-weekly hack night for progressive technologists and campaigners to build election tools and innovate left-wing political campaigning.",
+      "promoted": false,
+      "event_type": "Hackathon"
+    },
+    {
+      "event_id": "evt-1eL1ddiQeS03jNM",
+      "title": "Coffee, Customers & Community | London Coworking Club",
+      "event_link": "https://lu.ma/ledby-w0zo",
+      "cover_link": "https://images.lumacdn.com/uploads/qp/2a4b234c-9098-4a22-8065-e594a0866ae8.png",
+      "start_at": "2027-01-26T09:30:00.000Z",
+      "end_at": "2027-01-26T13:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "The Anthologist, London, United Kingdom",
+      "lat": 51.5149377,
+      "lng": -0.0913457,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Coffee, Customers & Community | London Coworking Club Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -6288,7 +6877,8 @@
         "ai"
       ],
       "summary": "Practical mastermind on building a demand-generation plan using AI, data and relationships to drive sales growth in 2027.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Workshop"
     },
     {
       "event_id": "evt-UrDSKZjO2Bbwv8b",
@@ -6324,7 +6914,8 @@
         "security"
       ],
       "summary": "Invitation-only executive briefing on governing and controlling AI across data, models and decisions.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-zn7fCxR8ZjII7Zt",
@@ -6357,7 +6948,8 @@
       ],
       "industries": [],
       "summary": "Founder-focused meetup in Edinburgh with tactical fireside chats, speed networking and community shoutouts for startup builders.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-br9A63nyq3KkXeU",
@@ -6389,7 +6981,8 @@
       ],
       "industries": [],
       "summary": "Unconference for CTOs and senior tech leaders to discuss real challenges in scaling engineering teams, with agenda set by attendees.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Conference"
     },
     {
       "event_id": "evt-BLWdwDyizH9YWvn",
@@ -6424,7 +7017,8 @@
         "devtools"
       ],
       "summary": "Invite-only climbing evening with Team GB's Molly Thompson-Smith, aimed at engineers from Modal and Dex communities.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-OZpiuZGN9j25PT6",
@@ -6461,7 +7055,8 @@
         "fintech"
       ],
       "summary": "Evening networking for professionals across agentic AI, fintech, automation and digital innovation.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-dPMR6V1pRLrNxSR",
@@ -6495,7 +7090,8 @@
       ],
       "industries": [],
       "summary": "Relaxed networking evening for SME owners, founders, entrepreneurs and professionals across industries.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-GmU6yuAbFA49tZG",
@@ -6530,7 +7126,8 @@
         "creator"
       ],
       "summary": "Pitch event for AI film creators to win CapCut backing and entry to its exclusive creator programme.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-nFkzpvaDQUHV8ep",
@@ -6562,7 +7159,8 @@
       ],
       "industries": [],
       "summary": "Hands-on breakfast workshop helping founders build their 2027 budget using AI, with finance expert feedback.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Workshop"
     },
     {
       "event_id": "evt-RKxMEHWLiHqNEGz",
@@ -6596,7 +7194,8 @@
         "healthtech"
       ],
       "summary": "Founder-led roundtable for health and medtech founders to tackle funding, NHS procurement, regulation and commercialisation challenges.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-hdXMCwPk05ZxFXn",
@@ -6630,7 +7229,8 @@
         "security"
       ],
       "summary": "Practical lunchtime session on cybersecurity for scaling businesses, covering certifications, legislation and when to act.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-3Y1wHc7U45OZ0Xw",
@@ -6663,7 +7263,8 @@
       ],
       "industries": [],
       "summary": "Golden Circle Venture Studio | Investor Showcase Hosted by Chris Rees.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-tXpZMTyJ7x8nRMO",
@@ -6698,6 +7299,40 @@
       ],
       "industries": [],
       "summary": "LBS professor John Mullins on startup valuation science and art, for founders raising investment and angels deploying capital.",
+      "promoted": false,
+      "event_type": "Talk & panel"
+    },
+    {
+      "event_id": "calev-stUeW709g3LGNwM",
+      "title": "OS Data Clinic: Turning Location Data into Products & Services",
+      "event_link": "https://www.eventbrite.co.uk/e/os-data-clinic-turning-location-data-into-products-services-tickets-2000964686241",
+      "cover_link": "",
+      "start_at": "2027-01-27T15:00:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Geovation Hub, Geovation Hub",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "OS Data Clinic: Turning Location Data into Products & Services Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -6736,7 +7371,8 @@
         "security"
       ],
       "summary": "Online session exploring AI's trajectory by 2027 across opportunities, threats, governance and workforce challenges. Co-hosted with Ghana AI Summit.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-w7FRXWzvHnLGgeC",
@@ -6769,7 +7405,8 @@
       ],
       "industries": [],
       "summary": "Travel tech meetup comparing 2027 industry predictions, with a futures workshop for tourism, hospitality and tech professionals.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-zgzvzwE78E3Phx6",
@@ -6804,7 +7441,8 @@
         "healthtech"
       ],
       "summary": "Networking social bringing together healthtech founders, clinicians, investors and ecosystem partners in the West of England.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-pPW0RpxDnZqEAX5",
@@ -6839,7 +7477,8 @@
       ],
       "industries": [],
       "summary": "Relaxed monthly networking mixer in Manchester for founders, investors and tech professionals. No pitches or panels, just conversation and connection.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-8WDRoHQBIbwDmPX",
@@ -6874,7 +7513,8 @@
         "ai"
       ],
       "summary": "Hands-on workshop on running AI agents efficiently on Kubernetes using kagent 1.0 and Agent Substrate, with demos and exercises.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Workshop"
     },
     {
       "event_id": "evt-O4MfhOiUBoBo58w",
@@ -6907,7 +7547,8 @@
       ],
       "industries": [],
       "summary": "Relaxed bi-weekly games night for startup founders and operators to socialise over board games in a no-pitching environment.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-sZ7DPujfojKMCg2",
@@ -6921,14 +7562,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "approval_required",
-      "guest_count": 226,
+      "guest_count": 229,
       "host_name": "Daytona",
       "area": "",
       "address": "London, United Kingdom",
       "lat": 51.5290379311723,
       "lng": -0.0809521514961773,
       "is_free": true,
-      "spots_remaining": 174,
+      "spots_remaining": 171,
       "host_avatar": "https://images.lumacdn.com/avatars/w4/fe2c0e78-5c95-40ab-ada2-0254f8497b7c",
       "host_username": "daytonaio",
       "calendar_name": "Personal",
@@ -6942,6 +7583,40 @@
         "ai"
       ],
       "summary": "An evening exploring AI engineering with talks on agent frameworks and production patterns, hosted by Daytona with Encode Club.",
+      "promoted": false,
+      "event_type": "Meetup"
+    },
+    {
+      "event_id": "evt-9ZomUjE3aj9mQ8C",
+      "title": "Conversations with Technologists: Tinkering and Building",
+      "event_link": "https://lu.ma/iu72i6gk",
+      "cover_link": "https://images.lumacdn.com/uploads/oj/ae26efc0-4a1f-4b41-a5b7-84eb4f75121d.png",
+      "start_at": "2027-01-27T18:30:00.000Z",
+      "end_at": "2027-01-27T21:30:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "London, United Kingdom",
+      "lat": 51.52544066509452,
+      "lng": -0.08383656687652774,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Conversations with Technologists: Tinkering and Building Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -6977,7 +7652,8 @@
         "crypto"
       ],
       "summary": "A technical Socratic seminar discussing the latest Bitcoin research and protocol developments, aimed at those with a basic understanding of how Bitcoin works.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-qQzp5BE43vBrZAO",
@@ -7011,7 +7687,8 @@
         "ai"
       ],
       "summary": "Breakfast for marketing leaders building with AI, featuring roundtables on agentic marketing across regulated industries, enterprise and D2C.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Breakfast & dinner"
     },
     {
       "event_id": "evt-ue7wFJTLkD7r7VR",
@@ -7043,7 +7720,8 @@
       ],
       "industries": [],
       "summary": "Breakfast exploring where AI belongs in People Ops and HR, with a keynote on delegation and human review followed by peer discussion.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Breakfast & dinner"
     },
     {
       "event_id": "evt-XAfpJen3X4ABhzK",
@@ -7077,7 +7755,8 @@
         "ai"
       ],
       "summary": "Peer breakfast for senior technology leaders to candidly discuss AI budgeting, adoption and proving value in their organisations.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Breakfast & dinner"
     },
     {
       "event_id": "evt-l578uEeRcBzZx1g",
@@ -7110,7 +7789,8 @@
       ],
       "industries": [],
       "summary": "Breakfast networking for female founders to share ambitions, build connections and gain momentum for the year ahead in Fitzrovia.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Breakfast & dinner"
     },
     {
       "event_id": "evt-gvas4HI7WBHqf2y",
@@ -7145,6 +7825,42 @@
         "ai"
       ],
       "summary": "Hands-on bootcamp in Oxford on building agentic AI workflows without coding. Design multi-agent systems and implementation strategies for real workplace use.",
+      "promoted": false,
+      "event_type": "Workshop"
+    },
+    {
+      "event_id": "calev-fPIK1gtzEi0kXfP",
+      "title": "Content and Conversation Design AI Hackathon",
+      "event_link": "https://www.eventbrite.co.uk/e/content-and-conversation-design-ai-hackathon-tickets-2006243480256",
+      "cover_link": "",
+      "start_at": "2027-01-28T10:00:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "10 Union Street, 10 Union Street",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "ai"
+      ],
+      "summary": "Content and Conversation Design AI Hackathon Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -7177,7 +7893,8 @@
       ],
       "industries": [],
       "summary": "Invite-only afternoon for data centre professionals exploring connectivity, cooling and containment solutions from industry specialists.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Conference"
     },
     {
       "event_id": "evt-wTp9iuRRhTnOvTC",
@@ -7211,7 +7928,8 @@
         "ai"
       ],
       "summary": "Hands-on afternoon workshop for senior B2B marketers to build practical AI tools using Claude Code, co-hosted with B2B Unplugged.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-n80fE24GHrjxMG6",
@@ -7247,43 +7965,8 @@
         "ai"
       ],
       "summary": "House of Lords reception launching a report on gender disparities in AI investment and female entrepreneurship in the sector.",
-      "promoted": false
-    },
-    {
-      "event_id": "evt-c76bBgllzT74zRY",
-      "title": "Cities Outlook 2027 - London Evening launch reception",
-      "event_link": "https://lu.ma/9jymxazw",
-      "cover_link": "https://images.lumacdn.com/uploads/y2/bcd294ed-f3b6-48c5-8c43-fda272c3b350.png",
-      "start_at": "2027-01-28T17:00:00.000Z",
-      "end_at": "2027-01-28T19:30:00.000Z",
-      "timezone": "Europe/London",
-      "city": "London",
-      "country": "United Kingdom",
-      "mode": "in_person",
-      "status": "open",
-      "guest_count": 46,
-      "host_name": "Centre for Cities",
-      "area": "",
-      "address": "The Shard, London, United Kingdom",
-      "lat": 51.5045,
-      "lng": -0.0865,
-      "is_free": true,
-      "spots_remaining": 54,
-      "host_avatar": "https://images.lumacdn.com/avatars/oz/883d5458-051a-4b41-8f7a-dd5b2b89b8c2.jpg",
-      "host_username": null,
-      "calendar_name": "Personal",
-      "scraped_for_city": "london",
-      "scraped_via_slug": "ai",
-      "audiences": [
-        "founders",
-        "investors",
-        "operators"
-      ],
-      "industries": [
-        "ai"
-      ],
-      "summary": "Evening launch of Centre for Cities' annual report examining UK urban economic performance and AI's impact on city economies.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-JEbFWKkxUhIjQwl",
@@ -7319,7 +8002,8 @@
         "ai"
       ],
       "summary": "Evening launch of Centre for Cities' annual report examining UK urban economic performance and AI's impact on city economies.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-cjPe9W6h9cBbLBi",
@@ -7355,7 +8039,8 @@
         "ai"
       ],
       "summary": "Private screening of 'Artificial' about the OpenAI board crisis, followed by founder discussion on governance and founder-investor dynamics.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-cLGnsmsrGhKJ4DG",
@@ -7389,7 +8074,45 @@
         "ai"
       ],
       "summary": "AWS Quick user group meetup for agentic AI and generative BI innovators to connect, share ideas and hear customer stories and product updates.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
+    },
+    {
+      "event_id": "evt-Cmvp4MjVcoriMUJ",
+      "title": "Builders After Hours: Replit \u00d7 OpenAI",
+      "event_link": "https://lu.ma/replit-openai-builders-after-hours",
+      "cover_link": "https://images.lumacdn.com/api-uploads/4i/8d802c80-4be6-454c-b7bd-cfd4aa5bf101.png",
+      "start_at": "2027-01-28T18:00:00.000Z",
+      "end_at": "2027-01-28T21:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "",
+      "country": "",
+      "mode": "online",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "King\u2019s Cross, London (venue TBC)",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "audiences": [
+        "operators",
+        "founders"
+      ],
+      "industries": [
+        "ai",
+        "devtools"
+      ],
+      "summary": "Evening of talks, demos and hands-on building with Replit and OpenAI, where developers can experiment and make progress on their own projects.",
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-YH5H7iyLhoxE8NU",
@@ -7422,7 +8145,8 @@
       ],
       "industries": [],
       "summary": "Regional pitching competition where Scottish startups pitch for 90 seconds to win a place at the Grand Final, with investor judges and networking.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-xhSDZo1BjxBKwuo",
@@ -7454,7 +8178,8 @@
       ],
       "industries": [],
       "summary": "Relaxed evening for CTOs and technology leaders in Edinburgh to share stories, network and learn from peers.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-kMZKQcdbeGqbCHF",
@@ -7489,6 +8214,42 @@
         "ai"
       ],
       "summary": "Evening at Rightmove on unsupervised agentic automations in production, with war stories and demos for data and engineering teams.",
+      "promoted": false,
+      "event_type": "Meetup"
+    },
+    {
+      "event_id": "evt-DRiZaXi38kgt9bH",
+      "title": "Computer Vision Build Night: Create Your First Vision AI Agent of 2027 + Win a Prize",
+      "event_link": "https://lu.ma/wr83xjr4",
+      "cover_link": "https://images.lumacdn.com/uploads/oj/c94bae5a-ee0f-4f9b-8c8b-9cd894d915f6.png",
+      "start_at": "2027-01-28T18:00:00.000Z",
+      "end_at": "2027-01-28T20:30:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Red Lion, London, United Kingdom",
+      "lat": 51.51883960000001,
+      "lng": -0.08598209999999999,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "ai"
+      ],
+      "summary": "Computer Vision Build Night: Create Your First Vision AI Agent of 2027 + Win a Prize Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -7524,7 +8285,8 @@
         "ai"
       ],
       "summary": "Leeds meetup for builders of AI agents, assistants and automations to share honest stories of what worked, what broke and what it cost.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-AIoeI4zLzmhA1UN",
@@ -7558,7 +8320,8 @@
         "ai"
       ],
       "summary": "A curated, phone-free evening in Shoreditch for technical founders, founding engineers and researchers working on emerging tech.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-AX3CVRxMFQmHTBg",
@@ -7594,7 +8357,8 @@
         "ai"
       ],
       "summary": "Dinner hosted by Elyos AI founders for field services leaders to discuss AI agents, LLMs and efficiency in help desks and contact centres.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Breakfast & dinner"
     },
     {
       "event_id": "evt-d9na05HLSAQMOhH",
@@ -7628,7 +8392,8 @@
       ],
       "industries": [],
       "summary": "Focused coworking day for LGBTQ+ founders and operators to work alongside peers in a supportive, distraction-free environment.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Co-working"
     },
     {
       "event_id": "evt-D8l7bgT8qRiOyQ1",
@@ -7664,7 +8429,8 @@
         "fintech"
       ],
       "summary": "One-day hackathon for finance leaders to build AI agents with engineer support, no coding required, with fintech and legaltech partners.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-e2O5y2hM4x4bqwa",
@@ -7696,7 +8462,8 @@
       ],
       "industries": [],
       "summary": "Two-day Christian event focused on hearing God's voice, digital evangelism training and sharing faith through social media.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-9MrSHm0wmO4ktfC",
@@ -7731,6 +8498,42 @@
       ],
       "industries": [],
       "summary": "Hackathon bringing together builders, leaders and investors in the startup ecosystem.",
+      "promoted": false,
+      "event_type": "Hackathon"
+    },
+    {
+      "event_id": "calev-UH6T1VFRtsQ6seC",
+      "title": "AI Hackathon, powered by CapCut",
+      "event_link": "https://www.eventbrite.co.uk/e/ai-hackathon-powered-by-capcut-tickets-2004643621034",
+      "cover_link": "",
+      "start_at": "2027-01-30T10:00:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "London Film School, London Film School",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "ai"
+      ],
+      "summary": "AI Hackathon, powered by CapCut Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -7766,7 +8569,8 @@
         "healthtech"
       ],
       "summary": "A workshop by Oxford Biotech Society focused on generating ideas in the biotech and life sciences space at the BioEscalator Hub.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Workshop"
     },
     {
       "event_id": "evt-JOBfzQrslxC1FyF",
@@ -7801,7 +8605,8 @@
         "ai"
       ],
       "summary": "MEC programme helping Manchester students and recent grads use AI tools to build prototypes and launch ideas. Three workshops, mixer and prizes.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-epiGDVrjvYPlwWM",
@@ -7835,7 +8640,8 @@
         "crypto"
       ],
       "summary": "A networking mixer for institutional DeFi leaders with cocktails and canap\u00e9s at Pan Pacific London, hosted by Nexus Mutual.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-dT4HRQ2HRaaBZ6y",
@@ -7869,7 +8675,8 @@
         "crypto"
       ],
       "summary": "An exclusive evening event with drinks, sushi and views at the Heron Tower for those interested in onchain yield and digital asset strategies.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Conference"
     },
     {
       "event_id": "evt-KWctY3DPcKY9JsE",
@@ -7904,7 +8711,8 @@
         "ai"
       ],
       "summary": "Panel discussion on AI safety risks and implications for nature conservation, bringing together experts from multiple disciplines.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-jUE7RKBcedOrWlu",
@@ -7941,7 +8749,8 @@
         "healthtech"
       ],
       "summary": "Pitch night and structured networking event connecting early-stage founders with investors for candid feedback and funding opportunities.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-lRF7OPZVIvnszzY",
@@ -7978,7 +8787,8 @@
         "ai"
       ],
       "summary": "Monthly relaxed evening in Clapham Junction for women to explore AI together, share experiences and ask questions with no technical background required.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-zTBSmitZgk9ngyP",
@@ -7992,7 +8802,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 19,
+      "guest_count": 22,
       "host_name": "Networx London",
       "area": "",
       "address": "Sycamore Covent Garden, London, United Kingdom",
@@ -8011,7 +8821,8 @@
       ],
       "industries": [],
       "summary": "Networx London brings together data centre, cloud and IT infrastructure professionals for relaxed business networking.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-77M1bPIcAIUH31F",
@@ -8048,7 +8859,8 @@
         "security"
       ],
       "summary": "Networx London evening connecting AI, cybersecurity and cloud professionals for cross-sector networking and collaboration.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-bAa0IH92Sj1xwcJ",
@@ -8082,7 +8894,8 @@
       ],
       "industries": [],
       "summary": "Relaxed morning networking for South West founders, investors and operators over coffee. No panels, just open conversation and connection.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-BrvWWAK1n29j9dO",
@@ -8116,7 +8929,8 @@
         "security"
       ],
       "summary": "Major expo gathering cybersecurity and cloud professionals to explore emerging threats, enterprise resilience and latest security solutions.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Conference"
     },
     {
       "event_id": "evt-3RiuNHdahCO3J7s",
@@ -8130,7 +8944,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 41,
+      "guest_count": 43,
       "host_name": "Charlie Herne",
       "area": "",
       "address": "Olympia, London, United Kingdom",
@@ -8152,7 +8966,8 @@
       ],
       "industries": [],
       "summary": "Large-scale technology expo at Olympia London with eight co-located events, 250+ speakers and 9,000+ enterprise attendees across multiple sectors.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Conference"
     },
     {
       "event_id": "evt-JtNFDzoqFiMNEX0",
@@ -8188,7 +9003,8 @@
         "ai"
       ],
       "summary": "Global expo moving AI from pilot to operational reality, covering generative AI, autonomous systems, governance and enterprise infrastructure.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Conference"
     },
     {
       "event_id": "evt-IC6z2Sye0LR3FDZ",
@@ -8222,7 +9038,8 @@
         "ai"
       ],
       "summary": "LegalTech PodCLUB at KPMG with Christina Blacklaws discussing AI's impact on equality and the future of law for legal professionals.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Conference"
     },
     {
       "event_id": "evt-ZFyusdYRcOaK5xF",
@@ -8255,7 +9072,8 @@
       ],
       "industries": [],
       "summary": "Regional pitching competition where Northern startups pitch for 90 seconds to win a place at the Grand Final, with investor judges and networking.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-eH3kajEk9PGq87Y",
@@ -8269,7 +9087,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 15,
+      "guest_count": 17,
       "host_name": "Letizia Gigante",
       "area": "",
       "address": "Civo Tech Junction, London, United Kingdom",
@@ -8293,7 +9111,8 @@
         "devtools"
       ],
       "summary": "Hackathon where teams build a multiplayer video game in 90 minutes using Mia-Platform and AI assistants, followed by demos, voting, and pizza.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-ERsSDgKPHcqAByg",
@@ -8328,7 +9147,8 @@
         "devtools"
       ],
       "summary": "Informal evening of design and AI experiments where makers present agentic tooling work and discuss the shifting design engineering discipline.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-qkZFXkCpeDN8MBQ",
@@ -8363,7 +9183,8 @@
         "healthtech"
       ],
       "summary": "Evening meetup for health and wellness builders to share experiences, discuss challenges and expand their professional network.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-2WbrqON1c9tsQME",
@@ -8397,7 +9218,8 @@
       ],
       "industries": [],
       "summary": "Morning networking for South Wales founders, investors and operators over coffee. No panels, just open conversation and connection.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-DiV4V5Ngx1o5TbN",
@@ -8432,7 +9254,8 @@
         "ai"
       ],
       "summary": "Hands-on workshop on catching AI hallucinations, with practical verification protocols and prompts to check AI-generated content before use.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-y3CtiLuJOS7hfgk",
@@ -8466,7 +9289,8 @@
       ],
       "industries": [],
       "summary": "Evening drinks networking for North Wales founders, investors and operators. No panels, just open conversation and connection.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-5hNon0LwspgGFvA",
@@ -8487,7 +9311,7 @@
       "lat": 52.2337476,
       "lng": 0.14611259999999998,
       "is_free": true,
-      "spots_remaining": 70,
+      "spots_remaining": 69,
       "host_avatar": "https://images.lumacdn.com/avatars/jw/543266c7-316c-4e15-9f87-975f092050e0.png",
       "host_username": "onuralp",
       "calendar_name": "AI Meetup",
@@ -8502,7 +9326,8 @@
         "ai"
       ],
       "summary": "Monthly Cambridge meetup featuring two practical AI talks, drinks and conversation for the curious\u2014no startup or CS degree needed.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-IYhZhXPBNMw2dNr",
@@ -8536,6 +9361,40 @@
         "ai"
       ],
       "summary": "Co-working day for approved Founder Nation members with advisory board sessions on fundraising, employment law and AI automation.",
+      "promoted": false,
+      "event_type": "Co-working"
+    },
+    {
+      "event_id": "evt-a5oFAYGiCuQ9vtd",
+      "title": "Interactive Cinema Hackathon: Kickoff",
+      "event_link": "https://lu.ma/lglvxsab",
+      "cover_link": "https://images.lumacdn.com/uploads/xq/1e67de8a-51ee-49b3-b10c-289d27fc1ce2.jpg",
+      "start_at": "2027-02-05T10:00:00.000Z",
+      "end_at": "2027-02-05T13:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "London, London, United Kingdom",
+      "lat": 51.5072178,
+      "lng": -0.12758619999999998,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Interactive Cinema Hackathon: Kickoff Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -8568,7 +9427,8 @@
       ],
       "industries": [],
       "summary": "Legal masterclass for founders on employment law, covering hiring, firing and scaling team rights with Q&A from Russell Cooke startup experts.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-p6TmzT9HhWLNeAJ",
@@ -8601,6 +9461,40 @@
       ],
       "industries": [],
       "summary": "Creative hackathon where participants pitch the most ambitious and ridiculous hack concepts for a chance to have them brought to life by sponsors.",
+      "promoted": false,
+      "event_type": "Hackathon"
+    },
+    {
+      "event_id": "evt-8hb0E8OLI5rKkQS",
+      "title": "Interactive Cinema Hackathon: The Hack Weekend",
+      "event_link": "https://lu.ma/v0es7o51",
+      "cover_link": "https://images.lumacdn.com/uploads/xq/1e67de8a-51ee-49b3-b10c-289d27fc1ce2.jpg",
+      "start_at": "2027-02-06T10:00:00.000Z",
+      "end_at": "2027-02-07T18:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "London, London, United Kingdom",
+      "lat": 51.5072178,
+      "lng": -0.12758619999999998,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Interactive Cinema Hackathon: The Hack Weekend Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -8615,7 +9509,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "approval_required",
-      "guest_count": 12,
+      "guest_count": 16,
       "host_name": "Dominic Norton",
       "area": "Canary Wharf Estate",
       "address": "ARK Canary Wharf, Canary Wharf Estate, London, United Kingdom",
@@ -8637,7 +9531,8 @@
         "ai"
       ],
       "summary": "Galentine's evening for 50 women to build friendship-inspired ideas using AI tools, with creative challenges and no technical experience needed.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-vfCR9IKzN7zen61",
@@ -8670,6 +9565,42 @@
       ],
       "industries": [],
       "summary": "An intimate late-night gathering for London founders and investors, with no panels or forced networking\u2014just genuine conversations.",
+      "promoted": false,
+      "event_type": "Social"
+    },
+    {
+      "event_id": "evt-AzEqPqiCFyyQhX1",
+      "title": "AI Agent Hackathon Episode 6: Mathathon",
+      "event_link": "https://lu.ma/ukai-9pfg",
+      "cover_link": "https://images.lumacdn.com/uploads/8c/d7e57c0c-bea9-4bad-a869-ec8f50a35763.png",
+      "start_at": "2027-02-07T10:00:00.000Z",
+      "end_at": "2027-02-13T18:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "South Kensington",
+      "address": "Blackett Laboratory, South Kensington, London, United Kingdom",
+      "lat": 51.4996033,
+      "lng": -0.1794334,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "ai"
+      ],
+      "summary": "AI Agent Hackathon Episode 6: Mathathon Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -8684,14 +9615,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 6,
+      "guest_count": 7,
       "host_name": "Bazza",
       "area": "Wimbledon",
       "address": "Wimbletech, Wimbledon, London, United Kingdom",
       "lat": 51.4225211,
       "lng": -0.20774779999999998,
       "is_free": true,
-      "spots_remaining": 14,
+      "spots_remaining": 13,
       "host_avatar": "https://images.lumacdn.com/uploads/57/c955d027-56d8-4bd0-871b-c77f91c02ef8.jpg",
       "host_username": "hackwimbledon",
       "calendar_name": "HackWimbledon",
@@ -8705,7 +9636,8 @@
         "robotics"
       ],
       "summary": "A pop-up hackspace in Wimbledon for makers and coders to bring projects, collaborate, and chat about electronics, robotics, and more.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-SICGmYYjPYTSEoS",
@@ -8739,7 +9671,8 @@
       ],
       "industries": [],
       "summary": "Breakfast launch celebrating 25 years of Manchester Digital, reflecting on the region's tech evolution and future with senior community leaders.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Breakfast & dinner"
     },
     {
       "event_id": "evt-BYuXSBuYAvs3ugv",
@@ -8771,6 +9704,40 @@
       ],
       "industries": [],
       "summary": "Founders and tech leaders share scaling stories from Manchester, followed by networking. Hear from Apadmi and Matillion among others.",
+      "promoted": false,
+      "event_type": "Conference"
+    },
+    {
+      "event_id": "evt-1nQZCogWmqGv4k4",
+      "title": "Campaign Lab Winter Hack Night!",
+      "event_link": "https://lu.ma/campaign-5rbt",
+      "cover_link": "https://images.lumacdn.com/event-covers/8x/352d6182-a801-4ef9-8a60-3195c658b1de.jpg",
+      "start_at": "2027-02-08T19:00:00.000Z",
+      "end_at": "2027-02-08T22:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 2,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Newspeak House, London, United Kingdom",
+      "lat": 51.5251662,
+      "lng": -0.0713456,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Campaign Lab Winter Hack Night! Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -8805,7 +9772,8 @@
       ],
       "industries": [],
       "summary": "Morning networking for Scottish founders, investors and operators over coffee in Aberdeen. No panels, just open conversation.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-gevlPji6rAWLd7u",
@@ -8841,7 +9809,44 @@
         "deeptech"
       ],
       "summary": "Casual coffee morning for the deep tech community to connect and discuss science and technology entrepreneurship.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
+    },
+    {
+      "event_id": "evt-oP76sOK6FiXfGsf",
+      "title": "DIGITAL SOVEREIGNTY for Executives: Who Really Controls Your Data, AI and Risk? (Session 1)",
+      "event_link": "https://lu.ma/hsb8gso0",
+      "cover_link": "https://images.lumacdn.com/uploads/m7/def59b2c-dee0-4013-88cb-626f26058ebd.jpg",
+      "start_at": "2027-02-09T13:00:00.000Z",
+      "end_at": "2027-02-09T15:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "waitlist",
+      "guest_count": 0,
+      "host_name": "Danette Copestake",
+      "area": "",
+      "address": "The Royal Air Force Club, London, United Kingdom",
+      "lat": 51.5041667,
+      "lng": -0.1486111,
+      "is_free": true,
+      "spots_remaining": 9,
+      "host_avatar": "https://images.lumacdn.com/avatars/rx/04f83620-32ac-4402-aef4-ee1c23e79943.jpg",
+      "host_username": "danette",
+      "calendar_name": "Personal",
+      "scraped_for_city": "london",
+      "scraped_via_slug": "ai",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "ai",
+        "security"
+      ],
+      "summary": "Invitation-only executive briefing on digital sovereignty, control and risk for C-suite and senior decision-makers.",
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-jnCUltBRSMtQRmO",
@@ -8873,7 +9878,8 @@
       ],
       "industries": [],
       "summary": "A careers fair for final-year law students and graduates to explore opportunities at the intersection of law, technology, and business.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Conference"
     },
     {
       "event_id": "evt-5mpkwyzrfUohnkp",
@@ -8908,7 +9914,8 @@
         "commerce"
       ],
       "summary": "Afternoon summit exploring ecommerce innovation, emerging tech and consumer trends. Features keynotes, panels, tech showcases and networking.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Conference"
     },
     {
       "event_id": "evt-k7ZMac4DBQCuAhN",
@@ -8942,7 +9949,8 @@
       ],
       "industries": [],
       "summary": "Evening drinks networking for Scottish founders, investors and operators in Dundee. No panels, just open conversation.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-GMPJKjpY1TpmEiz",
@@ -8979,7 +9987,8 @@
         "ai"
       ],
       "summary": "Virtual gathering of AI Barcelona Community with The AI Collective, featuring two speakers and community discussion on real-world AI applications.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-ORpdlLHSPOaUi4d",
@@ -8993,7 +10002,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 27,
+      "guest_count": 29,
       "host_name": "Networx London",
       "area": "",
       "address": "Singer Tavern, London, United Kingdom",
@@ -9015,7 +10024,8 @@
         "fintech"
       ],
       "summary": "Networx London hosts an evening for fintech, payments and digital banking professionals to connect and explore partnerships.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-Vkna8CHpBDk29mL",
@@ -9050,7 +10060,8 @@
         "ai"
       ],
       "summary": "Co-located conference bringing together AI Context and ContainerDays, focusing on production-grade agentic AI systems and cloud-native infrastructure for enterprise deployment.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-csFLCBxrtdGktD9",
@@ -9084,7 +10095,8 @@
       ],
       "industries": [],
       "summary": "Morning networking for Scottish founders, investors and operators over coffee in Edinburgh. No panels, just open conversation.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-3iewXJVD18QKmBx",
@@ -9117,7 +10129,8 @@
       ],
       "industries": [],
       "summary": "Career fair connecting students, graduates and career changers with Manchester tech employers. Explore pathways and opportunities in digital.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Conference"
     },
     {
       "event_id": "evt-8yOkyE4RH19M51P",
@@ -9150,7 +10163,8 @@
       ],
       "industries": [],
       "summary": "Midlands startups pitch in 90 seconds for a place at the Grand Final of SeedLegals' UK pitching competition, with investor feedback and networking.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-4NQoYMsGKrdxVS9",
@@ -9183,7 +10197,8 @@
       ],
       "industries": [],
       "summary": "Workshop for GTM leaders exploring how AI and Clay can transform go-to-market strategies through automated data enrichment and hyper-personalised outreach at scale.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-A3ujHnqIfpLMTWO",
@@ -9217,6 +10232,40 @@
         "ai"
       ],
       "summary": "Asymmetric London: AI Leaders and Experts Hosted by Andrew Powers.",
+      "promoted": false,
+      "event_type": "Talk & panel"
+    },
+    {
+      "event_id": "evt-x6mVzDVwwpc2DOj",
+      "title": "Interactive Cinema Hackathon: Finalists\u2019 Dinner",
+      "event_link": "https://lu.ma/owb4xux8",
+      "cover_link": "https://images.lumacdn.com/uploads/xq/1e67de8a-51ee-49b3-b10c-289d27fc1ce2.jpg",
+      "start_at": "2027-02-10T19:30:00.000Z",
+      "end_at": "2027-02-10T22:30:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "London, London, United Kingdom",
+      "lat": 51.5072178,
+      "lng": -0.12758619999999998,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Interactive Cinema Hackathon: Finalists\u2019 Dinner Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -9252,7 +10301,8 @@
         "ai"
       ],
       "summary": "Exclusive executive summit connecting FTSE 100 leaders with top AI labs and founders to shape applied AI's future, featuring speakers from major global enterprises.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Conference"
     },
     {
       "event_id": "evt-tGt0wrMNtUNB1dB",
@@ -9289,7 +10339,8 @@
         "ai"
       ],
       "summary": "Deep tech mixer connecting founders, researchers and students with the South West's biotech, quantum, materials and AI startup community.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-1QRUJZoiIPOVZrw",
@@ -9323,7 +10374,8 @@
         "ai"
       ],
       "summary": "After-work meetup for designers exploring how to make design systems ready for AI agents, with talks and networking in Belfast.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-L6mEQiCCPlB9xlz",
@@ -9356,7 +10408,8 @@
       ],
       "industries": [],
       "summary": "Regional pitching competition where South West startups pitch for 90 seconds to win a place at the Grand Final, with investor judges and networking.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-p1lDs52BE3TEMf4",
@@ -9391,7 +10444,8 @@
         "ai"
       ],
       "summary": "Live panel Q&A on practical AI-driven business growth. Senior leaders discuss what's working, implementation challenges and transformative potential.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-yIhQPcBjThR8Tel",
@@ -9424,7 +10478,8 @@
       ],
       "industries": [],
       "summary": "A curated, phone-free evening in Shoreditch for founders and senior operators building ambitious London companies.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-Bt4JiL5JuF4Ip36",
@@ -9456,7 +10511,8 @@
       ],
       "industries": [],
       "summary": "Closed-door dinner for senior in-house legal leaders to discuss AI's impact on commercial workflows and evolving team roles.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Breakfast & dinner"
     },
     {
       "event_id": "evt-aegStP10BuikCSp",
@@ -9477,7 +10533,7 @@
       "lat": 51.4989639,
       "lng": -0.0983062,
       "is_free": true,
-      "spots_remaining": 24,
+      "spots_remaining": 22,
       "host_avatar": "https://images.lumacdn.com/avatars/um/a1b00142-9a6c-4e1f-96c6-b1999a8e139b",
       "host_username": "rarefounders",
       "calendar_name": "Rare Founders Calendar",
@@ -9489,7 +10545,8 @@
       ],
       "industries": [],
       "summary": "A focused co-working day for developers and technical founders to ship code without talks, pitches, or hackathon distractions.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-1ni285OM7AZAfbw",
@@ -9521,7 +10578,74 @@
       ],
       "industries": [],
       "summary": "A bi-monthly morning walk through Hyde Park for founders and builders to talk openly about the realities of building startups.",
+      "promoted": false,
+      "event_type": "Social"
+    },
+    {
+      "event_id": "calev-9jA9Jv0F9eB0qrx",
+      "title": "UCL Computer Science All-Girls Hackathon 2027",
+      "event_link": "https://www.eventbrite.co.uk/e/ucl-computer-science-all-girls-hackathon-2027-tickets-2006925796081",
+      "cover_link": "",
+      "start_at": "2027-02-16T10:30:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "66-72 Gower St, 66-72 Gower St",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "UCL Computer Science All-Girls Hackathon 2027 Hosted by London Hackathons.",
       "promoted": false
+    },
+    {
+      "event_id": "evt-xugElXm9lO2qVdc",
+      "title": "Digital Sovereignty for Executives: Do You Own Your Cloud or Just Consume It? (Session2)",
+      "event_link": "https://lu.ma/yurakp7o",
+      "cover_link": "https://images.lumacdn.com/event-covers/xy/deef18a6-42f8-4f29-b972-5ece14aa9022.jpg",
+      "start_at": "2027-02-16T13:00:00.000Z",
+      "end_at": "2027-02-16T15:30:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 13,
+      "host_name": "Danette Copestake",
+      "area": "",
+      "address": "The Royal Air Force Club, London, United Kingdom",
+      "lat": 51.5041667,
+      "lng": -0.1486111,
+      "is_free": true,
+      "spots_remaining": 27,
+      "host_avatar": "https://images.lumacdn.com/avatars/rx/04f83620-32ac-4402-aef4-ee1c23e79943.jpg",
+      "host_username": "danette",
+      "calendar_name": "Personal",
+      "scraped_for_city": "london",
+      "scraped_via_slug": "tech",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Invitation-only executive briefing on cloud sovereignty, control and risk for senior leaders. Private Chatham House roundtable with peer networking lunch.",
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-S6N2HgUCuiIxjOU",
@@ -9555,7 +10679,8 @@
       ],
       "industries": [],
       "summary": "A Valentine's-themed 5k group run along the Thames for people across London's tech ecosystem, followed by drinks.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-nuF5D6GYJcnUgO4",
@@ -9592,7 +10717,8 @@
         "commerce"
       ],
       "summary": "Former finance professional turned founder Ruth Ntorinkansah on launching a drinks brand, raising \u00a3200K+ and building a business as a new mother.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-OGm9tvSqgDadRW3",
@@ -9626,7 +10752,8 @@
         "security"
       ],
       "summary": "A monthly London meet-up exploring the intersection of geopolitics and cyber security, this month focusing on subsea cable threats.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-LEc9YLBGfl4ptAZ",
@@ -9662,7 +10789,8 @@
         "devtools"
       ],
       "summary": "Community meetup exploring AI software factories, where agents handle code, CI/CD and production operations, with demos and networking for technical builders.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-DCEbeva3eV8v9Xv",
@@ -9697,6 +10825,73 @@
         "healthtech"
       ],
       "summary": "CityVentures matchmaking evening connecting aspiring founders from medicine, tech and business to find co-founders.",
+      "promoted": false,
+      "event_type": "Co-founder matching"
+    },
+    {
+      "event_id": "calev-3hqstSwDifpFQHu",
+      "title": "CityAI x OpenMercato Hackathon",
+      "event_link": "https://www.meetup.com/ai-london/events/317748673/",
+      "cover_link": "",
+      "start_at": "2027-02-19T18:00:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Central London, Central London",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "CityAI x OpenMercato Hackathon Hosted by London Hackathons.",
+      "promoted": false
+    },
+    {
+      "event_id": "evt-JZGEAF8DoJ7GHYp",
+      "title": "Draki Pink Hackathon ll",
+      "event_link": "https://lu.ma/hwxktcn9",
+      "cover_link": "https://images.lumacdn.com/uploads/4y/8dbdc816-dd7e-4f54-be91-731b1089f833.png",
+      "start_at": "2027-02-20T10:00:00.000Z",
+      "end_at": "2027-02-20T18:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 44,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "London, London, United Kingdom",
+      "lat": 51.5072178,
+      "lng": -0.12758619999999998,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Draki Pink Hackathon ll Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -9711,14 +10906,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 4,
+      "guest_count": 5,
       "host_name": "Bazza",
       "area": "Wimbledon",
       "address": "Wimbletech, Wimbledon, London, United Kingdom",
       "lat": 51.4225211,
       "lng": -0.20774779999999998,
       "is_free": true,
-      "spots_remaining": 16,
+      "spots_remaining": 15,
       "host_avatar": "https://images.lumacdn.com/uploads/57/c955d027-56d8-4bd0-871b-c77f91c02ef8.jpg",
       "host_username": "hackwimbledon",
       "calendar_name": "HackWimbledon",
@@ -9732,6 +10927,40 @@
         "robotics"
       ],
       "summary": "A pop-up hackspace in Wimbledon for makers and coders to bring projects, collaborate, and chat about electronics, robotics, and more.",
+      "promoted": false,
+      "event_type": "Hackathon"
+    },
+    {
+      "event_id": "evt-sCxGe1jbLimBBw0",
+      "title": "Campaign Lab Winter Hack Night!",
+      "event_link": "https://lu.ma/campaign-ialb",
+      "cover_link": "https://images.lumacdn.com/event-covers/8x/352d6182-a801-4ef9-8a60-3195c658b1de.jpg",
+      "start_at": "2027-02-22T19:00:00.000Z",
+      "end_at": "2027-02-22T22:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 2,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Newspeak House, London, United Kingdom",
+      "lat": 51.5251662,
+      "lng": -0.0713456,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Campaign Lab Winter Hack Night! Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -9767,6 +10996,40 @@
         "healthtech"
       ],
       "summary": "Pharma-focused conference exploring how marketing and medical leaders can create distinctive value and stay relevant as AI makes expertise abundant.",
+      "promoted": false,
+      "event_type": "Conference"
+    },
+    {
+      "event_id": "evt-emsMmviJGf140MF",
+      "title": "Coffee, Customers & Community | London Coworking Club",
+      "event_link": "https://lu.ma/ledby-rief",
+      "cover_link": "https://images.lumacdn.com/uploads/r8/4ab288ad-0c71-4744-968f-bd7d3caf2405.png",
+      "start_at": "2027-02-23T09:30:00.000Z",
+      "end_at": "2027-02-23T13:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "The Anthologist, London, United Kingdom",
+      "lat": 51.5149377,
+      "lng": -0.0913457,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Coffee, Customers & Community | London Coworking Club Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -9802,7 +11065,8 @@
         "security"
       ],
       "summary": "Executive forum on AI resilience and governance for senior leaders, exploring how to adopt AI while managing risks like deepfakes and shadow AI.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-YAGzfjn0VPOXuCg",
@@ -9836,7 +11100,8 @@
       ],
       "industries": [],
       "summary": "Evening drinks networking for South West founders, investors and operators in Bath. No panels, just open conversation.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-XNmxnhG3KLefoXV",
@@ -9857,7 +11122,7 @@
       "lat": 51.521965599999994,
       "lng": -0.0848193,
       "is_free": true,
-      "spots_remaining": 201,
+      "spots_remaining": 199,
       "host_avatar": "https://images.lumacdn.com/avatars/9t/0721ce93-7c1d-46df-a972-13609a432060.jpg",
       "host_username": "deeptechfutures",
       "calendar_name": "deeptech futures",
@@ -9873,7 +11138,8 @@
         "climate"
       ],
       "summary": "UCL Engineering series exploring how AI and advanced computing are transforming climate-risk modelling, insurance and investment decision-making.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-QQBk1DZmijrVy1L",
@@ -9906,7 +11172,8 @@
       ],
       "industries": [],
       "summary": "Oxford startups compete in SeedLegals' pitching competition with 90-second pitches, investor panels and founder networking for a Grand Final spot.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-cEZh8QKzG7rrNDN",
@@ -9941,6 +11208,42 @@
         "ai"
       ],
       "summary": "Demo night where six builders showcase their AI projects, followed by small-group discussions to dig into tools, techniques and practical applications.",
+      "promoted": false,
+      "event_type": "Hackathon"
+    },
+    {
+      "event_id": "calev-vRuSiNsix4wimtg",
+      "title": "AI-Powered Education Meetup - Tuesday 23rd February",
+      "event_link": "https://www.meetup.com/ai-powered-education/events/317835171/",
+      "cover_link": "",
+      "start_at": "2027-02-23T18:30:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Anomalous Space,, Anomalous Space,",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "ai"
+      ],
+      "summary": "AI-Powered Education Meetup - Tuesday 23rd February Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -9976,7 +11279,8 @@
         "ai"
       ],
       "summary": "Technical one-day conference focused on building, evaluating and running AI agents in production, aimed at engineers and technical leaders behind agentic systems.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Conference"
     },
     {
       "event_id": "evt-OHii2TGH9sY3KsN",
@@ -10010,7 +11314,8 @@
       ],
       "industries": [],
       "summary": "A one-day summit bringing together women and non-binary tech leaders for panels, keynotes, and workshops.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Conference"
     },
     {
       "event_id": "evt-TFqVxSgWqCh46wD",
@@ -10044,7 +11349,8 @@
       ],
       "industries": [],
       "summary": "Morning networking for South East founders, investors and operators over coffee in Brighton. No panels, just open conversation.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-HIhRnk7OdMBC1to",
@@ -10078,7 +11384,8 @@
       ],
       "industries": [],
       "summary": "Preview of OxTechWeek 2027, a major Oxfordshire tech festival. Meet founders, investors and organisers shaping the programme and find involvement opportunities.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-8JoHj5McoVxopVj",
@@ -10112,7 +11419,8 @@
       ],
       "industries": [],
       "summary": "Evening drinks networking for East of England founders, investors and operators in Cambridge. No panels, just open conversation.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-RRnDG9rD05pUPqs",
@@ -10147,7 +11455,8 @@
         "security"
       ],
       "summary": "An evening exploring practical applications of Claude AI in real-world cybersecurity workflows, with talks, demos and networking.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Social"
     },
     {
       "event_id": "evt-0HH2P491mxnwT8k",
@@ -10181,7 +11490,8 @@
       ],
       "industries": [],
       "summary": "Morning networking for East of England founders, investors and operators over coffee in Norwich. No panels, just open conversation.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Networking"
     },
     {
       "event_id": "evt-DIZRfzI1etnnd9D",
@@ -10217,6 +11527,40 @@
         "ai"
       ],
       "summary": "Accessible two-day AI conference without jargon or hype, offering practical stories and workshops for developers, leaders and non-technical professionals alike.",
+      "promoted": false,
+      "event_type": "Meetup"
+    },
+    {
+      "event_id": "calev-0DVw73MiQqrSlvn",
+      "title": "How Can We Use Good Technology to Scale the Green Energy Sector? #2",
+      "event_link": "https://www.eventbrite.co.uk/e/how-can-we-use-good-technology-to-scale-the-green-energy-sector-2-tickets-2006374548284",
+      "cover_link": "",
+      "start_at": "2027-02-25T10:00:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "SPACE4, SPACE4",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "How Can We Use Good Technology to Scale the Green Energy Sector? #2 Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -10250,7 +11594,8 @@
       ],
       "industries": [],
       "summary": "Regional pitching competition in Cambridge where startups compete for a place at the national grand final.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-HTbGrf7VY1H0EZ4",
@@ -10286,7 +11631,8 @@
         "devtools"
       ],
       "summary": "Evening meetup exploring AI-native software engineering innovations, bringing together developers, architects and engineering leaders from across the community.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-09MHiCj6nuYkVNd",
@@ -10322,6 +11668,40 @@
         "devtools"
       ],
       "summary": "A one-day hackathon by Postman and Anthropic for building production-ready AI agents using Claude Code and Postman's AI developer stack, with \u00a311,700 in prizes.",
+      "promoted": false,
+      "event_type": "Hackathon"
+    },
+    {
+      "event_id": "evt-P4FeIIfJycgJVHA",
+      "title": "The Invention Weekend",
+      "event_link": "https://lu.ma/b28miugq",
+      "cover_link": "https://images.lumacdn.com/uploads/pk/60d906ab-92ff-471c-a279-d9cdba70bbb9.png",
+      "start_at": "2027-02-27T11:00:00.000Z",
+      "end_at": "2027-02-28T18:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 2,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "London, United Kingdom",
+      "lat": 51.50745433470561,
+      "lng": -0.10692268173644948,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "The Invention Weekend Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -10355,7 +11735,8 @@
       ],
       "industries": [],
       "summary": "London's most promising startups pitch in 90 seconds at the final regional heat of SeedLegals' UK-wide competition, with investors and networking.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-FkEsG15TfTeasAm",
@@ -10391,7 +11772,8 @@
       ],
       "industries": [],
       "summary": "Founders pitch live to angels and VCs, with structured networking for entrepreneurs and investors in London.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-VzOtTxntwXOAlCZ",
@@ -10427,7 +11809,8 @@
         "ai"
       ],
       "summary": "A panel discussion on how AI is transforming the legal profession, featuring leaders from Kepler Wolf and Harvey AI examining the future of law firms and legal services.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-FQwnhbH5TIq34Tq",
@@ -10462,7 +11845,8 @@
         "devtools"
       ],
       "summary": "Loomery's bi-annual summit for senior product, engineering and design leaders exploring how to build and ship agentic AI systems effectively and safely.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-RVRhnfxYSCQcMin",
@@ -10498,6 +11882,139 @@
         "ai"
       ],
       "summary": "A monthly Cambridge meetup with short talks from people building with AI, open to anyone curious about practical applications.",
+      "promoted": false,
+      "event_type": "Meetup"
+    },
+    {
+      "event_id": "evt-MQrv64ndrCz3Tod",
+      "title": "Hermes Clinical Hackathon",
+      "event_link": "https://lu.ma/co5i38gr",
+      "cover_link": "https://images.lumacdn.com/uploads/ba/0cbd6034-d614-48ee-9012-7d0a05a09077.jpg",
+      "start_at": "2027-03-06T09:00:00.000Z",
+      "end_at": "2027-03-06T17:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "",
+      "country": "",
+      "mode": "online",
+      "status": "open",
+      "guest_count": 61,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "St Andrews Health Centre, 2 Hannaford Walk, London E3 3FF",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Hermes Clinical Hackathon Hosted by London Hackathons.",
+      "promoted": false
+    },
+    {
+      "event_id": "evt-NOujqotbUZI0PHw",
+      "title": "Girls Who Code Hackathon",
+      "event_link": "https://lu.ma/p3hw335s",
+      "cover_link": "https://images.lumacdn.com/uploads/7c/f73d234b-bcfa-4add-9501-b6b08c1e4ef8.png",
+      "start_at": "2027-03-08T09:00:00.000Z",
+      "end_at": "2027-03-09T17:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "South Kensington",
+      "address": "Dyson School of Design Engineering, Imperial College London, South Kensington, London, United Kingdom",
+      "lat": 51.497959099999996,
+      "lng": -0.1744928,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Girls Who Code Hackathon Hosted by London Hackathons.",
+      "promoted": false
+    },
+    {
+      "event_id": "evt-NcJvFd0XKFUfLfb",
+      "title": "Campaign Lab Spring Hack Night!",
+      "event_link": "https://lu.ma/campaign-asdp",
+      "cover_link": "https://images.lumacdn.com/event-covers/8x/352d6182-a801-4ef9-8a60-3195c658b1de.jpg",
+      "start_at": "2027-03-08T19:00:00.000Z",
+      "end_at": "2027-03-08T22:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 2,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Newspeak House, London, United Kingdom",
+      "lat": 51.5251662,
+      "lng": -0.0713456,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Campaign Lab Spring Hack Night! Hosted by London Hackathons.",
+      "promoted": false
+    },
+    {
+      "event_id": "evt-foQ9g8nffkzuT99",
+      "title": "Coffee, Customers & Community | London Coworking Club",
+      "event_link": "https://lu.ma/ledby-0hc4",
+      "cover_link": "https://images.lumacdn.com/uploads/ue/b27e88b3-7c3d-40fd-a755-3ce8551795a6.png",
+      "start_at": "2027-03-09T09:30:00.000Z",
+      "end_at": "2027-03-09T13:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "The Anthologist, London, United Kingdom",
+      "lat": 51.5149377,
+      "lng": -0.0913457,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Coffee, Customers & Community | London Coworking Club Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -10534,7 +12051,8 @@
         "ai"
       ],
       "summary": "Executive roundtable in Manchester exploring how AI is reshaping work, skills and economic growth across the North West.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-DQev9X8WRdKEvxa",
@@ -10548,14 +12066,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 14,
+      "guest_count": 15,
       "host_name": "Viktor Kessler",
       "area": "",
       "address": "60 Trafalgar Sq, London, United Kingdom",
       "lat": 51.507330599999996,
       "lng": -0.1283531,
       "is_free": true,
-      "spots_remaining": 66,
+      "spots_remaining": 65,
       "host_avatar": "https://images.lumacdn.com/avatars/83/941b61e1-e3c8-42cd-9331-d47853b39bc4.jpg",
       "host_username": "v_kessler",
       "calendar_name": "Vakamo (Lakekeeper)",
@@ -10570,7 +12088,8 @@
         "devtools"
       ],
       "summary": "Evening meetup exploring open data lake technologies and sovereign AI infrastructure, featuring Apache Iceberg and DuckDB. In-person and livestream options available.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-x2ltnMl4Kefy4te",
@@ -10607,7 +12126,8 @@
         "fintech"
       ],
       "summary": "A full-day summit examining the commercial case for institutional adoption of tokenised assets, programmable settlement and digital asset infrastructure.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Conference"
     },
     {
       "event_id": "evt-syUhgDp3Tak60ne",
@@ -10639,7 +12159,8 @@
       ],
       "industries": [],
       "summary": "Practical workshop for founders on structuring equity for co-founders, advisors and early hires, with legal guidance from Russell Cooke.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-YAyrrPi3KEyhzrI",
@@ -10675,6 +12196,40 @@
         "climate"
       ],
       "summary": "Showcase connecting UK hydrogen startups and SMEs with public-sector stakeholders, VCs and corporate offtakers.",
+      "promoted": false,
+      "event_type": "Pitching & demos"
+    },
+    {
+      "event_id": "calev-oncRvqBp7T3v9wB",
+      "title": "StitchUp Meetup \u2013 Studio session",
+      "event_link": "https://www.meetup.com/stitchup/events/315808411/",
+      "cover_link": "",
+      "start_at": "2027-03-11T18:30:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Mel's studio, Mel's studio",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "StitchUp Meetup \u2013 Studio session Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -10709,7 +12264,8 @@
         "ai"
       ],
       "summary": "AI London 2027: Hackathon + Conference Hosted by Encode Club.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon"
     },
     {
       "event_id": "evt-YFGBo1yfYxwBJYs",
@@ -10742,7 +12298,8 @@
       ],
       "industries": [],
       "summary": "Annual gathering for founders and innovators across food, retail and agtech to shape the future of meals.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Conference"
     },
     {
       "event_id": "evt-QcUJTpmvB0HfyXW",
@@ -10776,7 +12333,8 @@
         "devtools"
       ],
       "summary": "Tech talks and networking for SREs, DevOps, platform engineers and cloud professionals in London.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Conference"
     },
     {
       "event_id": "evt-K1vn3C66G1eEJ83",
@@ -10808,7 +12366,8 @@
       ],
       "industries": [],
       "summary": "Workshop for research software engineering leaders on EDIA, inclusive leadership and addressing structural inequalities in the profession.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-hFKFLCLCz2FFVIU",
@@ -10841,7 +12400,8 @@
       ],
       "industries": [],
       "summary": "Manchester pitching event connecting Northern and Midlands founders with active investors. Features pitch sessions, speed dating and networking for early-stage businesses raising capital.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     },
     {
       "event_id": "evt-cBA0zI2CWEYssT2",
@@ -10877,6 +12437,40 @@
         "crypto"
       ],
       "summary": "A full-day conference exploring how blockchain technology can serve charities, aid organisations and philanthropy, with workshops and keynotes from sector leaders.",
+      "promoted": false,
+      "event_type": "Conference"
+    },
+    {
+      "event_id": "evt-dXf3zCeHvr2Z59X",
+      "title": "Campaign Lab Spring Hack Night!",
+      "event_link": "https://lu.ma/campaign-gvzu",
+      "cover_link": "https://images.lumacdn.com/event-covers/8x/352d6182-a801-4ef9-8a60-3195c658b1de.jpg",
+      "start_at": "2027-03-22T19:00:00.000Z",
+      "end_at": "2027-03-22T22:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 1,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Newspeak House, London, United Kingdom",
+      "lat": 51.5251662,
+      "lng": -0.0713456,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Campaign Lab Spring Hack Night! Hosted by London Hackathons.",
       "promoted": false
     },
     {
@@ -10909,7 +12503,8 @@
       ],
       "industries": [],
       "summary": "A roundtable for executives in telco, banking, insurance and retail on how to handle customer-facing AI agents in digital channels and operations.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Meetup"
     },
     {
       "event_id": "evt-P0Hw8OUFaH7VU1X",
@@ -10944,7 +12539,8 @@
         "ai"
       ],
       "summary": "An evening of talks and discussion for people actively working in AI research, exploring how ideas transfer from academia to industry.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Talk & panel"
     },
     {
       "event_id": "evt-WOMpCvCRPMnb3fu",
@@ -10982,7 +12578,8 @@
         "ai"
       ],
       "summary": "Startup Valley pitch night where founders present to angels and VCs, with structured networking for entrepreneurs and investors.",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Pitching & demos"
     }
   ]
 }

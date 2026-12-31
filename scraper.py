@@ -8,6 +8,7 @@ returns a deduplicated list of raw events.
 No browser, no LLM — just HTTP. ~2 seconds for a typical pull.
 """
 
+import html
 import json
 import re
 import time
@@ -230,7 +231,8 @@ def normalize(entry: dict) -> dict:
         # === Core fields (per Vasily's spec) ===
         "event_id":        entry.get("api_id"),
         "title":           event.get("name", ""),
-        "event_link":      f"https://lu.ma/{event.get('url', '')}",
+        "event_link":      (event.get("url", "") if str(event.get("url", "")).startswith("http")
+                            else f"https://lu.ma/{event.get('url', '')}"),
         "cover_link":      event.get("cover_url", ""),
         "start_at":        entry.get("start_at") or event.get("start_at"),  # ISO 8601
         "end_at":          event.get("end_at"),
@@ -378,6 +380,7 @@ def fetch_from_calendar(
     calendar_api_id: str,
     display_name: str,
     display_avatar: str = "",
+    include_external: bool = False,
 ) -> list[dict]:
     """Fetch all upcoming events from one calendar, return discovery-API-shaped
     entries so they can flow through the existing normalize() pipeline.
@@ -398,8 +401,14 @@ def fetch_from_calendar(
         event = entry.get("event", {}) or {}
         if event.get("visibility") and event["visibility"] != "public":
             continue  # skip private / unlisted events
+        eid = event.get("api_id")
+        if not eid:  # listed on the calendar but hosted elsewhere
+            if not include_external or not (event.get("url") or "").startswith("http"):
+                continue
+            eid = entry.get("api_id")
+            event = _external_event(event)
         synth = {
-            "api_id":       event.get("api_id"),  # event id, not calev id
+            "api_id":       eid,  # event id (calendar entry id if external)
             "event":        event,
             "calendar": {
                 "api_id":     calendar_api_id,
@@ -414,6 +423,29 @@ def fetch_from_calendar(
             "_discovered_via_city": f"calendar:{display_name}",
         }
         out.append(synth)
+    return out
+
+
+def _external_event(event: dict) -> dict:
+    """Fill in an outside listing: organiser's link and full title if the
+    calendar points at a londonhackathons.com detail page."""
+    out = dict(event)
+    geo = dict(out.get("geo_address_info") or {})
+    geo.setdefault("city", geo.get("address") or "")
+    out["geo_address_info"] = geo
+    if out["url"].startswith("https://londonhackathons.com/"):
+        try:
+            req = Request(out["url"], headers={"User-Agent": UA})
+            with urlopen(req, timeout=20) as resp:
+                page = resp.read().decode("utf-8", "replace")
+            link = re.search(r'data-detail-organiser href="(https://[^"]+)"', page)
+            title = re.search(r"<h1[^>]*>([^<]+)</h1>", page)
+            if link:
+                out["url"] = html.unescape(link.group(1)).split("?utm_")[0]
+            if title:
+                out["name"] = html.unescape(title.group(1)).strip()
+        except Exception as e:
+            print(f"  external listing {out['url']}: {e}")
     return out
 
 
@@ -443,7 +475,8 @@ def fetch_from_calendars(calendars: list[dict]) -> list[dict]:
         display_name = sheet_name or _clean_calendar_name(meta.get("name", ""))
         display_avatar = meta.get("avatar_url", "")
 
-        entries = fetch_from_calendar(cal_id, display_name, display_avatar)
+        entries = fetch_from_calendar(cal_id, display_name, display_avatar,
+                                      cal.get("include_external", False))
         print(f"  [calendar] {display_name}: {len(entries)} upcoming events")
 
         for entry in entries:

@@ -40,9 +40,9 @@ CATEGORIES = ["tech", "ai", "crypto"]
 
 # Every event on these Lu.ma calendars is tagged as a hackathon.
 HACKATHON_CALENDARS = [
-    {"url": "https://luma.com/londonhackathons", "name": "London Hackathons"},
+    {"url": "https://luma.com/londonhackathons", "name": "London Hackathons",
+     "include_external": True},
 ]
-HACKATHON_TITLE = re.compile(r"hackathon|hack night|build.?a.?thon", re.I)
 
 # Refuse to publish below this count for the UK region (tunable via env).
 DEFAULT_MIN_EVENTS = 100
@@ -161,14 +161,15 @@ def scrape_region(
             if not eid:  # external (non-Lu.ma) listings have no event id
                 continue
             hack_ids.add(eid)
+            if "lu.ma/" not in e.get("event_link", ""):
+                e["city"] = "London"  # outside listings give a venue name, not a city
             if eid not in luma_by_id:
                 luma_by_id[eid] = e
                 added += 1
+        for eid in hack_ids:
+            luma_by_id[eid]["hackathon_calendar"] = True
+            luma_by_id[eid]["city"] = luma_by_id[eid].get("city") or "London"
         print(f"[{region}] hackathon calendars: {len(hack_ids)} events, {added} new.")
-
-    for eid, e in luma_by_id.items():
-        is_hack = eid in hack_ids or HACKATHON_TITLE.search(e.get("title") or "")
-        e["event_type"] = "Hackathon" if is_hack else ""
 
     luma_by_id = drop_duplicates(luma_by_id)
     print(f"[{region}] {len(luma_by_id)} unique events total.")
@@ -182,11 +183,11 @@ def drop_duplicates(events: dict[str, dict]) -> dict[str, dict]:
         key = (re.sub(r"\W+", "", (e.get("title") or "").lower()), e.get("start_at"))
         kept = best.get(key)
         if kept is None or (e.get("guest_count") or 0) > (events[kept].get("guest_count") or 0):
-            if kept and events[kept].get("event_type"):
-                e["event_type"] = events[kept]["event_type"]
+            if kept and events[kept].get("hackathon_calendar"):
+                e["hackathon_calendar"] = True
             best[key] = eid
-        elif e.get("event_type"):
-            events[kept]["event_type"] = e["event_type"]
+        elif e.get("hackathon_calendar"):
+            events[kept]["hackathon_calendar"] = True
     keep = set(best.values())
     return {eid: e for eid, e in events.items() if eid in keep}
 
@@ -300,6 +301,11 @@ def run_for_region(
     print(f"[{region}] newly rule-tagged: {newly_tagged}")
 
     llm_enrich(merged, luma_by_id, now_iso)
+
+    for eid in luma_by_id:
+        rec = merged[eid]
+        rec["event_type"] = ("Hackathon" if rec.get("hackathon_calendar")
+                             else rules_tagger.tag_type(rec))
 
     # Promoted overlay (sheet), scoped by city when set.
     region_cities_lower = {c.lower() for c in cities}

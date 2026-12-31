@@ -3270,7 +3270,8 @@
       "_classified_via": "llm",
       "_llm_title": "What Good Looks Like: AI Strategy and Use Cases in Financial Services",
       "_llm_hash": "4b476de77d5545f2",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-hG0MLRA6aA2ij1m": {
       "event_id": "evt-hG0MLRA6aA2ij1m",
@@ -12419,7 +12420,8 @@
       "_classified_at": "2026-10-14T16:15:34.857132+00:00",
       "_classified_via": "llm",
       "_llm_title": "DATE TBC - Build Night London - Collabor8 x Base44",
-      "_llm_hash": "1d7ec6132d61711a"
+      "_llm_hash": "1d7ec6132d61711a",
+      "event_type": ""
     },
     "evt-opP0z6tIjzLIlmT": {
       "event_id": "evt-opP0z6tIjzLIlmT",
@@ -14660,7 +14662,8 @@
       "_classified_via": "llm",
       "_llm_title": "UK Tokenisation Summit 2026",
       "_llm_hash": "fa5f9584c4e6a830",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-Gz7BjMwPg4VroRS": {
       "event_id": "evt-Gz7BjMwPg4VroRS",
@@ -21965,7 +21968,9 @@
       "promoted": false,
       "_llm_title": "HACKCEPTION: A hack within a hack \ud83c\udf00",
       "_llm_hash": "5e502bc5fb85f9c8",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     "evt-F31Y7XIZZbXgHVG": {
       "event_id": "evt-F31Y7XIZZbXgHVG",
@@ -22171,7 +22176,8 @@
       "promoted": false,
       "_llm_title": "Deep Tech London: Neurotech Showcase",
       "_llm_hash": "80480687cf2b9891",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-DOWoXAavTDlMGTI": {
       "event_id": "evt-DOWoXAavTDlMGTI",
@@ -22946,14 +22952,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "approval_required",
-      "guest_count": 76,
+      "guest_count": 79,
       "host_name": "Startup Valley",
       "area": "",
       "address": "Ramen Space, London, United Kingdom",
       "lat": 51.5451975,
       "lng": -0.0748505,
       "is_free": false,
-      "spots_remaining": 43,
+      "spots_remaining": 40,
       "host_avatar": "https://images.lumacdn.com/avatars/ei/42eb6b39-e3b3-4f69-ae9c-c0953fa04546.png",
       "host_username": "svc",
       "calendar_name": "Startup Valley",
@@ -22974,7 +22980,8 @@
       "promoted": false,
       "_llm_title": "Startup Pitch & Networking in London",
       "_llm_hash": "cc057d9dc60b6f30",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-g4eHUqauFcQK5yL": {
       "event_id": "evt-g4eHUqauFcQK5yL",
@@ -22995,7 +23002,7 @@
       "lat": 51.525285,
       "lng": -0.08820599999999999,
       "is_free": false,
-      "spots_remaining": 160,
+      "spots_remaining": 158,
       "host_avatar": "https://images.lumacdn.com/avatars/mk/4d639a8d-f4df-420b-a98f-f45358a09f2b.png",
       "host_username": "TBDGroup",
       "calendar_name": "TBD Group",
@@ -23016,7 +23023,8 @@
       "promoted": false,
       "_llm_title": "The New Normal (TNN): The Future of...TIKTOK w/ Herculano Rodrigues",
       "_llm_hash": "25401152dc3c40a5",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-DYE2WqBvfWLEBtl": {
       "event_id": "evt-DYE2WqBvfWLEBtl",
@@ -23097,7 +23105,8 @@
       "_classified_via": "llm",
       "promoted": false,
       "_llm_title": "London 2027 Venture Capital World Summit",
-      "_llm_hash": "5106e3690729eee1"
+      "_llm_hash": "5106e3690729eee1",
+      "event_type": ""
     },
     "evt-In3DrjsHKOATDyw": {
       "event_id": "evt-In3DrjsHKOATDyw",
@@ -23136,7 +23145,8 @@
       "_classified_via": "llm",
       "promoted": false,
       "_llm_title": "PlatformCon Live Day - London",
-      "_llm_hash": "8f45f7e7ddfaf6dd"
+      "_llm_hash": "8f45f7e7ddfaf6dd",
+      "event_type": ""
     },
     "evt-aw8e5kSfspdy7tL": {
       "event_id": "evt-aw8e5kSfspdy7tL",
@@ -23177,7 +23187,8 @@
       "_classified_via": "llm",
       "promoted": false,
       "_llm_title": "Fintech Week London 2027",
-      "_llm_hash": "d07bd4020a4436c9"
+      "_llm_hash": "d07bd4020a4436c9",
+      "event_type": ""
     },
     "evt-JFEfpR5A39XK3AW": {
       "event_id": "evt-JFEfpR5A39XK3AW",
@@ -28096,7 +28107,8 @@
       "_classified_via": "llm",
       "promoted": false,
       "_llm_title": "AI and The Future of Work Summit 2026",
-      "_llm_hash": "53a530b583bd2b65"
+      "_llm_hash": "53a530b583bd2b65",
+      "event_type": ""
     },
     "evt-hU4TpjGyA7yKXkA": {
       "event_id": "evt-hU4TpjGyA7yKXkA",
@@ -28302,7 +28314,8 @@
       "promoted": false,
       "_llm_title": "ODSC AI Skills Accelerator | London",
       "_llm_hash": "37dc8377858a7433",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-cLGnsmsrGhKJ4DG": {
       "event_id": "evt-cLGnsmsrGhKJ4DG",
@@ -28342,7 +28355,8 @@
       "promoted": false,
       "_llm_title": "UK AWS Quick User Group",
       "_llm_hash": "efadc8d6155784e9",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-Ezi1JRTd3g1H7yN": {
       "event_id": "evt-Ezi1JRTd3g1H7yN",
@@ -28425,7 +28439,8 @@
       "promoted": false,
       "_llm_title": "AI Hot 100 Summit London 2027 - Europe Edition (Executive)",
       "_llm_hash": "562cf854cb9ca122",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-Vkna8CHpBDk29mL": {
       "event_id": "evt-Vkna8CHpBDk29mL",
@@ -28466,7 +28481,8 @@
       "promoted": false,
       "_llm_title": "AI Context London",
       "_llm_hash": "a30977d569e844d1",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-DIZRfzI1etnnd9D": {
       "event_id": "evt-DIZRfzI1etnnd9D",
@@ -28508,7 +28524,8 @@
       "promoted": false,
       "_llm_title": "AI for the rest of us",
       "_llm_hash": "1f6a8cded6936711",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-VzOtTxntwXOAlCZ": {
       "event_id": "evt-VzOtTxntwXOAlCZ",
@@ -28550,7 +28567,8 @@
       "promoted": false,
       "_llm_title": "The New Normal (TNN): The Future of...LAW (Kepler Wolf, Harvey.AI, and surprise guest)",
       "_llm_hash": "429a698e77d1e4c0",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-tBOtFLmjMgNamCl": {
       "event_id": "evt-tBOtFLmjMgNamCl",
@@ -31862,7 +31880,8 @@
       "_classified_via": "llm",
       "promoted": false,
       "_llm_title": "Brighton: Female Founder + Women's HealthTech Panel & Networking",
-      "_llm_hash": "f93a7234d77f5ecf"
+      "_llm_hash": "f93a7234d77f5ecf",
+      "event_type": ""
     },
     "evt-alHWwJ4gu39G6HT": {
       "event_id": "evt-alHWwJ4gu39G6HT",
@@ -32226,7 +32245,8 @@
       "_classified_via": "llm",
       "promoted": false,
       "_llm_title": "Get Into Games: Birmingham 2027",
-      "_llm_hash": "3e9bf6bcc9d662a3"
+      "_llm_hash": "3e9bf6bcc9d662a3",
+      "event_type": ""
     },
     "evt-IkqPGogghCRILBZ": {
       "event_id": "evt-IkqPGogghCRILBZ",
@@ -33408,7 +33428,8 @@
       "promoted": false,
       "_llm_title": "How to Navigate Your VC Term Sheet",
       "_llm_hash": "f181502cda17fd28",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-ycQHMzHPKdfjxIE": {
       "event_id": "evt-ycQHMzHPKdfjxIE",
@@ -33605,7 +33626,8 @@
       "promoted": false,
       "_llm_title": "Hiring, Firing & Employment Law: Navigating Employment Rights as You Scale",
       "_llm_hash": "223c70a44d6ecd13",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-syUhgDp3Tak60ne": {
       "event_id": "evt-syUhgDp3Tak60ne",
@@ -33643,7 +33665,8 @@
       "promoted": false,
       "_llm_title": "Sweat Equity: Structuring Equity for Co-Founders, Advisors & Early Team Members",
       "_llm_hash": "36838ca6cf46647f",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-6TNMH9HpTBwcRwW": {
       "event_id": "evt-6TNMH9HpTBwcRwW",
@@ -42335,7 +42358,8 @@
       "promoted": false,
       "_llm_title": "Manchester Digital Festival 2027: Talent Fair",
       "_llm_hash": "d34490673e723c60",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-twmY0Eiq8otemYe": {
       "event_id": "evt-twmY0Eiq8otemYe",
@@ -43200,7 +43224,8 @@
       "promoted": false,
       "_llm_title": "THE SUMMIT",
       "_llm_hash": "8c6b705ab9963a1b",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-8xCfkHVrfilH9Gz": {
       "event_id": "evt-8xCfkHVrfilH9Gz",
@@ -48212,7 +48237,8 @@
       "promoted": false,
       "_llm_title": "The Human Advantage - Hosted by Stacked & Planday",
       "_llm_hash": "390523bceee3142e",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-mfT3TNVkoNDDG8a": {
       "event_id": "evt-mfT3TNVkoNDDG8a",
@@ -49838,7 +49864,8 @@
       "promoted": false,
       "_llm_title": "The Exchange @ KPMG feat Christina Blacklaws. Powered by Legalfly",
       "_llm_hash": "cb47ab8ecebca084",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-IVbcQcxnXvYyYRH": {
       "event_id": "evt-IVbcQcxnXvYyYRH",
@@ -49875,7 +49902,8 @@
       "_classified": true,
       "_classified_at": "2026-10-27T10:29:51.736886+00:00",
       "_classified_via": "rules",
-      "promoted": false
+      "promoted": false,
+      "event_type": ""
     },
     "evt-YsJcNDD5M3ETyBY": {
       "event_id": "evt-YsJcNDD5M3ETyBY",
@@ -50916,7 +50944,8 @@
       "promoted": false,
       "_llm_title": "HIIdrogen NEXT - Capstone Showcase 2027",
       "_llm_hash": "0feb19bd6fae916f",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-bJJ3R8aD9Q4RqbM": {
       "event_id": "evt-bJJ3R8aD9Q4RqbM",
@@ -51868,7 +51897,8 @@
       "promoted": false,
       "_llm_title": "Manchester Digital Festival 2027: Festival Launch Breakfast - 25 years of Manchester Digital",
       "_llm_hash": "fa7b2b1a9d952d6b",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-PLG1OfMFU1ttmNu": {
       "event_id": "evt-PLG1OfMFU1ttmNu",
@@ -53942,7 +53972,8 @@
       "promoted": false,
       "_llm_title": "Manchester Digital Festival 2027: From Manchester to the World",
       "_llm_hash": "31f16de71b81aca7",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-QOPuiKqDmc9qGLu": {
       "event_id": "evt-QOPuiKqDmc9qGLu",
@@ -57355,7 +57386,8 @@
       "promoted": false,
       "_llm_title": "AI, Automation & The Future of Finance & HR",
       "_llm_hash": "18bd43c744e41765",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-zqiCdp1THJEVEUU": {
       "event_id": "evt-zqiCdp1THJEVEUU",
@@ -57875,7 +57907,8 @@
       "_classified": true,
       "_classified_at": "2026-10-31T10:53:56.085268+00:00",
       "_classified_via": "rules",
-      "promoted": false
+      "promoted": false,
+      "event_type": ""
     },
     "evt-CNTA37ZX63B8880": {
       "event_id": "evt-CNTA37ZX63B8880",
@@ -63757,7 +63790,8 @@
       "promoted": false,
       "_llm_title": "What international payments cost your business and three habits to cut it",
       "_llm_hash": "1b218cf75160c540",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-UScN9TtaoEvRwK3": {
       "event_id": "evt-UScN9TtaoEvRwK3",
@@ -64945,8 +64979,8 @@
       "title": "DIGITAL SOVEREIGNTY for Executives: Who Really Controls Your Data, AI and Risk? (Session 1)",
       "event_link": "https://lu.ma/hsb8gso0",
       "cover_link": "https://images.lumacdn.com/uploads/m7/def59b2c-dee0-4013-88cb-626f26058ebd.jpg",
-      "start_at": "2027-01-12T13:00:00.000Z",
-      "end_at": "2027-01-12T15:00:00.000Z",
+      "start_at": "2027-02-09T13:00:00.000Z",
+      "end_at": "2027-02-09T15:00:00.000Z",
       "timezone": "Europe/London",
       "city": "London",
       "country": "United Kingdom",
@@ -64979,7 +65013,8 @@
       "promoted": false,
       "_llm_title": "DIGITAL SOVEREIGNTY for Executives: Who Really Controls Your Data, AI and Risk? (Session 1)",
       "_llm_hash": "2e8123808a1b9f7e",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-PGWwGT29Y78lgsA": {
       "event_id": "evt-PGWwGT29Y78lgsA",
@@ -65817,7 +65852,8 @@
       "promoted": false,
       "_llm_title": "In-House Legal Leaders: A Private Dinner at The Wilderness",
       "_llm_hash": "299ec9b4e7445ded",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-FmN0jR295SfNxJd": {
       "event_id": "evt-FmN0jR295SfNxJd",
@@ -66657,7 +66693,8 @@
       "promoted": false,
       "_llm_title": "GeoCyclone: Subsea Security - Risks Beneath The Surface",
       "_llm_hash": "ab6faa28c5dd4b79",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-8MKH5TRSAzdLiCI": {
       "event_id": "evt-8MKH5TRSAzdLiCI",
@@ -67333,7 +67370,8 @@
       "promoted": false,
       "_llm_title": "Private CRO Gala: House of Lords",
       "_llm_hash": "23267625749b700d",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-o3lmOpphMFhMzT2": {
       "event_id": "evt-o3lmOpphMFhMzT2",
@@ -67376,7 +67414,8 @@
       "promoted": false,
       "_llm_title": "\ud83d\udc99 She Leads Tech Build - In Person: Build Your First AI-Powered React App",
       "_llm_hash": "c31614e687108228",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-4BZBlBqT14KTtVV": {
       "event_id": "evt-4BZBlBqT14KTtVV",
@@ -68417,7 +68456,8 @@
       "promoted": false,
       "_llm_title": "NYC Pitch Night (w/ The AI Collective)",
       "_llm_hash": "871ba4fcb441f65d",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-ZictTn2VzKsvK4B": {
       "event_id": "evt-ZictTn2VzKsvK4B",
@@ -70080,7 +70120,8 @@
       "promoted": false,
       "_llm_title": "Founders Meetup - London",
       "_llm_hash": "8436935c2c9b0d79",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-ZNWQIXmGTRxaIES": {
       "event_id": "evt-ZNWQIXmGTRxaIES",
@@ -72375,7 +72416,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 28,
+      "guest_count": 29,
       "host_name": "Georgina Miles",
       "area": "",
       "address": "Doggett's Coat and Badge, London, United Kingdom",
@@ -72401,7 +72442,8 @@
       "promoted": false,
       "_llm_title": "Runway by Sifted V",
       "_llm_hash": "84b14eee0bf918d0",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-Ad3qOsmHEldSBeX": {
       "event_id": "evt-Ad3qOsmHEldSBeX",
@@ -74548,7 +74590,9 @@
       "promoted": false,
       "_llm_title": "Claude Code for Senior B2B Marketers: Claude Community x B2B Unplugged",
       "_llm_hash": "a1112b99f11b5e1e",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     "evt-NHHwGLn80OPrl2R": {
       "event_id": "evt-NHHwGLn80OPrl2R",
@@ -76389,7 +76433,8 @@
       "promoted": false,
       "_llm_title": "Founders & AI: How to Build an AI Startup That Big Tech Can\u2019t Kill",
       "_llm_hash": "39e7a574836b90c8",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-qKWJ8PVC5d95jyj": {
       "event_id": "evt-qKWJ8PVC5d95jyj",
@@ -76512,7 +76557,8 @@
       "promoted": false,
       "_llm_title": "DevFest London 2026",
       "_llm_hash": "71f517f5d4790367",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-ERsSDgKPHcqAByg": {
       "event_id": "evt-ERsSDgKPHcqAByg",
@@ -76553,7 +76599,8 @@
       "promoted": false,
       "_llm_title": "AI x Design: Make It Showcase II",
       "_llm_hash": "da6baa4f5ac9c62f",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-MCbFMelAgJ8FRV0": {
       "event_id": "evt-MCbFMelAgJ8FRV0",
@@ -77865,7 +77912,8 @@
       "promoted": false,
       "_llm_title": "AI Builders London - AI Software Factory Edition - Feb 18",
       "_llm_hash": "6d2897f64251cf8d",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-gDNf2w8cF72hl5H": {
       "event_id": "evt-gDNf2w8cF72hl5H",
@@ -78689,7 +78737,8 @@
       "promoted": false,
       "_llm_title": "Female Founders Raise 2027",
       "_llm_hash": "7f8fbe453b32a8bf",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-X0NT72dHprZFFKd": {
       "event_id": "evt-X0NT72dHprZFFKd",
@@ -79073,7 +79122,8 @@
       "_classified": true,
       "_classified_at": "2026-11-14T12:07:50.608673+00:00",
       "_classified_via": "rules",
-      "promoted": false
+      "promoted": false,
+      "event_type": ""
     },
     "evt-KSlj17mwStZVHLx": {
       "event_id": "evt-KSlj17mwStZVHLx",
@@ -79500,7 +79550,8 @@
       "promoted": false,
       "_llm_title": "Digital Sovereignty Series: AI Resilience: 007 A Licence To Respond",
       "_llm_hash": "82cc5dac73e90eed",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-hyyn7GqT0HNmZms": {
       "event_id": "evt-hyyn7GqT0HNmZms",
@@ -80305,7 +80356,8 @@
       "promoted": false,
       "_llm_title": "Startup Pitch & Networking in London",
       "_llm_hash": "b025f98940e355e9",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-CBrsXNR1qnzFFHs": {
       "event_id": "evt-CBrsXNR1qnzFFHs",
@@ -80560,7 +80612,8 @@
       "promoted": false,
       "_llm_title": "The Price of Quill & Ink",
       "_llm_hash": "c954368b04eae4bd",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-5K6GtGFNa83RH3B": {
       "event_id": "evt-5K6GtGFNa83RH3B",
@@ -81126,7 +81179,8 @@
       "promoted": false,
       "_llm_title": "Reinventing a Sustainable Future: Breakthrough Material Technologies to New Business Models",
       "_llm_hash": "8afbb55f9ed7c17e",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-b0NBKAbtvA8ajGj": {
       "event_id": "evt-b0NBKAbtvA8ajGj",
@@ -81168,7 +81222,8 @@
       "promoted": false,
       "_llm_title": "AI Agents vs. Human Oversight: who will win in the workplace?",
       "_llm_hash": "710eabedb582a20b",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-HTt6W1juNl3gs0z": {
       "event_id": "evt-HTt6W1juNl3gs0z",
@@ -82116,7 +82171,8 @@
       "promoted": false,
       "_llm_title": "The Game Hive - Manchester",
       "_llm_hash": "d5a3f7b915e06029",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-fNYjaBr6XSY6zJO": {
       "event_id": "evt-fNYjaBr6XSY6zJO",
@@ -83044,7 +83100,9 @@
       "promoted": false,
       "_llm_title": "Campaign Lab Winter Hack Night!",
       "_llm_hash": "ec6d3affc652d816",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     "evt-LmbMDyM58Q80VmM": {
       "event_id": "evt-LmbMDyM58Q80VmM",
@@ -85000,7 +85058,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 78,
+      "guest_count": 82,
       "host_name": "Rachel Macnaghten",
       "area": "",
       "address": "London, United Kingdom",
@@ -85026,7 +85084,8 @@
       "promoted": false,
       "_llm_title": "TRD: London Startups Operator RunClub & Social",
       "_llm_hash": "cd36de60132a88ca",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-OHii2TGH9sY3KsN": {
       "event_id": "evt-OHii2TGH9sY3KsN",
@@ -85066,7 +85125,8 @@
       "promoted": false,
       "_llm_title": "Women+ Tech Leaders Summit 2027",
       "_llm_hash": "b50d75358c4190b8",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-ErmTXmso5GczsG7": {
       "event_id": "evt-ErmTXmso5GczsG7",
@@ -85606,7 +85666,8 @@
       "promoted": false,
       "_llm_title": "\ud83e\udd9e Monthly OpenClaw Meetup @ Nesta | FIDU",
       "_llm_hash": "3c5003e91cc47825",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-jhv7Txtssjd8xI1": {
       "event_id": "evt-jhv7Txtssjd8xI1",
@@ -85647,7 +85708,8 @@
       "promoted": false,
       "_llm_title": "Crosstide AI: Who Does What Now?",
       "_llm_hash": "33fbbf385a7777be",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-EnEVxKFzG2DBbV1": {
       "event_id": "evt-EnEVxKFzG2DBbV1",
@@ -85687,7 +85749,8 @@
       "promoted": false,
       "_llm_title": "Pre-Seed to Series A Founders Dinner",
       "_llm_hash": "a836e00306c9fc1c",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-BcKBTo6VK3EsfiT": {
       "event_id": "evt-BcKBTo6VK3EsfiT",
@@ -86573,7 +86636,7 @@
       "event_id": "evt-nMTRqg8TiHnRBk3",
       "title": "STIQ ROBOTICS evening networking event (#13)",
       "event_link": "https://lu.ma/nfm9liov",
-      "cover_link": "https://images.lumacdn.com/uploads/7f/cf7d52fd-51ae-4a62-96fe-0598766204a5.jpg",
+      "cover_link": "https://images.lumacdn.com/uploads/c0/be3ca1dd-7367-4d28-97d9-a78996dc3089.jpg",
       "start_at": "2027-06-10T16:30:00.000Z",
       "end_at": "2027-06-10T20:00:00.000Z",
       "timezone": "Europe/London",
@@ -86604,7 +86667,8 @@
       "_classified": true,
       "_classified_at": "2026-11-19T14:22:36.914855+00:00",
       "_classified_via": "rules",
-      "promoted": false
+      "promoted": false,
+      "event_type": ""
     },
     "evt-m4zrEtbbRSRBoxF": {
       "event_id": "evt-m4zrEtbbRSRBoxF",
@@ -88075,7 +88139,9 @@
       "promoted": false,
       "_llm_title": "House London! #4 | Data Hackathon",
       "_llm_hash": "43398f97fa9e203d",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     "evt-OvJgUA5QFDj0iA4": {
       "event_id": "evt-OvJgUA5QFDj0iA4",
@@ -89372,7 +89438,8 @@
       "promoted": false,
       "_llm_title": "PQC for Business: Building Your Organisation\u2019s Quantum-Security Strategy",
       "_llm_hash": "9cad7b7b2444ba53",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-t6EnsJC1IfTfn8B": {
       "event_id": "evt-t6EnsJC1IfTfn8B",
@@ -89665,7 +89732,8 @@
       "promoted": false,
       "_llm_title": "AI Builders London - Jan 20",
       "_llm_hash": "0edd15a0f4cd162b",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-Hqc8BTbRLZssVFF": {
       "event_id": "evt-Hqc8BTbRLZssVFF",
@@ -89909,7 +89977,8 @@
       "promoted": false,
       "_llm_title": "Britain's Got Startups: Leeds Startup & Scale-up Networking Breakfast",
       "_llm_hash": "28e15a19d5e7a32b",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-jWCaRlqR7nrUf4T": {
       "event_id": "evt-jWCaRlqR7nrUf4T",
@@ -89949,7 +90018,8 @@
       "promoted": false,
       "_llm_title": "Britain's Got Startups: Newcastle Startup & Scale-up Networking Drinks",
       "_llm_hash": "61d335ea6e5be97e",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-QZJa4GrMvonhbr0": {
       "event_id": "evt-QZJa4GrMvonhbr0",
@@ -89989,7 +90059,8 @@
       "promoted": false,
       "_llm_title": "Britain's Got Startups: Liverpool Startup & Scale-up Networking Breakfast",
       "_llm_hash": "b051cc5c0a78f44f",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-LNNJfBY5zzACh81": {
       "event_id": "evt-LNNJfBY5zzACh81",
@@ -90029,7 +90100,8 @@
       "promoted": false,
       "_llm_title": "Britain's Got Startups: Birmingham Startup & Scale-up Networking Drinks",
       "_llm_hash": "bfd930f2fb3ce55c",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-p9MlLSmOkYGDM2B": {
       "event_id": "evt-p9MlLSmOkYGDM2B",
@@ -90069,7 +90141,8 @@
       "promoted": false,
       "_llm_title": "Britain's Got Startups: Nottingham Startup & Scale-up Networking Breakfast",
       "_llm_hash": "0be6504cd054f12c",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-bAa0IH92Sj1xwcJ": {
       "event_id": "evt-bAa0IH92Sj1xwcJ",
@@ -90109,7 +90182,8 @@
       "promoted": false,
       "_llm_title": "Britain's Got Startups: Plymouth Startup & Scale-up Networking Breakfast",
       "_llm_hash": "d08ee7d66df10d34",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-2WbrqON1c9tsQME": {
       "event_id": "evt-2WbrqON1c9tsQME",
@@ -90149,7 +90223,8 @@
       "promoted": false,
       "_llm_title": "Britain's Got Startups: Swansea Startup & Scale-up Networking Breakfast",
       "_llm_hash": "298662163644e0d5",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-y3CtiLuJOS7hfgk": {
       "event_id": "evt-y3CtiLuJOS7hfgk",
@@ -90189,7 +90264,8 @@
       "promoted": false,
       "_llm_title": "Britain's Got Startups: Wrexham Startup & Scale-up Networking Drinks",
       "_llm_hash": "b02fd9607b534e16",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-vWKR6viqfmLUPOi": {
       "event_id": "evt-vWKR6viqfmLUPOi",
@@ -90229,7 +90305,8 @@
       "promoted": false,
       "_llm_title": "Britain's Got Startups: Aberdeen Startup & Scale-up Networking Breakfast",
       "_llm_hash": "9d65b590e2a9b0be",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-k7ZMac4DBQCuAhN": {
       "event_id": "evt-k7ZMac4DBQCuAhN",
@@ -90269,7 +90346,8 @@
       "promoted": false,
       "_llm_title": "Britain's Got Startups: Dundee Startup & Scale-up Networking Drinks",
       "_llm_hash": "e9a05e77a140d6db",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-csFLCBxrtdGktD9": {
       "event_id": "evt-csFLCBxrtdGktD9",
@@ -90309,7 +90387,8 @@
       "promoted": false,
       "_llm_title": "Britain's Got Startups: Edinburgh Startup & Scale-up Networking Breakfast",
       "_llm_hash": "46b3159bc464e3af",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-YAGzfjn0VPOXuCg": {
       "event_id": "evt-YAGzfjn0VPOXuCg",
@@ -90349,7 +90428,8 @@
       "promoted": false,
       "_llm_title": "Britain's Got Startups: Bath Startup & Scale-up Networking Drinks",
       "_llm_hash": "1955f6230e00eaae",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-TFqVxSgWqCh46wD": {
       "event_id": "evt-TFqVxSgWqCh46wD",
@@ -90389,7 +90469,8 @@
       "promoted": false,
       "_llm_title": "Britain's Got Startups: Brighton Startup & Scale-up Networking Breakfast",
       "_llm_hash": "501976a6882e0233",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-8JoHj5McoVxopVj": {
       "event_id": "evt-8JoHj5McoVxopVj",
@@ -90429,7 +90510,8 @@
       "promoted": false,
       "_llm_title": "Britain's Got Startups: Cambridge Startup & Scale-up Networking Drinks",
       "_llm_hash": "80591dc8b259801a",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-0HH2P491mxnwT8k": {
       "event_id": "evt-0HH2P491mxnwT8k",
@@ -90469,7 +90551,8 @@
       "promoted": false,
       "_llm_title": "Britain's Got Startups: Norwich Startup & Scale-up Networking Breakfast",
       "_llm_hash": "3c9db71bb25058b6",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-hFKFLCLCz2FFVIU": {
       "event_id": "evt-hFKFLCLCz2FFVIU",
@@ -90508,7 +90591,8 @@
       "promoted": false,
       "_llm_title": "Britain's Got Startups: Northern Showcase",
       "_llm_hash": "d2d9f4f82f18e61f",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-TCMIkT5zIBKFJb3": {
       "event_id": "evt-TCMIkT5zIBKFJb3",
@@ -90543,7 +90627,8 @@
       "_classified": true,
       "_classified_at": "2026-11-21T13:26:10.102456+00:00",
       "_classified_via": "rules",
-      "promoted": false
+      "promoted": false,
+      "event_type": ""
     },
     "evt-8vwopKpZAyiighh": {
       "event_id": "evt-8vwopKpZAyiighh",
@@ -90578,7 +90663,8 @@
       "_classified": true,
       "_classified_at": "2026-11-21T13:26:10.102456+00:00",
       "_classified_via": "rules",
-      "promoted": false
+      "promoted": false,
+      "event_type": ""
     },
     "evt-aq6vFU4pGzhRzGv": {
       "event_id": "evt-aq6vFU4pGzhRzGv",
@@ -90613,7 +90699,8 @@
       "_classified": true,
       "_classified_at": "2026-11-21T13:26:10.102456+00:00",
       "_classified_via": "rules",
-      "promoted": false
+      "promoted": false,
+      "event_type": ""
     },
     "evt-hQYJGRYDzkKiRf5": {
       "event_id": "evt-hQYJGRYDzkKiRf5",
@@ -90648,7 +90735,8 @@
       "_classified": true,
       "_classified_at": "2026-11-21T13:26:10.102456+00:00",
       "_classified_via": "rules",
-      "promoted": false
+      "promoted": false,
+      "event_type": ""
     },
     "evt-WW2H0yw4wZanzl4": {
       "event_id": "evt-WW2H0yw4wZanzl4",
@@ -91144,7 +91232,8 @@
       "promoted": false,
       "_llm_title": "AI Work & Skills Forum Executive Roundtable: North west",
       "_llm_hash": "b9a47879ad15c3f8",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-JUcqkT7kGgvIS7Y": {
       "event_id": "evt-JUcqkT7kGgvIS7Y",
@@ -92199,7 +92288,8 @@
       "promoted": false,
       "_llm_title": "Deep Tech Coffee",
       "_llm_hash": "722238583cb3bad3",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-4CeFu5HAifezKIE": {
       "event_id": "evt-4CeFu5HAifezKIE",
@@ -92683,7 +92773,8 @@
       "promoted": false,
       "_llm_title": "London Security Engineer Meetup January 12th!",
       "_llm_hash": "2d9265fc671419af",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-zoVXICARIvIDTL2": {
       "event_id": "evt-zoVXICARIvIDTL2",
@@ -92935,26 +93026,26 @@
       "title": "Builders After Hours: Replit \u00d7 OpenAI",
       "event_link": "https://lu.ma/replit-openai-builders-after-hours",
       "cover_link": "https://images.lumacdn.com/api-uploads/4i/8d802c80-4be6-454c-b7bd-cfd4aa5bf101.png",
-      "start_at": "2027-01-26T18:00:00.000Z",
-      "end_at": "2027-01-26T21:00:00.000Z",
+      "start_at": "2027-01-28T18:00:00.000Z",
+      "end_at": "2027-01-28T21:00:00.000Z",
       "timezone": "Europe/London",
-      "city": "London",
-      "country": "United Kingdom",
-      "mode": "in_person",
-      "status": "approval_required",
+      "city": "",
+      "country": "",
+      "mode": "online",
+      "status": "open",
       "guest_count": 0,
-      "host_name": "Raouf Chebri",
+      "host_name": "London Hackathons",
       "area": "",
-      "address": "Fora - York House, London, United Kingdom",
-      "lat": 51.5309015,
-      "lng": -0.11730720000000001,
-      "is_free": true,
+      "address": "King\u2019s Cross, London (venue TBC)",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
       "spots_remaining": null,
-      "host_avatar": "https://images.lumacdn.com/avatars/rp/07280da3-b83e-4026-b79f-f3a273d2df87",
-      "host_username": "raoufchebri",
-      "calendar_name": "Replit",
-      "scraped_for_city": "london",
-      "scraped_via_slug": "ai",
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
       "audiences": [
         "operators",
         "founders"
@@ -92970,7 +93061,9 @@
       "promoted": false,
       "_llm_title": "Builders After Hours: Replit \u00d7 OpenAI",
       "_llm_hash": "298479e969d9fc27",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     "evt-J9Fau8fv2HnxHeI": {
       "event_id": "evt-J9Fau8fv2HnxHeI",
@@ -94265,7 +94358,8 @@
       "promoted": false,
       "_llm_title": "CMO Roundtable | From Challenger to Champion: How FinTechs Build Trust, Resilience and Reputation for the Next Stage of Growth",
       "_llm_hash": "124c66a8bca0e19a",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-GpsbVNEB0rpswd3": {
       "event_id": "evt-GpsbVNEB0rpswd3",
@@ -94303,7 +94397,8 @@
       "promoted": false,
       "_llm_title": "Cool Under Pressure: A data centre Tech Day with Altnets, HellermannTyton, Cannon and Gripple.",
       "_llm_hash": "ff98e3dbaf254945",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-9cCSd9iCpIv6z94": {
       "event_id": "evt-9cCSd9iCpIv6z94",
@@ -94634,7 +94729,8 @@
       "promoted": false,
       "_llm_title": "AI For AHPs Career Workshops",
       "_llm_hash": "a859418b3fd3acbd",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-e6ZytqUhtH6Ekpr": {
       "event_id": "evt-e6ZytqUhtH6Ekpr",
@@ -94674,7 +94770,8 @@
       "promoted": false,
       "_llm_title": "Out of Range: AI workshop for Reward",
       "_llm_hash": "cb48baac261d2597",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-3uwfntu7TCWYBqc": {
       "event_id": "evt-3uwfntu7TCWYBqc",
@@ -94759,7 +94856,8 @@
       "promoted": false,
       "_llm_title": "London Blockchain: Institutional Investment Summit",
       "_llm_hash": "7732972a7107717f",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-5jneFJzpiBtibO2": {
       "event_id": "evt-5jneFJzpiBtibO2",
@@ -95606,7 +95704,8 @@
       "promoted": false,
       "_llm_title": "Angels Den: DDQ Hot Room - FinTech",
       "_llm_hash": "f77b49ed028fe7fa",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-vfCR9IKzN7zen61": {
       "event_id": "evt-vfCR9IKzN7zen61",
@@ -95645,7 +95744,8 @@
       "promoted": false,
       "_llm_title": "The Secret After Party \u2014 Reverse Network Meet",
       "_llm_hash": "64d4e6fb25b36b87",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-jnCUltBRSMtQRmO": {
       "event_id": "evt-jnCUltBRSMtQRmO",
@@ -95683,7 +95783,8 @@
       "promoted": false,
       "_llm_title": "LegalTech Talent Fair | London \u2014 DealTechno \u00d7 BARBRI",
       "_llm_hash": "5f5e3cea8354e3fa",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-68eAafhhcB3hhMc": {
       "event_id": "evt-68eAafhhcB3hhMc",
@@ -95763,7 +95864,8 @@
       "promoted": false,
       "_llm_title": "Startup Pitch & Networking in London",
       "_llm_hash": "9930d573e68ebea8",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-9TnACYeI5IRxCPr": {
       "event_id": "evt-9TnACYeI5IRxCPr",
@@ -96010,7 +96112,9 @@
       "promoted": false,
       "_llm_title": "From Spreadsheets to Agents: A Finance Leaders' Hackathon",
       "_llm_hash": "734b87142e0194c4",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     "evt-BxLSAvwfAZI41Wd": {
       "event_id": "evt-BxLSAvwfAZI41Wd",
@@ -96093,7 +96197,8 @@
       "promoted": false,
       "_llm_title": "[London] The Future of AI-Native Software Engineering: Community Meetup",
       "_llm_hash": "eea8ac7e3b58d961",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-mbddjnBIC45FRYJ": {
       "event_id": "evt-mbddjnBIC45FRYJ",
@@ -96130,7 +96235,8 @@
       "_classified": true,
       "_classified_at": "2026-11-26T15:06:19.059218+00:00",
       "_classified_via": "rules",
-      "promoted": false
+      "promoted": false,
+      "event_type": ""
     },
     "evt-Kq5T8tOjyxvdJHn": {
       "event_id": "evt-Kq5T8tOjyxvdJHn",
@@ -96249,7 +96355,8 @@
       "promoted": false,
       "_llm_title": "MD Tech Leader Talks 27: Scaling whilst driving efficiency",
       "_llm_hash": "f9947a5f0acc49e6",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-R9zCwHBqXL77np3": {
       "event_id": "evt-R9zCwHBqXL77np3",
@@ -96908,7 +97015,7 @@
       "lat": 51.500828,
       "lng": -0.0008943999999999998,
       "is_free": false,
-      "spots_remaining": 1488,
+      "spots_remaining": 1487,
       "host_avatar": "https://images.lumacdn.com/uploads/9f/4134ebe3-1bbf-48d4-a810-09603a877c8f.png",
       "host_username": "woi",
       "calendar_name": "Wave of Innovation",
@@ -96924,7 +97031,8 @@
       "_classified": true,
       "_classified_at": "2026-11-27T14:58:31.620783+00:00",
       "_classified_via": "rules",
-      "promoted": false
+      "promoted": false,
+      "event_type": ""
     },
     "evt-179XewYxg5WTe2K": {
       "event_id": "evt-179XewYxg5WTe2K",
@@ -97124,7 +97232,8 @@
       "promoted": false,
       "_llm_title": "Silicon Mingle Manchester: January Mingle",
       "_llm_hash": "726b3d340b650726",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-DabgDiIY1HfOnaL": {
       "event_id": "evt-DabgDiIY1HfOnaL",
@@ -97729,7 +97838,8 @@
       "promoted": false,
       "_llm_title": "Curious Women in AI",
       "_llm_hash": "4da3e7851056b3db",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-WaGuHmmEH9HjVqG": {
       "event_id": "evt-WaGuHmmEH9HjVqG",
@@ -98039,7 +98149,8 @@
       "promoted": false,
       "_llm_title": "UK Expansion Readiness Assessment (101)",
       "_llm_hash": "26dba774e914b611",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-8vdBDq8Oi7tUalI": {
       "event_id": "evt-8vdBDq8Oi7tUalI",
@@ -98077,7 +98188,8 @@
       "promoted": false,
       "_llm_title": "UK Expansion Readiness Assessment (101)",
       "_llm_hash": "26dba774e914b611",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-w1w0nvQRDpPVywX": {
       "event_id": "evt-w1w0nvQRDpPVywX",
@@ -98487,7 +98599,8 @@
       "promoted": false,
       "_llm_title": "Work Smarter with AI: Practical Automation for Founders",
       "_llm_hash": "5e14c942d32988e5",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-GYPKDfh6Ffq6pyK": {
       "event_id": "evt-GYPKDfh6Ffq6pyK",
@@ -99044,7 +99157,8 @@
       "promoted": false,
       "_llm_title": "Rooftop Business Networking London | Founders, Finance & Tech Professionals",
       "_llm_hash": "135a57e3bf7d8bc8",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-GetZm3lc7J4GQC6": {
       "event_id": "evt-GetZm3lc7J4GQC6",
@@ -99086,7 +99200,8 @@
       "promoted": false,
       "_llm_title": "Startup Funding & Networking: VCs, Angels & Founders",
       "_llm_hash": "01b3aa23fb0609d7",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-Cqmn42H7rihjrif": {
       "event_id": "evt-Cqmn42H7rihjrif",
@@ -99100,14 +99215,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "approval_required",
-      "guest_count": 39,
+      "guest_count": 38,
       "host_name": "Lychee",
       "area": "",
       "address": "London, United Kingdom",
       "lat": 51.49306527039448,
       "lng": -0.12999935802784535,
       "is_free": true,
-      "spots_remaining": 111,
+      "spots_remaining": 112,
       "host_avatar": "https://images.lumacdn.com/uploads/nd/295730e8-8975-4e09-882d-69a39f16d696.png",
       "host_username": "joinlychee",
       "calendar_name": "Lychee",
@@ -99125,7 +99240,8 @@
       "promoted": false,
       "_llm_title": "Lychee's Startup Games Night",
       "_llm_hash": "1ae7d3c3955e5510",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-bWH2EFrQvV8msYI": {
       "event_id": "evt-bWH2EFrQvV8msYI",
@@ -99165,7 +99281,8 @@
       "promoted": false,
       "_llm_title": "CNI SEC 2027 - The Critical Summit for Critical Infrastructure",
       "_llm_hash": "b897c93404a98d57",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-xVARNFRuHJdKbk7": {
       "event_id": "evt-xVARNFRuHJdKbk7",
@@ -99241,7 +99358,8 @@
       "promoted": false,
       "_llm_title": "Runway by Sifted VI",
       "_llm_hash": "f031a030ecf428ba",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-qsLafqTvqdJz2m8": {
       "event_id": "evt-qsLafqTvqdJz2m8",
@@ -99698,7 +99816,9 @@
       "promoted": false,
       "_llm_title": "AI GTM Hackathon - London",
       "_llm_hash": "764a9f74993b03a7",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     "evt-6QPUKnkDpOk6l00": {
       "event_id": "evt-6QPUKnkDpOk6l00",
@@ -99735,7 +99855,8 @@
       "_classified": true,
       "_classified_at": "2026-11-30T16:50:25.237415+00:00",
       "_classified_via": "rules",
-      "promoted": false
+      "promoted": false,
+      "event_type": ""
     },
     "evt-nztwmY6cKhFx3T9": {
       "event_id": "evt-nztwmY6cKhFx3T9",
@@ -100458,7 +100579,8 @@
       "promoted": false,
       "_llm_title": "Rare Grind",
       "_llm_hash": "123caaca11c579a0",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-A06KYRK0lvTlNG2": {
       "event_id": "evt-A06KYRK0lvTlNG2",
@@ -100498,7 +100620,8 @@
       "promoted": false,
       "_llm_title": "TRD: London Startups Operator RunClub & Social",
       "_llm_hash": "cd36de60132a88ca",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-4aLcfwf5EuqD9Ma": {
       "event_id": "evt-4aLcfwf5EuqD9Ma",
@@ -100574,7 +100697,8 @@
       "promoted": false,
       "_llm_title": "Future Founders Hackathon",
       "_llm_hash": "e1aeef7c953ca701",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": "Hackathon"
     },
     "evt-W5JIoiN4O1V0GWg": {
       "event_id": "evt-W5JIoiN4O1V0GWg",
@@ -100615,7 +100739,8 @@
       "promoted": false,
       "_llm_title": "Defence Tech Drinks",
       "_llm_hash": "63497cfa79637a99",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-6CvmMMdAX4MwIx2": {
       "event_id": "evt-6CvmMMdAX4MwIx2",
@@ -101192,7 +101317,8 @@
       "promoted": false,
       "_llm_title": "Codility x Riviera | Hiring Engineers in the Age of AI | Roundtable & Dinner",
       "_llm_hash": "40c9a6ed5d952bd6",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-yrA6wwB6vRl2uMb": {
       "event_id": "evt-yrA6wwB6vRl2uMb",
@@ -101233,7 +101359,8 @@
       "promoted": false,
       "_llm_title": "Age of AI Europe",
       "_llm_hash": "62c0fdc04c131ce1",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-XNmxnhG3KLefoXV": {
       "event_id": "evt-XNmxnhG3KLefoXV",
@@ -101254,7 +101381,7 @@
       "lat": 51.521965599999994,
       "lng": -0.0848193,
       "is_free": true,
-      "spots_remaining": 201,
+      "spots_remaining": 199,
       "host_avatar": "https://images.lumacdn.com/avatars/9t/0721ce93-7c1d-46df-a972-13609a432060.jpg",
       "host_username": "deeptechfutures",
       "calendar_name": "deeptech futures",
@@ -101276,7 +101403,8 @@
       "promoted": false,
       "_llm_title": "Risk in an Uncertain World: AI, Modelling and Decision-Making",
       "_llm_hash": "89d3f9928777d4f5",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-EuyjZGUBVqagOZS": {
       "event_id": "evt-EuyjZGUBVqagOZS",
@@ -101358,7 +101486,8 @@
       "promoted": false,
       "_llm_title": "CyberLab BreakFast Club - January 2027",
       "_llm_hash": "78dc00e3f48fdbbc",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-C1hOpdZXZwWmP5K": {
       "event_id": "evt-C1hOpdZXZwWmP5K",
@@ -101527,7 +101656,8 @@
       "promoted": false,
       "_llm_title": "Demo Night Bristol",
       "_llm_hash": "6881299c9782e0e0",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-X98dEgoB5lqIALf": {
       "event_id": "evt-X98dEgoB5lqIALf",
@@ -102202,7 +102332,8 @@
       "promoted": false,
       "_llm_title": "LocalGov Drupal Connect: London",
       "_llm_hash": "80e54655a6f9c5ba",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-WNPxZFxLdTPMPr3": {
       "event_id": "evt-WNPxZFxLdTPMPr3",
@@ -102384,7 +102515,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 41,
+      "guest_count": 43,
       "host_name": "Charlie Herne",
       "area": "",
       "address": "Olympia, London, United Kingdom",
@@ -102412,7 +102543,8 @@
       "promoted": false,
       "_llm_title": "TechEx Global 2027",
       "_llm_hash": "52fba70f3bdcf959",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-VeUn8nv0N1SxyFv": {
       "event_id": "evt-VeUn8nv0N1SxyFv",
@@ -102533,7 +102665,8 @@
       "promoted": false,
       "_llm_title": "Founders Meetup Edinburgh - January 2027",
       "_llm_hash": "52c965e552cd6867",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-zOOJIFmncsQUsi6": {
       "event_id": "evt-zOOJIFmncsQUsi6",
@@ -102614,7 +102747,8 @@
       "promoted": false,
       "_llm_title": "Vibin' Out Mornin' | AI Collective - Stamford | w/ The AI Collective",
       "_llm_hash": "7f1933fa839fe41a",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-5KEJeBsN7VNqxpi": {
       "event_id": "evt-5KEJeBsN7VNqxpi",
@@ -102931,7 +103065,8 @@
       "promoted": false,
       "_llm_title": "London | Marketing Engineering Meetup",
       "_llm_hash": "48dd30fe8326e2c1",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-ZCjWRIikaZ2BlmV": {
       "event_id": "evt-ZCjWRIikaZ2BlmV",
@@ -102969,7 +103104,8 @@
       "promoted": false,
       "_llm_title": "The BETT After Party by Magma Maths",
       "_llm_hash": "f998f45f9e7e6ea7",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-McF6t3RD3xPJPOi": {
       "event_id": "evt-McF6t3RD3xPJPOi",
@@ -102990,7 +103126,7 @@
       "lat": 51.539141799999996,
       "lng": -0.1422011,
       "is_free": true,
-      "spots_remaining": 58,
+      "spots_remaining": 57,
       "host_avatar": "https://images.lumacdn.com/avatars/u3/70df3ffb-a23f-4747-91d4-f2182821feda.jpg",
       "host_username": "Orbit-Socials",
       "calendar_name": "Orbit Socials",
@@ -103009,7 +103145,8 @@
       "promoted": false,
       "_llm_title": "London Orbit - Orbit Socials",
       "_llm_hash": "0c9e322c3d1d56f8",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-94L9ME4tf8n92fC": {
       "event_id": "evt-94L9ME4tf8n92fC",
@@ -103250,7 +103387,8 @@
       "promoted": false,
       "_llm_title": "Book launch party: Reimagining Education in the age of AI",
       "_llm_hash": "c79f994ccfcd33cb",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-FStwgNldCD7dHv5": {
       "event_id": "evt-FStwgNldCD7dHv5",
@@ -103371,7 +103509,8 @@
       "promoted": false,
       "_llm_title": "Perfecting the art of the pitch",
       "_llm_hash": "dccfdf513731fdac",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-DyFhWWo2mEFSiou": {
       "event_id": "evt-DyFhWWo2mEFSiou",
@@ -103409,7 +103548,8 @@
       "promoted": false,
       "_llm_title": "From founder to team leader",
       "_llm_hash": "5bcc2e0c843c5a1b",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-EulWGo87qPk4EYD": {
       "event_id": "evt-EulWGo87qPk4EYD",
@@ -103447,7 +103587,8 @@
       "promoted": false,
       "_llm_title": "First customers, real traction: how to win them and prove it",
       "_llm_hash": "7fb45041d24d8695",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-ar6MyZiiV5AfPun": {
       "event_id": "evt-ar6MyZiiV5AfPun",
@@ -103487,7 +103628,8 @@
       "promoted": false,
       "_llm_title": "AI and Education (w/ The AI Collective)",
       "_llm_hash": "6302a7aaecff22c9",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-GMPJKjpY1TpmEiz": {
       "event_id": "evt-GMPJKjpY1TpmEiz",
@@ -103530,7 +103672,8 @@
       "promoted": false,
       "_llm_title": "AI Barcelona Community Virtual Gathering 2027 (w/ The AI Collective)",
       "_llm_hash": "0a794a85d23d0d5f",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-3OQEzDtKjdowEq7": {
       "event_id": "evt-3OQEzDtKjdowEq7",
@@ -103839,7 +103982,9 @@
       "promoted": false,
       "_llm_title": "Dev Grind",
       "_llm_hash": "307fea8d9c90995c",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     "evt-319lXaASPAARvl4": {
       "event_id": "evt-319lXaASPAARvl4",
@@ -103879,7 +104024,8 @@
       "promoted": false,
       "_llm_title": "January Meetup",
       "_llm_hash": "063949caaa242877",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-tk03THJejoWGb4l": {
       "event_id": "evt-tk03THJejoWGb4l",
@@ -104169,7 +104315,8 @@
       "promoted": false,
       "_llm_title": "The End of the World Is Optional: What you can learn, decide and do to shape a good AI future",
       "_llm_hash": "45fb7d1b51b44317",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-Ewkm38AGUDjmIT5": {
       "event_id": "evt-Ewkm38AGUDjmIT5",
@@ -104533,7 +104680,8 @@
       "promoted": false,
       "_llm_title": "IGNITE Idea Generation Workshop",
       "_llm_hash": "c51e060f406ba690",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-5pHPa9axACJnWYg": {
       "event_id": "evt-5pHPa9axACJnWYg",
@@ -104897,7 +105045,8 @@
       "promoted": false,
       "_llm_title": "Media, Entertainment & Tech Networking London | Business Leaders & Founders",
       "_llm_hash": "770905247ed581f9",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-QLHTFTpVURVNy3A": {
       "event_id": "evt-QLHTFTpVURVNy3A",
@@ -104949,14 +105098,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "approval_required",
-      "guest_count": 134,
+      "guest_count": 135,
       "host_name": "KAZIMI - Verify humans. Detect bots.",
       "area": "",
       "address": "Aviary, London, United Kingdom",
       "lat": 51.5218293,
       "lng": -0.0856371,
       "is_free": true,
-      "spots_remaining": 44,
+      "spots_remaining": 43,
       "host_avatar": "https://images.lumacdn.com/uploads/td/f405f548-b562-4652-b8a2-4e2714ef7d46.png",
       "host_username": "appafterhours",
       "calendar_name": "App After Hours by Adspin",
@@ -104975,7 +105124,8 @@
       "promoted": false,
       "_llm_title": "App After Hours: Play & Pour, PGC London Edition | Hosted by KAZIMI, exmox, Prime Insights, Remerge",
       "_llm_hash": "f75ea112b0d6d226",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-0c8jV3EIxOiyBb8": {
       "event_id": "evt-0c8jV3EIxOiyBb8",
@@ -105017,7 +105167,8 @@
       "promoted": false,
       "_llm_title": "January Insurtech Run Club 2027",
       "_llm_hash": "81e24ad8d7476df7",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-BLWdwDyizH9YWvn": {
       "event_id": "evt-BLWdwDyizH9YWvn",
@@ -105058,7 +105209,8 @@
       "promoted": false,
       "_llm_title": "Modal x Dex: Climb with Olympian Molly Thompson-Smith",
       "_llm_hash": "6d61addd19aaae37",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-hun2kMm2Euz1UVb": {
       "event_id": "evt-hun2kMm2Euz1UVb",
@@ -105153,7 +105305,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 58,
+      "guest_count": 60,
       "host_name": "Networx London",
       "area": "",
       "address": "Sycamore Covent Garden, London, United Kingdom",
@@ -105181,7 +105333,8 @@
       "promoted": false,
       "_llm_title": "Marketing, E-commerce & AI Networking London",
       "_llm_hash": "552c78bdf468cc93",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-GmU6yuAbFA49tZG": {
       "event_id": "evt-GmU6yuAbFA49tZG",
@@ -105222,7 +105375,8 @@
       "promoted": false,
       "_llm_title": "The Creators Pitch in partnership with CapCut | 180 SohoHouse | AI Film creators",
       "_llm_hash": "61976a1da9054521",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-8WDRoHQBIbwDmPX": {
       "event_id": "evt-8WDRoHQBIbwDmPX",
@@ -105263,7 +105417,8 @@
       "promoted": false,
       "_llm_title": "Hands-on Workshop: Running AI Agents Beyond Kubernetes Pods with kagent 1.0",
       "_llm_hash": "0f6957cb3d38cb38",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-AX3CVRxMFQmHTBg": {
       "event_id": "evt-AX3CVRxMFQmHTBg",
@@ -105305,7 +105460,8 @@
       "promoted": false,
       "_llm_title": "Elyos Dinner Club: Lifting the lid on AI Agents for field services - January 2027",
       "_llm_hash": "bef8bb53fca8ae5d",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-97Lmf48H8oTrMDC": {
       "event_id": "evt-97Lmf48H8oTrMDC",
@@ -105385,7 +105541,8 @@
       "promoted": false,
       "_llm_title": "BitDevs - Socratic Seminar #56",
       "_llm_hash": "35b9d31d3529c203",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-gvas4HI7WBHqf2y": {
       "event_id": "evt-gvas4HI7WBHqf2y",
@@ -105426,7 +105583,8 @@
       "promoted": false,
       "_llm_title": "The Oxford Agentic Bootcamp",
       "_llm_hash": "22ca0a126376555f",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-aHXEBgXB0A0d7Or": {
       "event_id": "evt-aHXEBgXB0A0d7Or",
@@ -105667,7 +105825,8 @@
       "promoted": false,
       "_llm_title": "Make every click count: Turn your online presence into investor confidence",
       "_llm_hash": "810f4b39abbf8737",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-YH5H7iyLhoxE8NU": {
       "event_id": "evt-YH5H7iyLhoxE8NU",
@@ -105706,7 +105865,8 @@
       "promoted": false,
       "_llm_title": "The Pitch Regional Final - Edinburgh",
       "_llm_hash": "db181f4969715be7",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-ZFyusdYRcOaK5xF": {
       "event_id": "evt-ZFyusdYRcOaK5xF",
@@ -105745,7 +105905,8 @@
       "promoted": false,
       "_llm_title": "The Pitch Regional Final - Manchester",
       "_llm_hash": "67994f6c80dea037",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-8yOkyE4RH19M51P": {
       "event_id": "evt-8yOkyE4RH19M51P",
@@ -105784,7 +105945,8 @@
       "promoted": false,
       "_llm_title": "The Pitch Regional Final - Birmingham",
       "_llm_hash": "9f17acc03e9a7daf",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-L6mEQiCCPlB9xlz": {
       "event_id": "evt-L6mEQiCCPlB9xlz",
@@ -105823,7 +105985,8 @@
       "promoted": false,
       "_llm_title": "The Pitch Regional Final - Bristol",
       "_llm_hash": "e76be3d6457adadd",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-QQBk1DZmijrVy1L": {
       "event_id": "evt-QQBk1DZmijrVy1L",
@@ -105862,7 +106025,8 @@
       "promoted": false,
       "_llm_title": "The Pitch Regional Final - Oxford",
       "_llm_hash": "ae461abbbbe7d081",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-rf81C4CxwTV62Yh": {
       "event_id": "evt-rf81C4CxwTV62Yh",
@@ -105901,7 +106065,8 @@
       "promoted": false,
       "_llm_title": "The Pitch Regional Final - Cambridge",
       "_llm_hash": "f67a1656a15bc590",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-iC4Fq7GxtGuW16A": {
       "event_id": "evt-iC4Fq7GxtGuW16A",
@@ -106023,7 +106188,8 @@
       "promoted": false,
       "_llm_title": "What Is My Company Worth? with Associate Professor John Mullins, London Business School",
       "_llm_hash": "26a099cf2550aa2f",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-UFCbp7AcCQ4MGHn": {
       "event_id": "evt-UFCbp7AcCQ4MGHn",
@@ -106259,7 +106425,8 @@
       "promoted": false,
       "_llm_title": "Clinical Product Panel: How to Break Into Clinical Product in 2027",
       "_llm_hash": "85f684ae98817e4e",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-aegStP10BuikCSp": {
       "event_id": "evt-aegStP10BuikCSp",
@@ -106280,7 +106447,7 @@
       "lat": 51.4989639,
       "lng": -0.0983062,
       "is_free": true,
-      "spots_remaining": 24,
+      "spots_remaining": 22,
       "host_avatar": "https://images.lumacdn.com/avatars/um/a1b00142-9a6c-4e1f-96c6-b1999a8e139b",
       "host_username": "rarefounders",
       "calendar_name": "Rare Founders Calendar",
@@ -106298,7 +106465,9 @@
       "promoted": false,
       "_llm_title": "Dev Grind",
       "_llm_hash": "307fea8d9c90995c",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     "evt-0A3z7Qsc3Ci2SME": {
       "event_id": "evt-0A3z7Qsc3Ci2SME",
@@ -106586,7 +106755,8 @@
       "promoted": false,
       "_llm_title": "Cities Outlook 2027 - London Evening launch reception",
       "_llm_hash": "1f0a36b1f52095dd",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-Nvgk7UorCnQMvat": {
       "event_id": "evt-Nvgk7UorCnQMvat",
@@ -106707,7 +106877,8 @@
       "promoted": false,
       "_llm_title": "RSE Leaders & Aspiring Leaders @ Manchester",
       "_llm_hash": "c01202d1367f6a84",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-o5oo3YEpOmYthGz": {
       "event_id": "evt-o5oo3YEpOmYthGz",
@@ -106728,7 +106899,7 @@
       "lat": 52.2337476,
       "lng": 0.14611259999999998,
       "is_free": true,
-      "spots_remaining": 20,
+      "spots_remaining": 18,
       "host_avatar": "https://images.lumacdn.com/avatars/jw/543266c7-316c-4e15-9f87-975f092050e0.png",
       "host_username": "onuralp",
       "calendar_name": "AI Meetup",
@@ -106749,7 +106920,8 @@
       "promoted": false,
       "_llm_title": "AI Meetup Cambridge #19 - January",
       "_llm_hash": "9112d46482e5de04",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-fXSWUjQ9OyBWvFe": {
       "event_id": "evt-fXSWUjQ9OyBWvFe",
@@ -106787,7 +106959,8 @@
       "promoted": false,
       "_llm_title": "No business without risk: how to protect your startup",
       "_llm_hash": "040a40247fbb8a49",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-zU4xMqXdglirIfr": {
       "event_id": "evt-zU4xMqXdglirIfr",
@@ -106825,7 +106998,8 @@
       "promoted": false,
       "_llm_title": "Exclusive pitch practise room #1",
       "_llm_hash": "fe2d171cc41fce03",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-2e5VIYflhN3hOHl": {
       "event_id": "evt-2e5VIYflhN3hOHl",
@@ -106863,7 +107037,8 @@
       "promoted": false,
       "_llm_title": "Exclusive pitch practise room #2",
       "_llm_hash": "afbe07b1b2ad32c8",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-GQbzsQDARaUf1DE": {
       "event_id": "evt-GQbzsQDARaUf1DE",
@@ -107117,7 +107292,8 @@
       "promoted": false,
       "_llm_title": "Hivemind World Games Mixer - London",
       "_llm_hash": "192bbdc2dc955272",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-QBhEf2ed6soZ4Mb": {
       "event_id": "evt-QBhEf2ed6soZ4Mb",
@@ -107131,7 +107307,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 70,
+      "guest_count": 71,
       "host_name": "Stefanie Mulder",
       "area": "",
       "address": "London, United Kingdom",
@@ -107155,7 +107331,8 @@
       "promoted": false,
       "_llm_title": "The Startup Stroll",
       "_llm_hash": "26cd1659c468a21e",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-pOfEI7tpTt0jROp": {
       "event_id": "evt-pOfEI7tpTt0jROp",
@@ -107559,7 +107736,8 @@
       "promoted": false,
       "_llm_title": "Build your 2027 budget with AI. Pressure-test it with finance experts.",
       "_llm_hash": "3716dd5e1cbf1a2d",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-tDbMbsHF1fkm2ub": {
       "event_id": "evt-tDbMbsHF1fkm2ub",
@@ -107600,7 +107778,8 @@
       "promoted": false,
       "_llm_title": "AI & 2027 Enterprise Growth: Exec Breakfast",
       "_llm_hash": "5724ae23618a0a2b",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-MOFNeuOoB7u0JeJ": {
       "event_id": "evt-MOFNeuOoB7u0JeJ",
@@ -107642,7 +107821,9 @@
       "promoted": false,
       "_llm_title": "Kestra London Build Night",
       "_llm_hash": "367856da6d60404a",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     "evt-6NzJkMkROqDAi76": {
       "event_id": "evt-6NzJkMkROqDAi76",
@@ -107723,7 +107904,8 @@
       "promoted": false,
       "_llm_title": "Build with AI: From Idea to Reality \ud83d\ude80",
       "_llm_hash": "deba09a863a4a03a",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-aYr4XLt1Kzi8miY": {
       "event_id": "evt-aYr4XLt1Kzi8miY",
@@ -107843,7 +108025,8 @@
       "promoted": false,
       "_llm_title": "Bots Anonymous #1, Leeds",
       "_llm_hash": "feb3a1b3ace7fe1c",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-ai9yU98xAjpmDjc": {
       "event_id": "evt-ai9yU98xAjpmDjc",
@@ -107881,7 +108064,8 @@
       "promoted": false,
       "_llm_title": "Small team, smart finance: managing money as you grow",
       "_llm_hash": "58750c059ae8baf2",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-rnHk8adeVvhkLlj": {
       "event_id": "evt-rnHk8adeVvhkLlj",
@@ -107920,7 +108104,8 @@
       "promoted": false,
       "_llm_title": "The Pitch Regional Final - London",
       "_llm_hash": "69c8867db0913bd7",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-r72xTKSQ4XjMJln": {
       "event_id": "evt-r72xTKSQ4XjMJln",
@@ -107959,7 +108144,8 @@
       "promoted": false,
       "_llm_title": "Creating a Bold Vision for Yourself and Your Future with Preethi Nair",
       "_llm_hash": "df059a40b20d644f",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-KyZTbJAxbVnIlOf": {
       "event_id": "evt-KyZTbJAxbVnIlOf",
@@ -108039,7 +108225,8 @@
       "promoted": false,
       "_llm_title": "Palm Reading @ Corgi Cafe",
       "_llm_hash": "7eaaddce255e3b42",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-F6N31ZkysGF97Dz": {
       "event_id": "evt-F6N31ZkysGF97Dz",
@@ -108281,7 +108468,8 @@
       "promoted": false,
       "_llm_title": "NEA x Spiko CFO Breakfast",
       "_llm_hash": "6f0a70c3d6b62336",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-IYhZhXPBNMw2dNr": {
       "event_id": "evt-IYhZhXPBNMw2dNr",
@@ -108321,7 +108509,8 @@
       "promoted": false,
       "_llm_title": "Founder Nation: Co-working & Advisory Board Day - London - Come Build Together",
       "_llm_hash": "e8997df47c89a04b",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-qwDGackrNyP3sgv": {
       "event_id": "evt-qwDGackrNyP3sgv",
@@ -108480,7 +108669,8 @@
       "promoted": false,
       "_llm_title": "Future of search: paid, organic and the rise of agentic commerce",
       "_llm_hash": "1378c6e5efa12727",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-EhPN1chlEgA1KPT": {
       "event_id": "evt-EhPN1chlEgA1KPT",
@@ -108642,7 +108832,8 @@
       "promoted": false,
       "_llm_title": "London Founders & Investors Networking: Coffee and Co-work",
       "_llm_hash": "6af83ed2c5577c2a",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-lRm2474q1Cc6IAE": {
       "event_id": "evt-lRm2474q1Cc6IAE",
@@ -108680,7 +108871,8 @@
       "promoted": false,
       "_llm_title": "London Business Networking | Entrepreneurs, Businesses & Optional Pitches",
       "_llm_hash": "2dc05f1ecb252d06",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-JtM92wLSOERzHL6": {
       "event_id": "evt-JtM92wLSOERzHL6",
@@ -108805,7 +108997,8 @@
       "promoted": false,
       "_llm_title": "Retail Leaders' Breakfast: how to build AI agents for your business",
       "_llm_hash": "92c665b01efb1153",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-NTiXqZ1TRnpZJaM": {
       "event_id": "evt-NTiXqZ1TRnpZJaM",
@@ -108826,7 +109019,7 @@
       "lat": 51.516926399999996,
       "lng": -0.077959,
       "is_free": true,
-      "spots_remaining": 83,
+      "spots_remaining": 82,
       "host_avatar": "https://images.lumacdn.com/avatars/q8/e6fcf66a-c0f5-4881-8b27-d00e75d8fed1",
       "host_username": "womenofsaas",
       "calendar_name": "Women of SaaS Calendar",
@@ -108847,7 +109040,8 @@
       "promoted": false,
       "_llm_title": "Women of SaaS London \u2013 Using AI in the Real World",
       "_llm_hash": "0540405df8133900",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-ylxsEUl5JNXVGvn": {
       "event_id": "evt-ylxsEUl5JNXVGvn",
@@ -108888,7 +109082,8 @@
       "promoted": false,
       "_llm_title": "The Agent Engineering (AgentEng) Conference London: Builder's Edition",
       "_llm_hash": "012e390f10980287",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-dT4HRQ2HRaaBZ6y": {
       "event_id": "evt-dT4HRQ2HRaaBZ6y",
@@ -108928,7 +109123,8 @@
       "promoted": false,
       "_llm_title": "Smart Strategies Digital Assets Forum - Onchain Yield Without the Stress: Sushi, Cocktails & Views",
       "_llm_hash": "cc6d800b10ccbfbd",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-aDHLshHCQKgzsRe": {
       "event_id": "evt-aDHLshHCQKgzsRe",
@@ -108966,7 +109162,8 @@
       "promoted": false,
       "_llm_title": "Belfast Design Meetup",
       "_llm_hash": "75c23980d8264e75",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-iGHpEywI9lEegST": {
       "event_id": "evt-iGHpEywI9lEegST",
@@ -109004,7 +109201,8 @@
       "promoted": false,
       "_llm_title": "The 5 mistakes holding your startup pitch back",
       "_llm_hash": "48688f7bcdc58319",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-tZ6rSvPYGFVv2pS": {
       "event_id": "evt-tZ6rSvPYGFVv2pS",
@@ -109091,8 +109289,8 @@
       "title": "Digital Sovereignty for Executives: Do You Own Your Cloud or Just Consume It? (Session2)",
       "event_link": "https://lu.ma/yurakp7o",
       "cover_link": "https://images.lumacdn.com/event-covers/xy/deef18a6-42f8-4f29-b972-5ece14aa9022.jpg",
-      "start_at": "2027-01-12T12:00:00.000Z",
-      "end_at": "2027-01-12T14:30:00.000Z",
+      "start_at": "2027-02-16T13:00:00.000Z",
+      "end_at": "2027-02-16T15:30:00.000Z",
       "timezone": "Europe/London",
       "city": "London",
       "country": "United Kingdom",
@@ -109122,7 +109320,8 @@
       "promoted": false,
       "_llm_title": "Digital Sovereignty for Executives: Do You Own Your Cloud or Just Consume It? (Session2)",
       "_llm_hash": "2203d6e91693893c",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-LAs64Y4AIb4eCq7": {
       "event_id": "evt-LAs64Y4AIb4eCq7",
@@ -109136,14 +109335,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 111,
+      "guest_count": 113,
       "host_name": "CityVentures",
       "area": "",
       "address": "Bayes Business School, London, United Kingdom",
       "lat": 51.5220735,
       "lng": -0.08998819999999999,
       "is_free": true,
-      "spots_remaining": 369,
+      "spots_remaining": 367,
       "host_avatar": "https://images.lumacdn.com/uploads/x8/858adcbc-ddab-469f-810c-543635264ec7.png",
       "host_username": "cityventures",
       "calendar_name": "CityVentures",
@@ -109163,7 +109362,8 @@
       "promoted": false,
       "_llm_title": "January Demo Night with Geovation",
       "_llm_hash": "de43fe7df67269e6",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-OZpiuZGN9j25PT6": {
       "event_id": "evt-OZpiuZGN9j25PT6",
@@ -109206,7 +109406,8 @@
       "promoted": false,
       "_llm_title": "Agentic AI, FinTech & Digital Innovation Networking London",
       "_llm_hash": "4703ba0cfa710745",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-2ZcEW8XYnRoRA8G": {
       "event_id": "evt-2ZcEW8XYnRoRA8G",
@@ -109358,7 +109559,8 @@
       "promoted": false,
       "_llm_title": "The Startup Stroll",
       "_llm_hash": "147e58f3c45fbcdf",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-ovo2H25J033Bq0v": {
       "event_id": "evt-ovo2H25J033Bq0v",
@@ -109398,7 +109600,8 @@
       "promoted": false,
       "_llm_title": "Save The Date - Curating Our Next Conversation: Humanising the AI-Native World",
       "_llm_hash": "4749ae66018934b3",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-hdXMCwPk05ZxFXn": {
       "event_id": "evt-hdXMCwPk05ZxFXn",
@@ -109438,7 +109641,8 @@
       "promoted": false,
       "_llm_title": "Cyber for scale: where security fits as your business grows",
       "_llm_hash": "6190dc789ba07cc7",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-kCQned77NWiXW1x": {
       "event_id": "evt-kCQned77NWiXW1x",
@@ -109515,7 +109719,8 @@
       "promoted": false,
       "_llm_title": "Debt or Equity? Funding Growth with Creative UK and un:hurd",
       "_llm_hash": "d8121b00ec44a18c",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-Eh3lyY8eKzgh6cR": {
       "event_id": "evt-Eh3lyY8eKzgh6cR",
@@ -109557,7 +109762,8 @@
       "promoted": false,
       "_llm_title": "PGC 2027: The Last Round w/ AppsFlyer x Fluent x DT",
       "_llm_hash": "f9945bb7c5488b4c",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-r2fQtBONicsFYGe": {
       "event_id": "evt-r2fQtBONicsFYGe",
@@ -109598,7 +109804,8 @@
       "promoted": false,
       "_llm_title": "LLHS x Met Police: Cyber Escape Room",
       "_llm_hash": "aca13a72b0ad9726",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-X1c7uE4Z80V6PBA": {
       "event_id": "evt-X1c7uE4Z80V6PBA",
@@ -109638,7 +109845,9 @@
       "promoted": false,
       "_llm_title": "Campaign Lab Winter Hack Night!",
       "_llm_hash": "ec6d3affc652d816",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     "evt-O4MfhOiUBoBo58w": {
       "event_id": "evt-O4MfhOiUBoBo58w",
@@ -109677,7 +109886,8 @@
       "promoted": false,
       "_llm_title": "Lychee's Startup Games Night",
       "_llm_hash": "1ae7d3c3955e5510",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-WOMpCvCRPMnb3fu": {
       "event_id": "evt-WOMpCvCRPMnb3fu",
@@ -109721,7 +109931,8 @@
       "promoted": false,
       "_llm_title": "Startup Pitch & Networking in London",
       "_llm_hash": "9930d573e68ebea8",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-GtR4AYVD5ocLogS": {
       "event_id": "evt-GtR4AYVD5ocLogS",
@@ -109845,7 +110056,8 @@
       "promoted": false,
       "_llm_title": "ai x drug dev coffee morning",
       "_llm_hash": "7bc59fa870ee58cd",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-2teMEhFPX8osmSB": {
       "event_id": "evt-2teMEhFPX8osmSB",
@@ -109886,7 +110098,8 @@
       "promoted": false,
       "_llm_title": "dev_day London: Agentic AI",
       "_llm_hash": "b5fbbfe6eeef57a2",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-AXEoGppErHBqWGo": {
       "event_id": "evt-AXEoGppErHBqWGo",
@@ -109900,7 +110113,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 82,
+      "guest_count": 84,
       "host_name": "LondonAI",
       "area": "Barbican",
       "address": "BearingPoint, Barbican, London, United Kingdom",
@@ -109929,7 +110142,8 @@
       "promoted": false,
       "_llm_title": "The 3rd one - How to thrive in Ai",
       "_llm_hash": "f5ea1807ec67ed19",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-9FtZemXKNvVhM2E": {
       "event_id": "evt-9FtZemXKNvVhM2E",
@@ -109969,7 +110183,8 @@
       "promoted": false,
       "_llm_title": "Beyond the Hype: The Real Impact of AI on User Research",
       "_llm_hash": "722bc05d951a55e7",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-dPMR6V1pRLrNxSR": {
       "event_id": "evt-dPMR6V1pRLrNxSR",
@@ -110009,7 +110224,8 @@
       "promoted": false,
       "_llm_title": "London AI, Tech & SME Networking | Founders, Investors & Professionals",
       "_llm_hash": "4acd72622176d746",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-cjPe9W6h9cBbLBi": {
       "event_id": "evt-cjPe9W6h9cBbLBi",
@@ -110051,7 +110267,8 @@
       "promoted": false,
       "_llm_title": "Fired on Friday, Back by Tuesday: A Private Screening of Artificial",
       "_llm_hash": "3f98087b5a39e025",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-wz5PmFMJwLwy45H": {
       "event_id": "evt-wz5PmFMJwLwy45H",
@@ -110065,7 +110282,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "approval_required",
-      "guest_count": 12,
+      "guest_count": 16,
       "host_name": "Dominic Norton",
       "area": "Canary Wharf Estate",
       "address": "ARK Canary Wharf, Canary Wharf Estate, London, United Kingdom",
@@ -110093,7 +110310,8 @@
       "promoted": false,
       "_llm_title": "Galentine's Day: Good Company, Great Ideas",
       "_llm_hash": "4ee2de4edf24b06c",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-4NQoYMsGKrdxVS9": {
       "event_id": "evt-4NQoYMsGKrdxVS9",
@@ -110132,7 +110350,8 @@
       "promoted": false,
       "_llm_title": "Clay Curious? Rethinking AI-Powered Go-to-Market for GTM Leaders",
       "_llm_hash": "3de1746ef5728360",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-36otkXPKWrfdsK2": {
       "event_id": "evt-36otkXPKWrfdsK2",
@@ -110169,7 +110388,8 @@
       "_classified": true,
       "_classified_at": "2026-12-14T22:25:15.565611+00:00",
       "_classified_via": "rules",
-      "promoted": false
+      "promoted": false,
+      "event_type": ""
     },
     "evt-NHae6oMcT9O4jdU": {
       "event_id": "evt-NHae6oMcT9O4jdU",
@@ -110210,7 +110430,8 @@
       "promoted": false,
       "_llm_title": "Our Money. Our Future. The Future of Digital Finance",
       "_llm_hash": "9a76fa17d60f9287",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-Kv2qvIlXHp3FpGY": {
       "event_id": "evt-Kv2qvIlXHp3FpGY",
@@ -110293,7 +110514,8 @@
       "promoted": false,
       "_llm_title": "Crypto For Good Conference 2027",
       "_llm_hash": "a5ecd7b83f66d231",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-6JpI90trhAcM5Kc": {
       "event_id": "evt-6JpI90trhAcM5Kc",
@@ -110333,7 +110555,8 @@
       "promoted": false,
       "_llm_title": "Manchester Blockchain Alliance 30: New Year, New Builders",
       "_llm_hash": "08c539f768c75536",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-zYXEqEDkUySYsLg": {
       "event_id": "evt-zYXEqEDkUySYsLg",
@@ -110374,7 +110597,8 @@
       "promoted": false,
       "_llm_title": "Voice Agent Hackathon",
       "_llm_hash": "2406d455b8a13999",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": "Hackathon"
     },
     "evt-5hNon0LwspgGFvA": {
       "event_id": "evt-5hNon0LwspgGFvA",
@@ -110395,7 +110619,7 @@
       "lat": 52.2337476,
       "lng": 0.14611259999999998,
       "is_free": true,
-      "spots_remaining": 70,
+      "spots_remaining": 69,
       "host_avatar": "https://images.lumacdn.com/avatars/jw/543266c7-316c-4e15-9f87-975f092050e0.png",
       "host_username": "onuralp",
       "calendar_name": "AI Meetup",
@@ -110416,7 +110640,8 @@
       "promoted": false,
       "_llm_title": "AI Meetup Cambridge #20 - February",
       "_llm_hash": "c8b73e1745de44d6",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-e2O5y2hM4x4bqwa": {
       "event_id": "evt-e2O5y2hM4x4bqwa",
@@ -110454,7 +110679,8 @@
       "promoted": false,
       "_llm_title": "Amplify | 29\u201330 January 2027 (Friday & Saturday)",
       "_llm_hash": "13e10d408f505414",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-e43rweBIrbMlJgs": {
       "event_id": "evt-e43rweBIrbMlJgs",
@@ -110535,7 +110761,8 @@
       "promoted": false,
       "_llm_title": "A step by step guide to attracting UK investors to your Irish startup",
       "_llm_hash": "4984d2324cd759b2",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-U3xvQcAbtASlKsA": {
       "event_id": "evt-U3xvQcAbtASlKsA",
@@ -110617,7 +110844,8 @@
       "promoted": false,
       "_llm_title": "Sparks: Trust, But Verify (w/ The AI Collective)",
       "_llm_hash": "956dbdae92109e1b",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-nuF5D6GYJcnUgO4": {
       "event_id": "evt-nuF5D6GYJcnUgO4",
@@ -110660,7 +110888,8 @@
       "promoted": false,
       "_llm_title": "From Finance to Founder: How I created a new drinks category and raised over \u00a3200K in my first year as a mum",
       "_llm_hash": "9ae965db222833b5",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-6j6E4mlLKkA8CfB": {
       "event_id": "evt-6j6E4mlLKkA8CfB",
@@ -110738,7 +110967,8 @@
       "promoted": false,
       "_llm_title": "Launch Party",
       "_llm_hash": "cf26748a9ccea565",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-ytUxv2xtBjxIYs3": {
       "event_id": "evt-ytUxv2xtBjxIYs3",
@@ -110777,7 +111007,8 @@
       "promoted": false,
       "_llm_title": "London SaaS, Software & Product Networking | Tech Founders & Professionals",
       "_llm_hash": "fcf4581244321abc",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-ouoJuAbZaccCrUB": {
       "event_id": "evt-ouoJuAbZaccCrUB",
@@ -110935,7 +111166,8 @@
       "promoted": false,
       "_llm_title": "CCI In Conversation: AI Safety in Conservation",
       "_llm_hash": "8cb4e36412f643a8",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-1QRUJZoiIPOVZrw": {
       "event_id": "evt-1QRUJZoiIPOVZrw",
@@ -110975,7 +111207,8 @@
       "promoted": false,
       "_llm_title": "Belfast Design Meetup",
       "_llm_hash": "490dfd14d035e2b1",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-gUTiBEZod1Bs9EL": {
       "event_id": "evt-gUTiBEZod1Bs9EL",
@@ -111016,7 +111249,8 @@
       "promoted": false,
       "_llm_title": "Sparks: Make AI Sound Like You (w/ The AI Collective)",
       "_llm_hash": "03389232a6960f1e",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-nDN0MdEmtrXUlCT": {
       "event_id": "evt-nDN0MdEmtrXUlCT",
@@ -111058,7 +111292,8 @@
       "promoted": false,
       "_llm_title": "Beyond the Product: GTM and Community in the AI Era (w/ The AI Collective & RoryPlans.ai)",
       "_llm_hash": "05dce1e746fed6f2",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-l578uEeRcBzZx1g": {
       "event_id": "evt-l578uEeRcBzZx1g",
@@ -111097,7 +111332,8 @@
       "promoted": false,
       "_llm_title": "Female Founder Breakfast [FFR]",
       "_llm_hash": "f8e7c723f7973740",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-qYeDivF1S2ztxbB": {
       "event_id": "evt-qYeDivF1S2ztxbB",
@@ -111179,7 +111415,8 @@
       "promoted": false,
       "_llm_title": "Charlie Bravo SOS Press Preview & Launch Party (Food\ud83c\udf55 & Drinks\ud83d\ude09)",
       "_llm_hash": "872dbe2d78299c42",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-doAY91QcYLlD16R": {
       "event_id": "evt-doAY91QcYLlD16R",
@@ -111193,7 +111430,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 181,
+      "guest_count": 182,
       "host_name": "LiveKit",
       "area": "",
       "address": "Encode Hub, London, United Kingdom",
@@ -111221,7 +111458,8 @@
       "promoted": false,
       "_llm_title": "LiveKit DevDay 2027",
       "_llm_hash": "3156954935337be4",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-rEXOrW7AkHwjinN": {
       "event_id": "evt-rEXOrW7AkHwjinN",
@@ -111263,7 +111501,8 @@
       "promoted": false,
       "_llm_title": "AI Safety Walk #2: Kensington Gardens",
       "_llm_hash": "a011cb40dfea1a09",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-dGCkeMtvMHA0oU0": {
       "event_id": "evt-dGCkeMtvMHA0oU0",
@@ -111304,7 +111543,8 @@
       "promoted": false,
       "_llm_title": "Industry In Focus | Retail & FMCG | The Invisible Buyer",
       "_llm_hash": "aa117eddaf2d4d71",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-qQzp5BE43vBrZAO": {
       "event_id": "evt-qQzp5BE43vBrZAO",
@@ -111344,7 +111584,8 @@
       "promoted": false,
       "_llm_title": "Agentic CMO Breakfast",
       "_llm_hash": "f540ce3f8c61249f",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-xhSDZo1BjxBKwuo": {
       "event_id": "evt-xhSDZo1BjxBKwuo",
@@ -111382,7 +111623,8 @@
       "promoted": false,
       "_llm_title": "CTO Craft Mixers: Edinburgh",
       "_llm_hash": "bbed8b79e59a43f3",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-tGt0wrMNtUNB1dB": {
       "event_id": "evt-tGt0wrMNtUNB1dB",
@@ -111425,7 +111667,8 @@
       "promoted": false,
       "_llm_title": "Coalesce | February Deep Tech Mixer @ 1023",
       "_llm_hash": "af8e3d28b08d7dbe",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-cV6f6PCO4rMkBN4": {
       "event_id": "evt-cV6f6PCO4rMkBN4",
@@ -111466,7 +111709,8 @@
       "promoted": false,
       "_llm_title": "Make AI Deliver (w/ The AI Collective)",
       "_llm_hash": "4b7c1ade7d46ba5e",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-hYaRxEt110LuRQp": {
       "event_id": "evt-hYaRxEt110LuRQp",
@@ -111583,7 +111827,9 @@
       "promoted": false,
       "_llm_title": "Lovable Hackathon with LSE Generate And YFL",
       "_llm_hash": "c9673b65d2600c67",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     "evt-wbb2H8zU0mmTEr1": {
       "event_id": "evt-wbb2H8zU0mmTEr1",
@@ -111624,7 +111870,8 @@
       "promoted": false,
       "_llm_title": "Founder x Investor: Fundraising for Consumer Hardware",
       "_llm_hash": "af4bb50324afa2a9",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-ZBoOrHTJnLFgCxm": {
       "event_id": "evt-ZBoOrHTJnLFgCxm",
@@ -111662,7 +111909,9 @@
       "promoted": false,
       "_llm_title": "Builders Hackathon",
       "_llm_hash": "94dcfd150d8419af",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     "evt-hxMyYGExDY2akUf": {
       "event_id": "evt-hxMyYGExDY2akUf",
@@ -111700,7 +111949,8 @@
       "promoted": false,
       "_llm_title": "Chief of Staff 2027 Kickoff | with Attio & Robin",
       "_llm_hash": "deabbe162617437a",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-trtpmqtA5SOiFvO": {
       "event_id": "evt-trtpmqtA5SOiFvO",
@@ -111783,7 +112033,8 @@
       "promoted": false,
       "_llm_title": "Fem Grind",
       "_llm_hash": "66af93cc0029064a",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-BrvWWAK1n29j9dO": {
       "event_id": "evt-BrvWWAK1n29j9dO",
@@ -111823,7 +112074,8 @@
       "promoted": false,
       "_llm_title": "Cyber Security & Cloud Expo Global 2027",
       "_llm_hash": "de9e1e25f0311131",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-qkZFXkCpeDN8MBQ": {
       "event_id": "evt-qkZFXkCpeDN8MBQ",
@@ -111864,7 +112116,8 @@
       "promoted": false,
       "_llm_title": "Pixie Pulse London: Health and Wellness Meetup",
       "_llm_hash": "c16a1574797aed8e",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-3tFzFxZAFr8NALA": {
       "event_id": "evt-3tFzFxZAFr8NALA",
@@ -112036,7 +112289,8 @@
       "promoted": false,
       "_llm_title": "AI Breakfast Club: Can AI Help Cure Cancer?",
       "_llm_hash": "28d81ee8d9ee6e0b",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-emLD6aBBF2OtMVi": {
       "event_id": "evt-emLD6aBBF2OtMVi",
@@ -112077,7 +112331,8 @@
       "promoted": false,
       "_llm_title": "Techletes London: Continual Learning (Workout to Workshop)",
       "_llm_hash": "cc03e37a133db771",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-CFGJqz9OEXyNKEY": {
       "event_id": "evt-CFGJqz9OEXyNKEY",
@@ -112091,7 +112346,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 103,
+      "guest_count": 104,
       "host_name": "Barcelona Digital Nomads",
       "area": "",
       "address": "The Folly, London, United Kingdom",
@@ -112117,7 +112372,8 @@
       "promoted": false,
       "_llm_title": "AI AFTER: London Founders & Entrepreneurs Hangout #3",
       "_llm_hash": "87a8d8673855707f",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-CyLSVkJHJglNQE6": {
       "event_id": "evt-CyLSVkJHJglNQE6",
@@ -112131,14 +112387,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 53,
+      "guest_count": 55,
       "host_name": "Joseph Miller",
       "area": "",
       "address": "Horse & Wig, London, United Kingdom",
       "lat": 51.519060599999996,
       "lng": -0.1136388,
       "is_free": true,
-      "spots_remaining": 22,
+      "spots_remaining": 20,
       "host_avatar": "https://images.lumacdn.com/uploads/xb/57cdd44d-1a16-4b52-b21a-3b6ba2765845.png",
       "host_username": "pauseai.uk",
       "calendar_name": "PauseAI UK",
@@ -112159,7 +112415,8 @@
       "promoted": false,
       "_llm_title": "PauseAI London Meetup",
       "_llm_hash": "ec240ed7a00ab3c5",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-WMZ8vnlJGGmdcoa": {
       "event_id": "evt-WMZ8vnlJGGmdcoa",
@@ -112200,7 +112457,8 @@
       "promoted": false,
       "_llm_title": "AWS AgentCore Hands-on Workshop - Shall We Shift Agents?",
       "_llm_hash": "9d170a6008c40a88",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-OLq5cSeGLT11WYf": {
       "event_id": "evt-OLq5cSeGLT11WYf",
@@ -112244,7 +112502,8 @@
       "promoted": false,
       "_llm_title": "SIAH AI & Coffee Chat",
       "_llm_hash": "3bf86f0f6c0204c2",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-t3mqOdfHFypHCTE": {
       "event_id": "evt-t3mqOdfHFypHCTE",
@@ -112286,7 +112545,8 @@
       "promoted": false,
       "_llm_title": "Dip In \u2014 Curious About New Tech?",
       "_llm_hash": "7d951d789fd11208",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-gsuMsueLuWCWmYD": {
       "event_id": "evt-gsuMsueLuWCWmYD",
@@ -112330,7 +112590,8 @@
       "promoted": false,
       "_llm_title": "GetFutureReady | January 2027 Edition",
       "_llm_hash": "4ea9b9e8895f01ec",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-1uxopIHUMwlPoWr": {
       "event_id": "evt-1uxopIHUMwlPoWr",
@@ -112344,14 +112605,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "approval_required",
-      "guest_count": 171,
+      "guest_count": 172,
       "host_name": "Nearform",
       "area": "",
       "address": "London, United Kingdom",
       "lat": 51.521843399016745,
       "lng": -0.07515778316658839,
       "is_free": true,
-      "spots_remaining": 49,
+      "spots_remaining": 48,
       "host_avatar": "https://images.lumacdn.com/avatars/j1/37f516c2-7698-451d-9c7e-fdc65db1ff6e.png",
       "host_username": "nearformltd",
       "calendar_name": "Future Form: Practical Talks on Data, AI & Design",
@@ -112372,7 +112633,8 @@
       "promoted": false,
       "_llm_title": "AI safety in practice (from the frontier lab to the enterprise edge)",
       "_llm_hash": "2df206f2cfc68f57",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-92FUWvIKlJhNsCA": {
       "event_id": "evt-92FUWvIKlJhNsCA",
@@ -112414,7 +112676,8 @@
       "promoted": false,
       "_llm_title": "Humans Behind The Models with OpenAI",
       "_llm_hash": "c5bf200ce86bb55c",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-nFkzpvaDQUHV8ep": {
       "event_id": "evt-nFkzpvaDQUHV8ep",
@@ -112452,7 +112715,8 @@
       "promoted": false,
       "_llm_title": "Get Budget Ready for 2027 | Free Workshop with Infina",
       "_llm_hash": "85d6db3fc9cb9376",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-lfyiZAOGkEdlVxA": {
       "event_id": "evt-lfyiZAOGkEdlVxA",
@@ -112535,7 +112799,9 @@
       "promoted": false,
       "_llm_title": "Agents & APIs Hackathon London - Postman x Claude",
       "_llm_hash": "2ef6b5116d7a69e5",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     "evt-FQwnhbH5TIq34Tq": {
       "event_id": "evt-FQwnhbH5TIq34Tq",
@@ -112576,7 +112842,8 @@
       "promoted": false,
       "_llm_title": "Weave:London - The Agentic Stack",
       "_llm_hash": "9345a09c8773ee99",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-zyf0fqS9BVrA0K6": {
       "event_id": "evt-zyf0fqS9BVrA0K6",
@@ -112616,7 +112883,8 @@
       "promoted": false,
       "_llm_title": "Antidote Presents: News Night",
       "_llm_hash": "8b00098f88bd2b95",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-epiGDVrjvYPlwWM": {
       "event_id": "evt-epiGDVrjvYPlwWM",
@@ -112656,7 +112924,8 @@
       "promoted": false,
       "_llm_title": "Institutional Mixer at DAF",
       "_llm_hash": "ac94ecfce1ddcaaf",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-hwqJ3ugdcsgg0uM": {
       "event_id": "evt-hwqJ3ugdcsgg0uM",
@@ -112698,7 +112967,8 @@
       "promoted": false,
       "_llm_title": "The Hardware Hackathon: Edition 2",
       "_llm_hash": "00b27b72fcd22800",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": "Hackathon"
     },
     "evt-5mpkwyzrfUohnkp": {
       "event_id": "evt-5mpkwyzrfUohnkp",
@@ -112739,7 +113009,8 @@
       "promoted": false,
       "_llm_title": "Manchester Digital Festival 2027: The Ecommerce Summit",
       "_llm_hash": "9b669d0660aead48",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-w7FRXWzvHnLGgeC": {
       "event_id": "evt-w7FRXWzvHnLGgeC",
@@ -112778,7 +113049,8 @@
       "promoted": false,
       "_llm_title": "Travel Tech Meet Up - Tourism and Travel Tech in 2027",
       "_llm_hash": "a53f0720bcd883f9",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-ltHn1t5jrtKzUjn": {
       "event_id": "evt-ltHn1t5jrtKzUjn",
@@ -112819,7 +113091,8 @@
       "promoted": false,
       "_llm_title": "AI for Growth Edinburgh: Build Your Demand Plan for 2027",
       "_llm_hash": "e6c3e132575ee311",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-WwjP7ApM0BLOnUc": {
       "event_id": "evt-WwjP7ApM0BLOnUc",
@@ -112937,7 +113210,8 @@
       "promoted": false,
       "_llm_title": "WAHM Healthtech Ecosystem Roundtable Q1 2027",
       "_llm_hash": "7d99d156704cccf8",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-zgzvzwE78E3Phx6": {
       "event_id": "evt-zgzvzwE78E3Phx6",
@@ -112978,7 +113252,8 @@
       "promoted": false,
       "_llm_title": "Healthtech Ecosystem Social",
       "_llm_hash": "45f035fadd301afa",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-K2GagR05acDbx1f": {
       "event_id": "evt-K2GagR05acDbx1f",
@@ -113016,7 +113291,8 @@
       "promoted": false,
       "_llm_title": "You've raised. Now what? Making the most of your cash",
       "_llm_hash": "b1f94f7022c5fb94",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-3hFBDCh5xbG48oL": {
       "event_id": "evt-3hFBDCh5xbG48oL",
@@ -113107,7 +113383,7 @@
       "title": "Nerds Winter of Code",
       "event_link": "https://lu.ma/nerds-winter-of-code",
       "cover_link": "https://images.lumacdn.com/uploads/h7/51191fe0-d44b-47cb-b726-34a29be50d37.png",
-      "start_at": "2026-12-31T18:30:00.000Z",
+      "start_at": "2027-01-15T18:30:00.000Z",
       "end_at": "2027-01-31T18:00:00.000Z",
       "timezone": "Asia/Kolkata",
       "city": "",
@@ -113139,7 +113415,8 @@
       "promoted": false,
       "_llm_title": "Nerds Winter of Code",
       "_llm_hash": "f6849e24877d49ac",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-1G3WAacgg9eQUsD": {
       "event_id": "evt-1G3WAacgg9eQUsD",
@@ -113221,7 +113498,8 @@
       "promoted": false,
       "_llm_title": "HackWimbledon January #1",
       "_llm_hash": "0fb955849fd652fb",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-p0jS7cnr4V4CxmQ": {
       "event_id": "evt-p0jS7cnr4V4CxmQ",
@@ -113262,7 +113540,8 @@
       "promoted": false,
       "_llm_title": "Need for Spend \ud83c\udfc1 | F1\u00ae Arcade Night by AdSpawn",
       "_llm_hash": "cc29feb448b80b34",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-W9Ln48firPhjSDh": {
       "event_id": "evt-W9Ln48firPhjSDh",
@@ -113300,7 +113579,8 @@
       "promoted": false,
       "_llm_title": "Novabook's New Year Founders Drinks",
       "_llm_hash": "0b50966bd3ef6b0c",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-tN6NChgMODUWb3h": {
       "event_id": "evt-tN6NChgMODUWb3h",
@@ -113376,7 +113656,8 @@
       "promoted": false,
       "_llm_title": "Keeping it Humaan: AI in People Ops Breakfast",
       "_llm_hash": "ca272ceae128b84e",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-lRF7OPZVIvnszzY": {
       "event_id": "evt-lRF7OPZVIvnszzY",
@@ -113419,7 +113700,8 @@
       "promoted": false,
       "_llm_title": "Curious Women in AI",
       "_llm_hash": "1f09ef5ea722869c",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-JtNFDzoqFiMNEX0": {
       "event_id": "evt-JtNFDzoqFiMNEX0",
@@ -113461,7 +113743,8 @@
       "promoted": false,
       "_llm_title": "AI & Big Data Expo Global 2027",
       "_llm_hash": "2a7db4075fdc853e",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-p1lDs52BE3TEMf4": {
       "event_id": "evt-p1lDs52BE3TEMf4",
@@ -113502,7 +113785,8 @@
       "promoted": false,
       "_llm_title": "Driving Business Growth with AI: What\u2019s Working, What\u2019s Not, What\u2019s Next? | Live Q&A",
       "_llm_hash": "439fe79c9a82c440",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-GP85WVUDUj5D17h": {
       "event_id": "evt-GP85WVUDUj5D17h",
@@ -113543,7 +113827,8 @@
       "promoted": false,
       "_llm_title": "Birmingham AI Co-learning Corner #02 | AI at Work & Agents You Can Trust",
       "_llm_hash": "90d3d89a40611ccf",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-Bu3jrHVXDOz6SkV": {
       "event_id": "evt-Bu3jrHVXDOz6SkV",
@@ -113578,7 +113863,8 @@
       "_classified": true,
       "_classified_at": "2026-12-21T12:54:06.496933+00:00",
       "_classified_via": "rules",
-      "promoted": false
+      "promoted": false,
+      "event_type": ""
     },
     "evt-1bJBSHAyB4wE2I0": {
       "event_id": "evt-1bJBSHAyB4wE2I0",
@@ -113620,7 +113906,8 @@
       "promoted": false,
       "_llm_title": "New Media Dinner with Passionfroot",
       "_llm_hash": "f7ae3a7459540416",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-yOvry07T8ZSI7GN": {
       "event_id": "evt-yOvry07T8ZSI7GN",
@@ -113660,7 +113947,8 @@
       "promoted": false,
       "_llm_title": "London Nix User Group",
       "_llm_hash": "e88febe3e3fd6598",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-osSQJIOgNP9ud5l": {
       "event_id": "evt-osSQJIOgNP9ud5l",
@@ -113700,7 +113988,8 @@
       "promoted": false,
       "_llm_title": "What's New with Patient Triage - N. London Event",
       "_llm_hash": "cf9cd0ab5000dd75",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-br9A63nyq3KkXeU": {
       "event_id": "evt-br9A63nyq3KkXeU",
@@ -113738,7 +114027,8 @@
       "promoted": false,
       "_llm_title": "London CTOs Unconference",
       "_llm_hash": "25ce2b9a7f821117",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-jclWGgUCRhrFKEn": {
       "event_id": "evt-jclWGgUCRhrFKEn",
@@ -113813,7 +114103,8 @@
       "promoted": false,
       "_llm_title": "SREday London 2027 Q1",
       "_llm_hash": "2d3dbeab2e91db85",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-N1GZgPh6WJFZ22L": {
       "event_id": "evt-N1GZgPh6WJFZ22L",
@@ -113896,7 +114187,8 @@
       "promoted": false,
       "_llm_title": "2027 Startup Outlook: Bae HQ x HSBC Innovation Banking x CMS equIP",
       "_llm_hash": "f7377b2149cf18c5",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-b7cdC7SJwiAWgbJ": {
       "event_id": "evt-b7cdC7SJwiAWgbJ",
@@ -113910,7 +114202,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 126,
+      "guest_count": 132,
       "host_name": "Dominic Norton",
       "area": "",
       "address": "IDEALondon, London, United Kingdom",
@@ -113938,7 +114230,9 @@
       "promoted": false,
       "_llm_title": "Deploy RL: Street Fighter Hackathon & Talent Draft",
       "_llm_hash": "bd003c78ea813fd5",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     "evt-XAfpJen3X4ABhzK": {
       "event_id": "evt-XAfpJen3X4ABhzK",
@@ -113978,7 +114272,8 @@
       "promoted": false,
       "_llm_title": "A breakfast for technology leaders on AI in 2027",
       "_llm_hash": "00a847bdc78adc2e",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-vDusL9xHaCXBI44": {
       "event_id": "evt-vDusL9xHaCXBI44",
@@ -114056,7 +114351,8 @@
       "promoted": false,
       "_llm_title": "AI Jam: Show Us What You\u2019ve Built",
       "_llm_hash": "68ed6d5478cb308a",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-UcPSjY70k0IvYdo": {
       "event_id": "evt-UcPSjY70k0IvYdo",
@@ -114093,7 +114389,8 @@
       "_classified": true,
       "_classified_at": "2026-12-22T12:37:27.768509+00:00",
       "_classified_via": "rules",
-      "promoted": false
+      "promoted": false,
+      "event_type": ""
     },
     "evt-HIhRnk7OdMBC1to": {
       "event_id": "evt-HIhRnk7OdMBC1to",
@@ -114133,7 +114430,8 @@
       "promoted": false,
       "_llm_title": "OxTechWeek 2027 - Pre-Launch Event",
       "_llm_hash": "986d778ce50f8d2f",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-ifUtmB5x2G3vB6U": {
       "event_id": "evt-ifUtmB5x2G3vB6U",
@@ -114175,7 +114473,8 @@
       "promoted": false,
       "_llm_title": "AI Work & Skills Forum Executive Roundtable: West Midlands",
       "_llm_hash": "8f7f592ffe5466fa",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-FSI4DJJbzIFQXnj": {
       "event_id": "evt-FSI4DJJbzIFQXnj",
@@ -114213,7 +114512,8 @@
       "promoted": false,
       "_llm_title": "Paddle x PvX: 2027 Looking Forward VIP Founders Dinner",
       "_llm_hash": "33b7a2800efcd1dc",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-d9na05HLSAQMOhH": {
       "event_id": "evt-d9na05HLSAQMOhH",
@@ -114253,7 +114553,8 @@
       "promoted": false,
       "_llm_title": "LGBTQ+ Grind",
       "_llm_hash": "a489885757581a28",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-WpyGi9jK3vlGt9o": {
       "event_id": "evt-WpyGi9jK3vlGt9o",
@@ -114295,7 +114596,9 @@
       "promoted": false,
       "_llm_title": "Build Your 2027: resolutions, visas and your next app",
       "_llm_hash": "ee5ef1b1159d2ceb",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     "evt-sZ7DPujfojKMCg2": {
       "event_id": "evt-sZ7DPujfojKMCg2",
@@ -114309,14 +114612,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "approval_required",
-      "guest_count": 226,
+      "guest_count": 229,
       "host_name": "Daytona",
       "area": "",
       "address": "London, United Kingdom",
       "lat": 51.5290379311723,
       "lng": -0.0809521514961773,
       "is_free": true,
-      "spots_remaining": 174,
+      "spots_remaining": 171,
       "host_avatar": "https://images.lumacdn.com/avatars/w4/fe2c0e78-5c95-40ab-ada2-0254f8497b7c",
       "host_username": "daytonaio",
       "calendar_name": "Personal",
@@ -114336,7 +114639,8 @@
       "promoted": false,
       "_llm_title": "Daytona AI Builders - London, January 2027",
       "_llm_hash": "19c9bf55222a405c",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-O8okLqjNavexZbc": {
       "event_id": "evt-O8okLqjNavexZbc",
@@ -114380,7 +114684,8 @@
       "promoted": false,
       "_llm_title": "Red Roast: The Coffee Compass Tour - East",
       "_llm_hash": "31f328d2236d4a61",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-4ueaH42iPLTLvgi": {
       "event_id": "evt-4ueaH42iPLTLvgi",
@@ -114424,7 +114729,8 @@
       "promoted": false,
       "_llm_title": "\ud83e\udd50 Antidote Open Day: Deluxe Breakfast Edition",
       "_llm_hash": "3743cafcb72ede13",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-BDCzSq4CjEJA99u": {
       "event_id": "evt-BDCzSq4CjEJA99u",
@@ -114464,7 +114770,8 @@
       "promoted": false,
       "_llm_title": "Canvass to Pause AI",
       "_llm_hash": "cc36f34300d49528",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-B7jY7SJLlumdY0i": {
       "event_id": "evt-B7jY7SJLlumdY0i",
@@ -114503,7 +114810,8 @@
       "promoted": false,
       "_llm_title": "The Shortlist - Account Based Marketing for B2B SaaS Manchester Meetup",
       "_llm_hash": "6b4cb01725cae423",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-0Xqe77XAySrapk9": {
       "event_id": "evt-0Xqe77XAySrapk9",
@@ -114517,14 +114825,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 7,
+      "guest_count": 8,
       "host_name": "Andrew Williams",
       "area": "The University of Edinburgh",
       "address": "The Bayes Centre, The University of Edinburgh, The University of Edinburgh, Edinburgh, United Kingdom",
       "lat": 55.9450412,
       "lng": -3.1870946,
       "is_free": true,
-      "spots_remaining": 13,
+      "spots_remaining": 12,
       "host_avatar": "https://images.lumacdn.com/avatars/vn/ce55ab52-142d-45c2-bc04-47389c608305.jpg",
       "host_username": "founders-hub",
       "calendar_name": "Founders Hub",
@@ -114541,7 +114849,8 @@
       "promoted": false,
       "_llm_title": "Founders Hub Edinburgh - by Bayes and ScotlandIS",
       "_llm_hash": "817591c40c11b897",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-IWmQgIaB404rMOW": {
       "event_id": "evt-IWmQgIaB404rMOW",
@@ -114555,14 +114864,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 59,
+      "guest_count": 71,
       "host_name": "Marcel Juenemann",
       "area": "",
       "address": "The Bricklayers Arms, London, United Kingdom",
       "lat": 51.526161200000004,
       "lng": -0.0810999,
       "is_free": true,
-      "spots_remaining": 141,
+      "spots_remaining": 129,
       "host_avatar": "https://images.lumacdn.com/uploads/a7/d6abe63a-3409-4c2e-bb06-bf71da86e071.jpg",
       "host_username": "marcelj",
       "calendar_name": "Tech for Good Community",
@@ -114581,7 +114890,8 @@
       "promoted": false,
       "_llm_title": "Tech for Good Meetup",
       "_llm_hash": "ee043c85eb5f883b",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-uJ1SDetCUH74QhJ": {
       "event_id": "evt-uJ1SDetCUH74QhJ",
@@ -114623,7 +114933,8 @@
       "promoted": false,
       "_llm_title": "Prop Tech Connect",
       "_llm_hash": "368f154a8d8020db",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-njWhOuoSv7g83Nk": {
       "event_id": "evt-njWhOuoSv7g83Nk",
@@ -114665,7 +114976,9 @@
       "promoted": false,
       "_llm_title": "If AI Can Do the Work, What Are We Paying For?",
       "_llm_hash": "70faca19ee4e444b",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     "evt-UrDSKZjO2Bbwv8b": {
       "event_id": "evt-UrDSKZjO2Bbwv8b",
@@ -114707,7 +115020,8 @@
       "promoted": false,
       "_llm_title": "Session 5: Sovereign AI & Platform Governance: Are You Controlling AI or Just Deploying It!",
       "_llm_hash": "2afebda76a257e16",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-n80fE24GHrjxMG6": {
       "event_id": "evt-n80fE24GHrjxMG6",
@@ -114749,7 +115063,8 @@
       "promoted": false,
       "_llm_title": "Female Founders Forum Parliamentary Report Launch",
       "_llm_hash": "21e6f011c7f1b45e",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-0mD0uRmsk5l2vPz": {
       "event_id": "evt-0mD0uRmsk5l2vPz",
@@ -114787,7 +115102,8 @@
       "promoted": false,
       "_llm_title": "Not So Secret Agents",
       "_llm_hash": "5bc74705e53ece6a",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-mSM9juyFvrxYKZu": {
       "event_id": "evt-mSM9juyFvrxYKZu",
@@ -114826,7 +115142,8 @@
       "promoted": false,
       "_llm_title": "HackWimbledon January #2",
       "_llm_hash": "023aedfd3e744fac",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-mlCOSvmKb07OgtK": {
       "event_id": "evt-mlCOSvmKb07OgtK",
@@ -114840,14 +115157,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 6,
+      "guest_count": 7,
       "host_name": "Bazza",
       "area": "Wimbledon",
       "address": "Wimbletech, Wimbledon, London, United Kingdom",
       "lat": 51.4225211,
       "lng": -0.20774779999999998,
       "is_free": true,
-      "spots_remaining": 14,
+      "spots_remaining": 13,
       "host_avatar": "https://images.lumacdn.com/uploads/57/c955d027-56d8-4bd0-871b-c77f91c02ef8.jpg",
       "host_username": "hackwimbledon",
       "calendar_name": "HackWimbledon",
@@ -114867,7 +115184,8 @@
       "promoted": false,
       "_llm_title": "HackWimbledon February #1",
       "_llm_hash": "913bf77843c3b98e",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-nt2BrdKRQXEjvgH": {
       "event_id": "evt-nt2BrdKRQXEjvgH",
@@ -114881,14 +115199,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 4,
+      "guest_count": 5,
       "host_name": "Bazza",
       "area": "Wimbledon",
       "address": "Wimbletech, Wimbledon, London, United Kingdom",
       "lat": 51.4225211,
       "lng": -0.20774779999999998,
       "is_free": true,
-      "spots_remaining": 16,
+      "spots_remaining": 15,
       "host_avatar": "https://images.lumacdn.com/uploads/57/c955d027-56d8-4bd0-871b-c77f91c02ef8.jpg",
       "host_username": "hackwimbledon",
       "calendar_name": "HackWimbledon",
@@ -114908,7 +115226,8 @@
       "promoted": false,
       "_llm_title": "HackWimbledon February #2",
       "_llm_hash": "91655e9ad89b826a",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-kMZKQcdbeGqbCHF": {
       "event_id": "evt-kMZKQcdbeGqbCHF",
@@ -114949,7 +115268,8 @@
       "promoted": false,
       "_llm_title": "Orchestra and Rightmove Present: UNSUPERVISED_",
       "_llm_hash": "ee5c3c2dc92bbdea",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-LCSPFSY5gChNFtH": {
       "event_id": "evt-LCSPFSY5gChNFtH",
@@ -114992,7 +115312,8 @@
       "promoted": false,
       "_llm_title": "Stamford AI Meetup - Demo Night 8 (w/ The AI Collective)",
       "_llm_hash": "45a475b6fab4b9ea",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-mkW04mroU3p2sKw": {
       "event_id": "evt-mkW04mroU3p2sKw",
@@ -115033,7 +115354,8 @@
       "promoted": false,
       "_llm_title": "PauseAI Leeds - Intro Event",
       "_llm_hash": "cfd14071040de5b1",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-4k3cZXuikkeSYuG": {
       "event_id": "evt-4k3cZXuikkeSYuG",
@@ -115047,7 +115369,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "waitlist",
-      "guest_count": 30,
+      "guest_count": 31,
       "host_name": "Dea Bankova",
       "area": "",
       "address": "Sekforde Arms, London, United Kingdom",
@@ -115071,7 +115393,8 @@
       "promoted": false,
       "_llm_title": "Live Coding Meetup",
       "_llm_hash": "2f057943a4d8f384",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-RRnDG9rD05pUPqs": {
       "event_id": "evt-RRnDG9rD05pUPqs",
@@ -115112,7 +115435,8 @@
       "promoted": false,
       "_llm_title": "London | Claude After Hours: Cybersecurity Edition",
       "_llm_hash": "98ce47e5ac5b18f6",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-RZvlObgs3aOrNvY": {
       "event_id": "evt-RZvlObgs3aOrNvY",
@@ -115154,7 +115478,8 @@
       "promoted": false,
       "_llm_title": "FDE | Workaround vs Core Structure. Inside AI\u2019s Most Debated Engineering Role",
       "_llm_hash": "d1914174dc14c6f5",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-DQev9X8WRdKEvxa": {
       "event_id": "evt-DQev9X8WRdKEvxa",
@@ -115168,14 +115493,14 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 14,
+      "guest_count": 15,
       "host_name": "Viktor Kessler",
       "area": "",
       "address": "60 Trafalgar Sq, London, United Kingdom",
       "lat": 51.507330599999996,
       "lng": -0.1283531,
       "is_free": true,
-      "spots_remaining": 66,
+      "spots_remaining": 65,
       "host_avatar": "https://images.lumacdn.com/avatars/83/941b61e1-e3c8-42cd-9331-d47853b39bc4.jpg",
       "host_username": "v_kessler",
       "calendar_name": "Vakamo (Lakekeeper)",
@@ -115196,7 +115521,8 @@
       "promoted": false,
       "_llm_title": "Sovereignty before Singularity: Lakehouse & AI London",
       "_llm_hash": "56b2045a68aec4ae",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-8hFbj72qTClwKXV": {
       "event_id": "evt-8hFbj72qTClwKXV",
@@ -115280,7 +115606,8 @@
       "promoted": false,
       "_llm_title": "Sparks: Hybrid Filmmaking (w/ The AI Collective)",
       "_llm_hash": "26c4552a9ac872b4",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-Z17kXGCnljpi7Eu": {
       "event_id": "evt-Z17kXGCnljpi7Eu",
@@ -115324,7 +115651,8 @@
       "promoted": false,
       "_llm_title": "See the Future: AI Threats, Opportunities, Risks and Challenges in 2027",
       "_llm_hash": "0fa715b6a843d410",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-QNrGMSUUBQkNZy7": {
       "event_id": "evt-QNrGMSUUBQkNZy7",
@@ -115338,7 +115666,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 17,
+      "guest_count": 19,
       "host_name": "Abhyuday Luthra",
       "area": "",
       "address": "Encode Hub, London, United Kingdom",
@@ -115364,7 +115692,9 @@
       "promoted": false,
       "_llm_title": "Side Project Saturday",
       "_llm_hash": "1017a69027061cda",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     "evt-u0fY2BuqNUJkAGC": {
       "event_id": "evt-u0fY2BuqNUJkAGC",
@@ -115404,7 +115734,8 @@
       "promoted": false,
       "_llm_title": "Xsolla Connect London 2027",
       "_llm_hash": "fa55fb164604f137",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-l8SgBlb9f4tsnVu": {
       "event_id": "evt-l8SgBlb9f4tsnVu",
@@ -115444,7 +115775,8 @@
       "promoted": false,
       "_llm_title": "The Engineering Grand Prix 2027: King's MedTech x YFL x ESBF",
       "_llm_hash": "52efda993def7d6d",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-AIoeI4zLzmhA1UN": {
       "event_id": "evt-AIoeI4zLzmhA1UN",
@@ -115484,7 +115816,8 @@
       "promoted": false,
       "_llm_title": "In The Room",
       "_llm_hash": "16d7b91a2525dac1",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-yIhQPcBjThR8Tel": {
       "event_id": "evt-yIhQPcBjThR8Tel",
@@ -115523,7 +115856,8 @@
       "promoted": false,
       "_llm_title": "In The Room",
       "_llm_hash": "b8a74f6ed62f3dc7",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-P0Hw8OUFaH7VU1X": {
       "event_id": "evt-P0Hw8OUFaH7VU1X",
@@ -115564,7 +115898,8 @@
       "promoted": false,
       "_llm_title": "London AI Research Evening",
       "_llm_hash": "b0778852c2b1e012",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-jHTXRvU3LLgTCW0": {
       "event_id": "evt-jHTXRvU3LLgTCW0",
@@ -115601,7 +115936,8 @@
       "_classified": true,
       "_classified_at": "2026-12-29T13:28:42.302126+00:00",
       "_classified_via": "rules",
-      "promoted": false
+      "promoted": false,
+      "event_type": ""
     },
     "evt-RVRhnfxYSCQcMin": {
       "event_id": "evt-RVRhnfxYSCQcMin",
@@ -115643,7 +115979,8 @@
       "promoted": false,
       "_llm_title": "AI Meetup Cambridge #21 - March",
       "_llm_hash": "54b73dad7f905a3e",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-d5rnuuQJHXdtnCb": {
       "event_id": "evt-d5rnuuQJHXdtnCb",
@@ -115685,7 +116022,8 @@
       "promoted": false,
       "_llm_title": "Digital Tag #2: Tag, you're it (w/ The AI Collective)",
       "_llm_hash": "b1f9aa5f45d50dcc",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-RRBHQ1xCT70FNhn": {
       "event_id": "evt-RRBHQ1xCT70FNhn",
@@ -115770,7 +116108,8 @@
       "promoted": false,
       "_llm_title": "Build with GenCode: From Problem to Working Product",
       "_llm_hash": "f5fbf88699240d2f",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-JTAWZXl0PIfaQCI": {
       "event_id": "evt-JTAWZXl0PIfaQCI",
@@ -115808,7 +116147,8 @@
       "promoted": false,
       "_llm_title": "Welcoming 2027: French Tech London Networking Evening",
       "_llm_hash": "a7acc749a18855e5",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-yUPG9gp5dIGgUVN": {
       "event_id": "evt-yUPG9gp5dIGgUVN",
@@ -115847,7 +116187,8 @@
       "promoted": false,
       "_llm_title": "FREE Co-Founder Matching Event London | Find Your Future Co-Founder",
       "_llm_hash": "a2d649334cd657b4",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-Q2okFClys9cnOqL": {
       "event_id": "evt-Q2okFClys9cnOqL",
@@ -115887,7 +116228,8 @@
       "promoted": false,
       "_llm_title": "The Friendly Data Meetup January 2027",
       "_llm_hash": "586127ac75695759",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-zTBSmitZgk9ngyP": {
       "event_id": "evt-zTBSmitZgk9ngyP",
@@ -115901,7 +116243,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 19,
+      "guest_count": 22,
       "host_name": "Networx London",
       "area": "",
       "address": "Sycamore Covent Garden, London, United Kingdom",
@@ -115926,7 +116268,8 @@
       "promoted": false,
       "_llm_title": "Data Centres, Digital Infrastructure & IT Professionals Networking London",
       "_llm_hash": "3811722defc8bf95",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-ORpdlLHSPOaUi4d": {
       "event_id": "evt-ORpdlLHSPOaUi4d",
@@ -115940,7 +116283,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 27,
+      "guest_count": 29,
       "host_name": "Networx London",
       "area": "",
       "address": "Singer Tavern, London, United Kingdom",
@@ -115968,7 +116311,8 @@
       "promoted": false,
       "_llm_title": "FinTech, Payments & Digital Banking Networking London",
       "_llm_hash": "5b7942bdc7f87e3a",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-DCEbeva3eV8v9Xv": {
       "event_id": "evt-DCEbeva3eV8v9Xv",
@@ -116009,7 +116353,8 @@
       "promoted": false,
       "_llm_title": "Founder's Matchmaking: Where Medicine Meets Tech & Business",
       "_llm_hash": "940381e016a3f26b",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-NxMs4nWJsKNg0nm": {
       "event_id": "evt-NxMs4nWJsKNg0nm",
@@ -116052,7 +116397,8 @@
       "promoted": false,
       "_llm_title": "TAO socials celebrates bittensor turning 6, and Federation is coming to the UK. Join us in Soho to celebrate both.",
       "_llm_hash": "954dda8974c6c33d",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-jp1FXr8rDo4zPzL": {
       "event_id": "evt-jp1FXr8rDo4zPzL",
@@ -116092,7 +116438,8 @@
       "promoted": false,
       "_llm_title": "Harriet Breakfast Series | People Leaders",
       "_llm_hash": "7b5a8aa08690d041",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-77M1bPIcAIUH31F": {
       "event_id": "evt-77M1bPIcAIUH31F",
@@ -116135,7 +116482,8 @@
       "promoted": false,
       "_llm_title": "AI, Cybersecurity & Cloud Networking London",
       "_llm_hash": "13b53d4a87e5bfe1",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-eH3kajEk9PGq87Y": {
       "event_id": "evt-eH3kajEk9PGq87Y",
@@ -116149,7 +116497,7 @@
       "country": "United Kingdom",
       "mode": "in_person",
       "status": "open",
-      "guest_count": 15,
+      "guest_count": 17,
       "host_name": "Letizia Gigante",
       "area": "",
       "address": "Civo Tech Junction, London, United Kingdom",
@@ -116179,7 +116527,9 @@
       "promoted": false,
       "_llm_title": "Mia-Platform Hackathon Night: build a multiplayer video game in 1h!",
       "_llm_hash": "cc80e5268da2246f",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     "evt-s2c4Id8FOZ1Q4bN": {
       "event_id": "evt-s2c4Id8FOZ1Q4bN",
@@ -116221,7 +116571,8 @@
       "promoted": false,
       "_llm_title": "Build UAE \u201927 (w/ The AI Collective)",
       "_llm_hash": "e94a30d3602934f5",
-      "_llm_desc": true
+      "_llm_desc": true,
+      "event_type": ""
     },
     "evt-we7JmwWsHFgblY1": {
       "event_id": "evt-we7JmwWsHFgblY1",
@@ -116256,7 +116607,8 @@
       "_classified": true,
       "_classified_at": "2026-12-31T13:00:59.419167+00:00",
       "_classified_via": "rules",
-      "promoted": false
+      "promoted": false,
+      "event_type": ""
     },
     "evt-csZFjX1x02ZHtfn": {
       "event_id": "evt-csZFjX1x02ZHtfn",
@@ -116291,7 +116643,8 @@
       "_classified": true,
       "_classified_at": "2026-12-31T13:00:59.419167+00:00",
       "_classified_via": "rules",
-      "promoted": false
+      "promoted": false,
+      "event_type": ""
     },
     "evt-duDdgjpBrUSxin0": {
       "event_id": "evt-duDdgjpBrUSxin0",
@@ -116326,7 +116679,8 @@
       "_classified": true,
       "_classified_at": "2026-12-31T13:00:59.419167+00:00",
       "_classified_via": "rules",
-      "promoted": false
+      "promoted": false,
+      "event_type": ""
     },
     "evt-3Y1wHc7U45OZ0Xw": {
       "event_id": "evt-3Y1wHc7U45OZ0Xw",
@@ -116362,7 +116716,8 @@
       "_classified": true,
       "_classified_at": "2026-12-31T13:00:59.419167+00:00",
       "_classified_via": "rules",
-      "promoted": false
+      "promoted": false,
+      "event_type": ""
     },
     "evt-A3ujHnqIfpLMTWO": {
       "event_id": "evt-A3ujHnqIfpLMTWO",
@@ -116399,7 +116754,8 @@
       "_classified": true,
       "_classified_at": "2026-12-31T13:00:59.419167+00:00",
       "_classified_via": "rules",
-      "promoted": false
+      "promoted": false,
+      "event_type": ""
     },
     "evt-Gx2VEM8FCzfaCzS": {
       "event_id": "evt-Gx2VEM8FCzfaCzS",
@@ -116436,7 +116792,9 @@
       "_classified": true,
       "_classified_at": "2026-12-31T13:00:59.419167+00:00",
       "_classified_via": "rules",
-      "promoted": false
+      "promoted": false,
+      "event_type": "Hackathon",
+      "hackathon_calendar": true
     },
     "evt-KmV8SZMpB7OkujU": {
       "event_id": "evt-KmV8SZMpB7OkujU",
@@ -116471,7 +116829,8 @@
       "_classified": true,
       "_classified_at": "2026-12-31T13:00:59.419167+00:00",
       "_classified_via": "rules",
-      "promoted": false
+      "promoted": false,
+      "event_type": ""
     },
     "evt-6nyplrLFulg6Jry": {
       "event_id": "evt-6nyplrLFulg6Jry",
@@ -116508,9 +116867,1477 @@
       "_classified": true,
       "_classified_at": "2026-12-31T13:00:59.419167+00:00",
       "_classified_via": "rules",
+      "promoted": false,
+      "event_type": ""
+    },
+    "evt-2XGM4G3hDtIqae9": {
+      "event_id": "evt-2XGM4G3hDtIqae9",
+      "title": "Hardware after the prototype: lunch edition",
+      "event_link": "https://lu.ma/1i2u54o6",
+      "cover_link": "https://images.lumacdn.com/gallery-images/iw/6d364f57-87f8-420c-94fa-371a2b1369df.png",
+      "start_at": "2027-01-06T12:00:00.000Z",
+      "end_at": "2027-01-06T13:30:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "approval_required",
+      "guest_count": 0,
+      "host_name": "Chloe Liang",
+      "area": "",
+      "address": "Moorgate, London, United Kingdom",
+      "lat": 51.5170717,
+      "lng": -0.0887933,
+      "is_free": true,
+      "spots_remaining": 21,
+      "host_avatar": "https://images.lumacdn.com/avatars/un/51c22f86-fc28-42af-beff-df02075320f1.jpg",
+      "host_username": null,
+      "calendar_name": "Personal",
+      "scraped_for_city": "london",
+      "scraped_via_slug": "tech",
+      "event_type": "",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "deeptech"
+      ],
+      "summary": "Hardware after the prototype: lunch edition Hosted by Chloe Liang.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
       "promoted": false
+    },
+    "evt-RjWOnqaWhYDLe91": {
+      "event_id": "evt-RjWOnqaWhYDLe91",
+      "title": "PauseAI UCL: Declaration of AI Emergency",
+      "event_link": "https://lu.ma/lfkyhavs",
+      "cover_link": "https://images.lumacdn.com/uploads/tb/e9c7858e-3ad7-491b-a7a8-855614625467.png",
+      "start_at": "2027-01-19T18:00:00.000Z",
+      "end_at": "2027-01-19T21:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "approval_required",
+      "guest_count": 0,
+      "host_name": "Reuben Pritchard",
+      "area": "",
+      "address": "London, United Kingdom",
+      "lat": 51.52544066509452,
+      "lng": -0.13587305666194993,
+      "is_free": true,
+      "spots_remaining": 190,
+      "host_avatar": "https://images.lumacdn.com/uploads/k7/08e6cf73-ea8e-4e88-94df-3bc157d97535.webp",
+      "host_username": "pauseai.uk",
+      "calendar_name": "PauseAI UK",
+      "scraped_for_city": "london",
+      "scraped_via_slug": "ai",
+      "event_type": "",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "ai"
+      ],
+      "summary": "PauseAI UCL: Declaration of AI Emergency Hosted by Reuben Pritchard.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false
+    },
+    "calev-wBHCR3YBBhnbYF0": {
+      "event_id": "calev-wBHCR3YBBhnbYF0",
+      "title": "Vibe Coding Together | New Year Resolutions",
+      "event_link": "https://www.meetup.com/vibe-coding-collective/events/317513194/",
+      "cover_link": "",
+      "start_at": "2027-01-12T18:00:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "London, London",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "devtools"
+      ],
+      "summary": "Vibe Coding Together | New Year Resolutions Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "calev-CPszHjgH0cxYG3P": {
+      "event_id": "calev-CPszHjgH0cxYG3P",
+      "title": "\ud83d\udcda Coworking Day at the British Library",
+      "event_link": "https://www.meetup.com/london_coworking_friends/events/317793233/",
+      "cover_link": "",
+      "start_at": "2027-01-13T09:30:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "British Library",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "British Library, British Library",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "\ud83d\udcda Coworking Day at the British Library Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "calev-4COdcLtXOKuZVdm": {
+      "event_id": "calev-4COdcLtXOKuZVdm",
+      "title": "Video Game Developers",
+      "event_link": "https://www.meetup.com/meetup-group-beimvdsy/events/317828737/",
+      "cover_link": "",
+      "start_at": "2027-01-13T18:30:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "Middle Eight Hotel - Covent Garden",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Middle Eight Hotel - Covent Garden, Middle Eight Hotel - Covent Garden",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders",
+        "operators"
+      ],
+      "industries": [
+        "devtools",
+        "gaming"
+      ],
+      "summary": "Video Game Developers Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "calev-8mAaqcey8yQZu3B": {
+      "event_id": "calev-8mAaqcey8yQZu3B",
+      "title": "Have a Video Game Idea? Let's Build It Together.",
+      "event_link": "https://www.eventbrite.co.uk/e/have-a-video-game-idea-lets-build-it-together-tickets-2005053611326",
+      "cover_link": "",
+      "start_at": "2027-01-13T18:30:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "Middle Eight Hotel, 66 Great Queen St",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Middle Eight Hotel, 66 Great Queen St, Middle Eight Hotel, 66 Great Queen St",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "gaming"
+      ],
+      "summary": "Have a Video Game Idea? Let's Build It Together. Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "calev-dhyEQjtGPX1DxH5": {
+      "event_id": "calev-dhyEQjtGPX1DxH5",
+      "title": "Lunch and Learn Hosted by Deborah Chandler",
+      "event_link": "https://www.eventbrite.co.uk/e/lunch-and-learn-hosted-by-deborah-chandler-tickets-2007715953463",
+      "cover_link": "",
+      "start_at": "2027-01-14T12:30:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "Better Space",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Better Space, Better Space",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Lunch and Learn Hosted by Deborah Chandler Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "evt-VXxKU1FASpvdEem": {
+      "event_id": "evt-VXxKU1FASpvdEem",
+      "title": "Vibecoding Penthouse Game Jam #3",
+      "event_link": "https://lu.ma/4545d8jh",
+      "cover_link": "https://images.lumacdn.com/uploads/8v/d6cfc192-0186-43df-9005-79d26d18431b.png",
+      "start_at": "2027-01-16T12:00:00.000Z",
+      "end_at": "2027-01-16T20:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "",
+      "country": "",
+      "mode": "online",
+      "status": "open",
+      "guest_count": 35,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "devtools",
+        "gaming"
+      ],
+      "summary": "Vibecoding Penthouse Game Jam #3 Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "calev-Fi2GIDmfJpj8WlL": {
+      "event_id": "calev-Fi2GIDmfJpj8WlL",
+      "title": "London Side Project Co-working",
+      "event_link": "https://www.meetup.com/london-digital-side-project-group/events/317714296/",
+      "cover_link": "",
+      "start_at": "2027-01-16T13:30:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "ibis London Earls Court",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "ibis London Earls Court, ibis London Earls Court",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "London Side Project Co-working Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "calev-dwXu0RBgEYu41IH": {
+      "event_id": "calev-dwXu0RBgEYu41IH",
+      "title": "\ud83d\udcda Coworking Day at the British Library",
+      "event_link": "https://www.meetup.com/london_coworking_friends/events/317793247/",
+      "cover_link": "",
+      "start_at": "2027-01-20T09:30:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "British Library",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "British Library, British Library",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "\ud83d\udcda Coworking Day at the British Library Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "calev-lrbHYC6uUUHcYdd": {
+      "event_id": "calev-lrbHYC6uUUHcYdd",
+      "title": "ARC Computing Club \u2014 20 Jan (UCL students only)",
+      "event_link": "https://pretix.eu/ARC/cluster-club/5189251/",
+      "cover_link": "",
+      "start_at": "2027-01-20T14:00:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Chadwick Building, London, United Kingdom",
+      "lat": 51.524089599999996,
+      "lng": -0.1340718,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders",
+        "students"
+      ],
+      "industries": [],
+      "summary": "ARC Computing Club \u2014 20 Jan (UCL students only) Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "evt-1vaVIl3CSo3IeKE": {
+      "event_id": "evt-1vaVIl3CSo3IeKE",
+      "title": "Builders & Brews: Hack Edition London",
+      "event_link": "https://lu.ma/builders-nx5e",
+      "cover_link": "https://images.lumacdn.com/uploads/t6/163955c2-a67b-4b78-ab49-15a593ffa8da.png",
+      "start_at": "2027-01-22T18:30:00.000Z",
+      "end_at": "2027-01-22T21:30:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Encode Hub, London, United Kingdom",
+      "lat": 51.5275865,
+      "lng": -0.08377020000000002,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Builders & Brews: Hack Edition London Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "evt-1TLaZbBXqEyzsae": {
+      "event_id": "evt-1TLaZbBXqEyzsae",
+      "title": "London Aerospace Hackathon",
+      "event_link": "https://lu.ma/tqnpm7ih",
+      "cover_link": "https://images.lumacdn.com/uploads/y0/548c19d7-2e7c-4707-a875-7673cdff944d.jpg",
+      "start_at": "2027-01-23T09:00:00.000Z",
+      "end_at": "2027-01-24T18:30:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "London, London, United Kingdom",
+      "lat": 51.5072178,
+      "lng": -0.12758619999999998,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "London Aerospace Hackathon Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "evt-JuIrSRMlhPZ3tDE": {
+      "event_id": "evt-JuIrSRMlhPZ3tDE",
+      "title": "ART HACK - the after party",
+      "event_link": "https://lu.ma/ictvsa9u",
+      "cover_link": "https://images.lumacdn.com/uploads/75/d953cf46-3941-41d5-b232-914b8e28d26a.jpg",
+      "start_at": "2027-01-23T19:00:00.000Z",
+      "end_at": "2027-01-24T00:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "London, United Kingdom",
+      "lat": 51.53263519725007,
+      "lng": -0.10698107752111241,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "ART HACK - the after party Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "evt-1eL1ddiQeS03jNM": {
+      "event_id": "evt-1eL1ddiQeS03jNM",
+      "title": "Coffee, Customers & Community | London Coworking Club",
+      "event_link": "https://lu.ma/ledby-w0zo",
+      "cover_link": "https://images.lumacdn.com/uploads/qp/2a4b234c-9098-4a22-8065-e594a0866ae8.png",
+      "start_at": "2027-01-26T09:30:00.000Z",
+      "end_at": "2027-01-26T13:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "The Anthologist, London, United Kingdom",
+      "lat": 51.5149377,
+      "lng": -0.0913457,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Coffee, Customers & Community | London Coworking Club Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "calev-stUeW709g3LGNwM": {
+      "event_id": "calev-stUeW709g3LGNwM",
+      "title": "OS Data Clinic: Turning Location Data into Products & Services",
+      "event_link": "https://www.eventbrite.co.uk/e/os-data-clinic-turning-location-data-into-products-services-tickets-2000964686241",
+      "cover_link": "",
+      "start_at": "2027-01-27T15:00:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "Geovation Hub",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Geovation Hub, Geovation Hub",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "OS Data Clinic: Turning Location Data into Products & Services Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "evt-9ZomUjE3aj9mQ8C": {
+      "event_id": "evt-9ZomUjE3aj9mQ8C",
+      "title": "Conversations with Technologists: Tinkering and Building",
+      "event_link": "https://lu.ma/iu72i6gk",
+      "cover_link": "https://images.lumacdn.com/uploads/oj/ae26efc0-4a1f-4b41-a5b7-84eb4f75121d.png",
+      "start_at": "2027-01-27T18:30:00.000Z",
+      "end_at": "2027-01-27T21:30:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "London, United Kingdom",
+      "lat": 51.52544066509452,
+      "lng": -0.08383656687652774,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Conversations with Technologists: Tinkering and Building Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "calev-fPIK1gtzEi0kXfP": {
+      "event_id": "calev-fPIK1gtzEi0kXfP",
+      "title": "Content and Conversation Design AI Hackathon",
+      "event_link": "https://www.eventbrite.co.uk/e/content-and-conversation-design-ai-hackathon-tickets-2006243480256",
+      "cover_link": "",
+      "start_at": "2027-01-28T10:00:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "10 Union Street",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "10 Union Street, 10 Union Street",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "ai"
+      ],
+      "summary": "Content and Conversation Design AI Hackathon Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "evt-DRiZaXi38kgt9bH": {
+      "event_id": "evt-DRiZaXi38kgt9bH",
+      "title": "Computer Vision Build Night: Create Your First Vision AI Agent of 2027 + Win a Prize",
+      "event_link": "https://lu.ma/wr83xjr4",
+      "cover_link": "https://images.lumacdn.com/uploads/oj/c94bae5a-ee0f-4f9b-8c8b-9cd894d915f6.png",
+      "start_at": "2027-01-28T18:00:00.000Z",
+      "end_at": "2027-01-28T20:30:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Red Lion, London, United Kingdom",
+      "lat": 51.51883960000001,
+      "lng": -0.08598209999999999,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "ai"
+      ],
+      "summary": "Computer Vision Build Night: Create Your First Vision AI Agent of 2027 + Win a Prize Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "calev-UH6T1VFRtsQ6seC": {
+      "event_id": "calev-UH6T1VFRtsQ6seC",
+      "title": "AI Hackathon, powered by CapCut",
+      "event_link": "https://www.eventbrite.co.uk/e/ai-hackathon-powered-by-capcut-tickets-2004643621034",
+      "cover_link": "",
+      "start_at": "2027-01-30T10:00:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "London Film School",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "London Film School, London Film School",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "ai"
+      ],
+      "summary": "AI Hackathon, powered by CapCut Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "evt-a5oFAYGiCuQ9vtd": {
+      "event_id": "evt-a5oFAYGiCuQ9vtd",
+      "title": "Interactive Cinema Hackathon: Kickoff",
+      "event_link": "https://lu.ma/lglvxsab",
+      "cover_link": "https://images.lumacdn.com/uploads/xq/1e67de8a-51ee-49b3-b10c-289d27fc1ce2.jpg",
+      "start_at": "2027-02-05T10:00:00.000Z",
+      "end_at": "2027-02-05T13:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "London, London, United Kingdom",
+      "lat": 51.5072178,
+      "lng": -0.12758619999999998,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Interactive Cinema Hackathon: Kickoff Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "evt-8hb0E8OLI5rKkQS": {
+      "event_id": "evt-8hb0E8OLI5rKkQS",
+      "title": "Interactive Cinema Hackathon: The Hack Weekend",
+      "event_link": "https://lu.ma/v0es7o51",
+      "cover_link": "https://images.lumacdn.com/uploads/xq/1e67de8a-51ee-49b3-b10c-289d27fc1ce2.jpg",
+      "start_at": "2027-02-06T10:00:00.000Z",
+      "end_at": "2027-02-07T18:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "London, London, United Kingdom",
+      "lat": 51.5072178,
+      "lng": -0.12758619999999998,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Interactive Cinema Hackathon: The Hack Weekend Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "evt-AzEqPqiCFyyQhX1": {
+      "event_id": "evt-AzEqPqiCFyyQhX1",
+      "title": "AI Agent Hackathon Episode 6: Mathathon",
+      "event_link": "https://lu.ma/ukai-9pfg",
+      "cover_link": "https://images.lumacdn.com/uploads/8c/d7e57c0c-bea9-4bad-a869-ec8f50a35763.png",
+      "start_at": "2027-02-07T10:00:00.000Z",
+      "end_at": "2027-02-13T18:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "South Kensington",
+      "address": "Blackett Laboratory, South Kensington, London, United Kingdom",
+      "lat": 51.4996033,
+      "lng": -0.1794334,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "ai"
+      ],
+      "summary": "AI Agent Hackathon Episode 6: Mathathon Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "evt-1nQZCogWmqGv4k4": {
+      "event_id": "evt-1nQZCogWmqGv4k4",
+      "title": "Campaign Lab Winter Hack Night!",
+      "event_link": "https://lu.ma/campaign-5rbt",
+      "cover_link": "https://images.lumacdn.com/event-covers/8x/352d6182-a801-4ef9-8a60-3195c658b1de.jpg",
+      "start_at": "2027-02-08T19:00:00.000Z",
+      "end_at": "2027-02-08T22:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 2,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Newspeak House, London, United Kingdom",
+      "lat": 51.5251662,
+      "lng": -0.0713456,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Campaign Lab Winter Hack Night! Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "evt-x6mVzDVwwpc2DOj": {
+      "event_id": "evt-x6mVzDVwwpc2DOj",
+      "title": "Interactive Cinema Hackathon: Finalists\u2019 Dinner",
+      "event_link": "https://lu.ma/owb4xux8",
+      "cover_link": "https://images.lumacdn.com/uploads/xq/1e67de8a-51ee-49b3-b10c-289d27fc1ce2.jpg",
+      "start_at": "2027-02-10T19:30:00.000Z",
+      "end_at": "2027-02-10T22:30:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "London, London, United Kingdom",
+      "lat": 51.5072178,
+      "lng": -0.12758619999999998,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Interactive Cinema Hackathon: Finalists\u2019 Dinner Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "calev-9jA9Jv0F9eB0qrx": {
+      "event_id": "calev-9jA9Jv0F9eB0qrx",
+      "title": "UCL Computer Science All-Girls Hackathon 2027",
+      "event_link": "https://www.eventbrite.co.uk/e/ucl-computer-science-all-girls-hackathon-2027-tickets-2006925796081",
+      "cover_link": "",
+      "start_at": "2027-02-16T10:30:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "66-72 Gower St",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "66-72 Gower St, 66-72 Gower St",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "UCL Computer Science All-Girls Hackathon 2027 Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "calev-3hqstSwDifpFQHu": {
+      "event_id": "calev-3hqstSwDifpFQHu",
+      "title": "CityAI x OpenMercato Hackathon",
+      "event_link": "https://www.meetup.com/ai-london/events/317748673/",
+      "cover_link": "",
+      "start_at": "2027-02-19T18:00:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "Central London",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Central London, Central London",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "CityAI x OpenMercato Hackathon Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "evt-JZGEAF8DoJ7GHYp": {
+      "event_id": "evt-JZGEAF8DoJ7GHYp",
+      "title": "Draki Pink Hackathon ll",
+      "event_link": "https://lu.ma/hwxktcn9",
+      "cover_link": "https://images.lumacdn.com/uploads/4y/8dbdc816-dd7e-4f54-be91-731b1089f833.png",
+      "start_at": "2027-02-20T10:00:00.000Z",
+      "end_at": "2027-02-20T18:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 44,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "London, London, United Kingdom",
+      "lat": 51.5072178,
+      "lng": -0.12758619999999998,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Draki Pink Hackathon ll Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "evt-sCxGe1jbLimBBw0": {
+      "event_id": "evt-sCxGe1jbLimBBw0",
+      "title": "Campaign Lab Winter Hack Night!",
+      "event_link": "https://lu.ma/campaign-ialb",
+      "cover_link": "https://images.lumacdn.com/event-covers/8x/352d6182-a801-4ef9-8a60-3195c658b1de.jpg",
+      "start_at": "2027-02-22T19:00:00.000Z",
+      "end_at": "2027-02-22T22:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 2,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Newspeak House, London, United Kingdom",
+      "lat": 51.5251662,
+      "lng": -0.0713456,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Campaign Lab Winter Hack Night! Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "evt-emsMmviJGf140MF": {
+      "event_id": "evt-emsMmviJGf140MF",
+      "title": "Coffee, Customers & Community | London Coworking Club",
+      "event_link": "https://lu.ma/ledby-rief",
+      "cover_link": "https://images.lumacdn.com/uploads/r8/4ab288ad-0c71-4744-968f-bd7d3caf2405.png",
+      "start_at": "2027-02-23T09:30:00.000Z",
+      "end_at": "2027-02-23T13:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "The Anthologist, London, United Kingdom",
+      "lat": 51.5149377,
+      "lng": -0.0913457,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Coffee, Customers & Community | London Coworking Club Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "calev-vRuSiNsix4wimtg": {
+      "event_id": "calev-vRuSiNsix4wimtg",
+      "title": "AI-Powered Education Meetup - Tuesday 23rd February",
+      "event_link": "https://www.meetup.com/ai-powered-education/events/317835171/",
+      "cover_link": "",
+      "start_at": "2027-02-23T18:30:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "Anomalous Space,",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Anomalous Space,, Anomalous Space,",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [
+        "ai"
+      ],
+      "summary": "AI-Powered Education Meetup - Tuesday 23rd February Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "calev-0DVw73MiQqrSlvn": {
+      "event_id": "calev-0DVw73MiQqrSlvn",
+      "title": "How Can We Use Good Technology to Scale the Green Energy Sector? #2",
+      "event_link": "https://www.eventbrite.co.uk/e/how-can-we-use-good-technology-to-scale-the-green-energy-sector-2-tickets-2006374548284",
+      "cover_link": "",
+      "start_at": "2027-02-25T10:00:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "SPACE4",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "SPACE4, SPACE4",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "How Can We Use Good Technology to Scale the Green Energy Sector? #2 Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "evt-P4FeIIfJycgJVHA": {
+      "event_id": "evt-P4FeIIfJycgJVHA",
+      "title": "The Invention Weekend",
+      "event_link": "https://lu.ma/b28miugq",
+      "cover_link": "https://images.lumacdn.com/uploads/pk/60d906ab-92ff-471c-a279-d9cdba70bbb9.png",
+      "start_at": "2027-02-27T11:00:00.000Z",
+      "end_at": "2027-02-28T18:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 2,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "London, United Kingdom",
+      "lat": 51.50745433470561,
+      "lng": -0.10692268173644948,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "The Invention Weekend Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "evt-MQrv64ndrCz3Tod": {
+      "event_id": "evt-MQrv64ndrCz3Tod",
+      "title": "Hermes Clinical Hackathon",
+      "event_link": "https://lu.ma/co5i38gr",
+      "cover_link": "https://images.lumacdn.com/uploads/ba/0cbd6034-d614-48ee-9012-7d0a05a09077.jpg",
+      "start_at": "2027-03-06T09:00:00.000Z",
+      "end_at": "2027-03-06T17:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "",
+      "country": "",
+      "mode": "online",
+      "status": "open",
+      "guest_count": 61,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "St Andrews Health Centre, 2 Hannaford Walk, London E3 3FF",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Hermes Clinical Hackathon Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "evt-NOujqotbUZI0PHw": {
+      "event_id": "evt-NOujqotbUZI0PHw",
+      "title": "Girls Who Code Hackathon",
+      "event_link": "https://lu.ma/p3hw335s",
+      "cover_link": "https://images.lumacdn.com/uploads/7c/f73d234b-bcfa-4add-9501-b6b08c1e4ef8.png",
+      "start_at": "2027-03-08T09:00:00.000Z",
+      "end_at": "2027-03-09T17:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "South Kensington",
+      "address": "Dyson School of Design Engineering, Imperial College London, South Kensington, London, United Kingdom",
+      "lat": 51.497959099999996,
+      "lng": -0.1744928,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Girls Who Code Hackathon Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "evt-NcJvFd0XKFUfLfb": {
+      "event_id": "evt-NcJvFd0XKFUfLfb",
+      "title": "Campaign Lab Spring Hack Night!",
+      "event_link": "https://lu.ma/campaign-asdp",
+      "cover_link": "https://images.lumacdn.com/event-covers/8x/352d6182-a801-4ef9-8a60-3195c658b1de.jpg",
+      "start_at": "2027-03-08T19:00:00.000Z",
+      "end_at": "2027-03-08T22:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 2,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Newspeak House, London, United Kingdom",
+      "lat": 51.5251662,
+      "lng": -0.0713456,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Campaign Lab Spring Hack Night! Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "evt-foQ9g8nffkzuT99": {
+      "event_id": "evt-foQ9g8nffkzuT99",
+      "title": "Coffee, Customers & Community | London Coworking Club",
+      "event_link": "https://lu.ma/ledby-0hc4",
+      "cover_link": "https://images.lumacdn.com/uploads/ue/b27e88b3-7c3d-40fd-a755-3ce8551795a6.png",
+      "start_at": "2027-03-09T09:30:00.000Z",
+      "end_at": "2027-03-09T13:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "The Anthologist, London, United Kingdom",
+      "lat": 51.5149377,
+      "lng": -0.0913457,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Coffee, Customers & Community | London Coworking Club Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "calev-oncRvqBp7T3v9wB": {
+      "event_id": "calev-oncRvqBp7T3v9wB",
+      "title": "StitchUp Meetup \u2013 Studio session",
+      "event_link": "https://www.meetup.com/stitchup/events/315808411/",
+      "cover_link": "",
+      "start_at": "2027-03-11T18:30:00.000Z",
+      "end_at": null,
+      "timezone": "Europe/London",
+      "city": "Mel's studio",
+      "country": "",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 0,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Mel's studio, Mel's studio",
+      "lat": null,
+      "lng": null,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "StitchUp Meetup \u2013 Studio session Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
+    },
+    "evt-dXf3zCeHvr2Z59X": {
+      "event_id": "evt-dXf3zCeHvr2Z59X",
+      "title": "Campaign Lab Spring Hack Night!",
+      "event_link": "https://lu.ma/campaign-gvzu",
+      "cover_link": "https://images.lumacdn.com/event-covers/8x/352d6182-a801-4ef9-8a60-3195c658b1de.jpg",
+      "start_at": "2027-03-22T19:00:00.000Z",
+      "end_at": "2027-03-22T22:00:00.000Z",
+      "timezone": "Europe/London",
+      "city": "London",
+      "country": "United Kingdom",
+      "mode": "in_person",
+      "status": "open",
+      "guest_count": 1,
+      "host_name": "London Hackathons",
+      "area": "",
+      "address": "Newspeak House, London, United Kingdom",
+      "lat": 51.5251662,
+      "lng": -0.0713456,
+      "is_free": false,
+      "spots_remaining": null,
+      "host_avatar": "https://images.lumacdn.com/calendars/2t/a618096a-9939-42a2-be1f-8fe1472db33b.png",
+      "host_username": "",
+      "calendar_name": "London Hackathons",
+      "scraped_for_city": "calendar:London Hackathons",
+      "scraped_via_slug": "calendar",
+      "event_type": "Hackathon",
+      "audiences": [
+        "founders"
+      ],
+      "industries": [],
+      "summary": "Campaign Lab Spring Hack Night! Hosted by London Hackathons.",
+      "_classified": true,
+      "_classified_at": "2026-12-31T20:25:02.958784+00:00",
+      "_classified_via": "rules",
+      "promoted": false,
+      "hackathon_calendar": true
     }
   },
-  "last_run_at": "2026-12-31T13:00:59.419167+00:00",
+  "last_run_at": "2026-12-31T20:25:02.958784+00:00",
   "seeded_from": "2026-10-05T07:16:45.772297+00:00"
 }

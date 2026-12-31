@@ -242,3 +242,29 @@ if __name__ == "__main__":
     ]
     for s in samples:
         print(s["title"], "→", tag_event(s))
+
+
+# One format per event, first match wins (title first, then the summary).
+EVENT_TYPES = [
+    ("Hackathon", r"hackathon|hack ?night|hackwimbledon|build.?a.?thon|winter of code|game jam|build night|ai jam\b|tech build"),
+    ("Co-founder matching", r"co-?founder (matching|match|dating|speed)|matchmaking|find (your )?(future )?co-?founder"),
+    ("Pitching & demos", r"\bpitch(es|ing)?\b|demo (night|day)|showcase|hot room"),
+    ("Networking", r"networking (breakfast|drinks|lunch|evening)"),
+    ("Breakfast & dinner", r"breakfast|dinner|lunch\b|brunch|supper"),
+    ("Workshop", r"workshop|masterclass|bootcamp|accelerator|hands-?on|\(101\)|how to (navigate|build|win)|step by step|co-?learning|assessment|build your|practise"),
+    ("Co-working", r"co-?work|\bgrind\b|coffee and co"),
+    ("Conference", r"conference|summit\b|\bexpo\b|devfest|devday|dev_day|festival|^pgc\b|sreday|techex|talent fair|grand prix|unconference|age of ai europe|\btech day\b|digital assets forum|the exchange @"),
+    ("Social", r"party|drinks|\bpub\b|social|run ?club|\bwalk(ing)?\b|\bstroll\b|games night|game hive|mixer|mingle|after hours|hangout|climb|arcade|gala|screening|palm reading|\btour\b|galentine|mornin|open day"),
+    ("Talk & panel", r"\bpanel\b|\btalks?\b|roundtable|fireside|seminar|webinar|conversation|in focus|\bseries\b|report launch|launch reception|research evening|the future of|how to|what (is|good|your)|\?|beyond the|:.*\b(ai|risk|scal|growth|fund|secur|strateg)"),
+    ("Networking", r"network|founder x investor|connect\b|founders meetup"),
+    ("Meetup", r"meet ?up|meet\b|user group|community|\bclub\b|builders"),
+]
+EVENT_TYPES = [(name, re.compile(rx, re.I)) for name, rx in EVENT_TYPES]
+
+
+def tag_type(event: dict) -> str:
+    title = event.get("title") or ""
+    for name, rx in EVENT_TYPES:
+        if rx.search(title):
+            return name
+    return "Meetup"
