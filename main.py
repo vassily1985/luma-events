@@ -321,6 +321,8 @@ def run_for_region(
 
     for eid in luma_by_id:
         rec = merged[eid]
+        if not rec.get("cover_link") and "lu.ma/" not in rec.get("event_link", ""):
+            rec["cover_link"] = scraper.page_image(rec["event_link"])
         rec["event_type"] = ("Hackathon" if rec.get("hackathon_calendar")
                              else rules_tagger.tag_type(rec))
 

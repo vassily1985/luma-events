@@ -14,6 +14,7 @@ import re
 import time
 from typing import Iterator, Optional
 from urllib.parse import urlencode
+from urllib.parse import unquote
 from urllib.request import Request, urlopen
 
 class ScrapeError(Exception):
@@ -494,3 +495,22 @@ if __name__ == "__main__":
     events = fetch_normalized(city=city)
     print(json.dumps(events[:3], indent=2))
     print(f"\n{len(events)} total events for {city}.")
+
+
+def page_image(url: str) -> str:
+    """The share image of an outside listing (Meetup, Eventbrite, pretix), or ""."""
+    try:
+        req = Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urlopen(req, timeout=20) as resp:
+            page = resp.read().decode("utf-8", errors="replace")
+    except Exception as e:
+        print(f"  page_image({url}) HTTP error: {e}")
+        return ""
+    m = (re.search(r'property="og:image"[^>]*?content="([^"]+)"', page)
+         or re.search(r'content="([^"]+)"[^>]*?property="og:image"', page))
+    img = html.unescape(m.group(1)) if m else ""
+    inner = re.search(r"/_next/image\?url=([^&]+)", img)
+    if inner:
+        img = unquote(inner.group(1))
+    # Site-wide placeholders are not a cover.
+    return "" if "/logos/" in img or not img.startswith("https://") else img
