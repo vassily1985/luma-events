@@ -22,7 +22,7 @@ CALENDARS_CSV_URL = (
 )
 
 # Preferred source: the Rare Founders admin board feed (set LUMA_CALENDARS_URL,
-# e.g. https://rarefounders-site.vercel.app/api/luma-calendars.csv). If it is unset,
+# e.g. https://www.rarefounders.com/api/luma-calendars.csv), used by default. If it
 # fails, or returns no active rows, the Google Sheet above is used instead.
 UA = "luma-london-scraper/1.0 (calendar-list-loader)"
 
@@ -60,7 +60,8 @@ def _parse(text: str) -> list[dict]:
 
 
 def fetch_trusted_calendars() -> list[dict]:
-    primary = os.environ.get("LUMA_CALENDARS_URL", "").strip()
+    primary = (os.environ.get("LUMA_CALENDARS_URL", "").strip()
+               or "https://www.rarefounders.com/api/luma-calendars.csv")
     if primary:
         try:
             cals = _parse(_download(primary))
