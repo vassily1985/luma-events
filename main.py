@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -36,6 +37,12 @@ REGIONS = {
 DEFAULT_ENABLED_REGIONS = ["uk"]
 LOOKAHEAD_DAYS = 90
 CATEGORIES = ["tech", "ai", "crypto"]
+
+# Every event on these Lu.ma calendars is tagged as a hackathon.
+HACKATHON_CALENDARS = [
+    {"url": "https://luma.com/londonhackathons", "name": "London Hackathons"},
+]
+HACKATHON_TITLE = re.compile(r"hackathon|hack night|build.?a.?thon", re.I)
 
 # Refuse to publish below this count for the UK region (tunable via env).
 DEFAULT_MIN_EVENTS = 100
@@ -146,8 +153,42 @@ def scrape_region(
         print(f"[{region}] +{kept} new events from calendars "
               f"(skipped {skipped_non_uk} non-UK).")
 
+    hack_ids = set()
+    if region == "uk":
+        added = 0
+        for e in scraper.fetch_from_calendars(HACKATHON_CALENDARS):
+            eid = e.get("event_id")
+            if not eid:  # external (non-Lu.ma) listings have no event id
+                continue
+            hack_ids.add(eid)
+            if eid not in luma_by_id:
+                luma_by_id[eid] = e
+                added += 1
+        print(f"[{region}] hackathon calendars: {len(hack_ids)} events, {added} new.")
+
+    for eid, e in luma_by_id.items():
+        is_hack = eid in hack_ids or HACKATHON_TITLE.search(e.get("title") or "")
+        e["event_type"] = "Hackathon" if is_hack else ""
+
+    luma_by_id = drop_duplicates(luma_by_id)
     print(f"[{region}] {len(luma_by_id)} unique events total.")
     return luma_by_id
+
+
+def drop_duplicates(events: dict[str, dict]) -> dict[str, dict]:
+    """Same title at the same start time = one event listed twice on Lu.ma."""
+    best: dict[tuple, str] = {}
+    for eid, e in events.items():
+        key = (re.sub(r"\W+", "", (e.get("title") or "").lower()), e.get("start_at"))
+        kept = best.get(key)
+        if kept is None or (e.get("guest_count") or 0) > (events[kept].get("guest_count") or 0):
+            if kept and events[kept].get("event_type"):
+                e["event_type"] = events[kept]["event_type"]
+            best[key] = eid
+        elif e.get("event_type"):
+            events[kept]["event_type"] = e["event_type"]
+    keep = set(best.values())
+    return {eid: e for eid, e in events.items() if eid in keep}
 
 
 def llm_enrich(merged: dict, luma_by_id: dict, now_iso: str) -> None:

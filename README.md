@@ -1,6 +1,6 @@
 # Lu.ma UK events feed (GitHub Actions)
 
-Scrapes UK tech/AI/crypto events from Lu.ma (city discovery + 16 partner
+Scrapes UK tech/AI/crypto events from Lu.ma (city discovery + London Hackathons + partner
 calendars), tags them with **rule-based** keywords (no LLM), and publishes
 `events-uk.json` for the Squarespace embed on rarefounders.com.
 
